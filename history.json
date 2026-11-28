@@ -2205,7 +2205,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795829394,
   "updated_at": 1795829394,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": true,
+   "payout": 14664.99,
+   "pnl": 11292.04,
+   "resolved_at": 1795909676
+  }
  },
  "0x040463d97453c051c39681c5cb816eeab0d202de|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes": {
   "key": "0x040463d97453c051c39681c5cb816eeab0d202de|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes",
@@ -2272,7 +2278,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795829394,
   "updated_at": 1795880420,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2264.14,
+   "resolved_at": 1795909676
+  }
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x8e00cd642ada2c18ededefa8c7c505a0ad37b9b44ac63376cbacfafbb22c2108|Yes": {
   "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x8e00cd642ada2c18ededefa8c7c505a0ad37b9b44ac63376cbacfafbb22c2108|Yes",
@@ -2499,7 +2511,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1846.11,
+   "resolved_at": 1795909676
+  }
  },
  "0xe4d3527b0deb263f8a7f7aacb31498c1c9a3f16a|0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179|Yes": {
   "key": "0xe4d3527b0deb263f8a7f7aacb31498c1c9a3f16a|0x602bf4a63f17aaccf05e62a9884f6abd6f01ca41c4ceb657d34957ed22b00179|Yes",
@@ -2611,7 +2629,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1462.61,
+   "resolved_at": 1795909676
+  }
  },
  "0x1d470b40d2c28754a5886a78cea164534eaadaa2|0xc93dabf8cb8b0ac02778566d7f221ddc1c8546d93ee546f8d4c7930794ed54c4|Yes": {
   "key": "0x1d470b40d2c28754a5886a78cea164534eaadaa2|0xc93dabf8cb8b0ac02778566d7f221ddc1c8546d93ee546f8d4c7930794ed54c4|Yes",
@@ -2684,7 +2708,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -7203.81,
+   "resolved_at": 1795909676
+  }
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659|No": {
   "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659|No",
@@ -2725,7 +2755,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -3677.7,
+   "resolved_at": 1795909676
+  }
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x56165f5c4392da9f013c5e728cf0eec8c13d41855e0d9d4300680c0a4d480291|Yes": {
   "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x56165f5c4392da9f013c5e728cf0eec8c13d41855e0d9d4300680c0a4d480291|Yes",
@@ -2791,6 +2827,113 @@
   "category": "Elections & politics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1008.13,
+   "resolved_at": 1795909676
+  }
+ },
+ "0x4f97c2c6232305ea0766145c828b48a48021bfc1|0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23|No": {
+  "key": "0x4f97c2c6232305ea0766145c828b48a48021bfc1|0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23|No",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,690 bet",
+   "underdog @ 0.130",
+   "5 fills (accumulation)"
+  ],
+  "wallet": "0x4f97c2c6232305ea0766145c828b48a48021bfc1",
+  "name": "greatbang",
+  "outcome": "No",
+  "usd": 1690.0,
+  "shares": 13000.0,
+  "avg_price": 0.13,
+  "fills": 5,
+  "first_trade": 1795899668,
+  "last_trade": 1795900038,
+  "txs": [
+   "0x9e14c4dee9a35ff89cceddb71327a31f9f485241c7b0c500dbbf93391036226b",
+   "0x112723e5146e648c9691f3d6879186dd11aff91d6cd5af652dd35cb9c695fcbf",
+   "0xd227f5000af07109ba6c9e8a34bb7503973194d39934264035c7614d161734a0",
+   "0x15dff2c66c44d1c1d9b4cd3f0ff892b64718f93f6305f644db50c351b54b4d35",
+   "0x144a58bbbc7940896419c60119eb093764490e1c3263a04175b90c1e1e6d193e"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23",
+  "question": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+  "slug": "will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103",
+  "event": "next-prime-minister-of-spain-20260625005215443",
+  "category": "Elections & politics",
+  "flagged_at": 1795909507,
+  "updated_at": 1795909507,
+  "resolution": null
+ },
+ "0x718a30bd7193d6ecabdcf50be2611b032f580f3b|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes": {
+  "key": "0x718a30bd7193d6ecabdcf50be2611b032f580f3b|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$2,000 bet",
+   "underdog @ 0.133"
+  ],
+  "wallet": "0x718a30bd7193d6ecabdcf50be2611b032f580f3b",
+  "name": "AVerdaguer",
+  "outcome": "Yes",
+  "usd": 2000.0,
+  "shares": 15077.18,
+  "avg_price": 0.1327,
+  "fills": 1,
+  "first_trade": 1795899747,
+  "last_trade": 1795899747,
+  "txs": [
+   "0x78613f02427409596fdcd89521902ced04d1c3f65abddebff86427c5c3d846c3"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6",
+  "question": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+  "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
+  "event": "next-prime-minister-of-spain-20260625005215443",
+  "category": "Elections & politics",
+  "flagged_at": 1795909507,
+  "updated_at": 1795909507,
+  "resolution": null
+ },
+ "0x801a324ea2798b842e414f88895e9d0722b4df8f|0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23|No": {
+  "key": "0x801a324ea2798b842e414f88895e9d0722b4df8f|0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23|No",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$2,000 bet",
+   "underdog @ 0.138"
+  ],
+  "wallet": "0x801a324ea2798b842e414f88895e9d0722b4df8f",
+  "name": "Liberas",
+  "outcome": "No",
+  "usd": 2000.0,
+  "shares": 14469.72,
+  "avg_price": 0.1382,
+  "fills": 1,
+  "first_trade": 1795891956,
+  "last_trade": 1795891956,
+  "txs": [
+   "0x9e3175a4455f590ebb941c9ddac3ee4182b6e28a00a610dec7b8faf245a49d93"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x97c0b1316b8d9ba677414e8a682948e7560c1af60fc239b085a68cc467c21f23",
+  "question": "Will Alberto N\u00fa\u00f1ez Feij\u00f3o be the next Prime Minister of Spain?",
+  "slug": "will-alberto-nunez-feijoo-be-the-next-prime-minister-of-spain-20260625005710103",
+  "event": "next-prime-minister-of-spain-20260625005215443",
+  "category": "Elections & politics",
+  "flagged_at": 1795909507,
+  "updated_at": 1795909507,
   "resolution": null
  }
 }
