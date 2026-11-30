@@ -2046,25 +2046,25 @@
   "key": "0x2d235457f92f000bcc53ed1d98d3dc3b13b3295f|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
   "score": 8,
   "why": [
-   "wallet 0h old",
+   "wallet 70h old",
    "only 1 market(s) traded before",
-   "$1,560 bet",
-   "long shot @ 0.024"
+   "$1,622 bet",
+   "long shot @ 0.033"
   ],
   "wallet": "0x2d235457f92f000bcc53ed1d98d3dc3b13b3295f",
   "name": "short-pain-long-gain",
   "outcome": "Yes",
-  "usd": 1560.0,
-  "shares": 65000.0,
-  "avg_price": 0.024,
+  "usd": 1622.44,
+  "shares": 49164.7,
+  "avg_price": 0.033,
   "fills": 2,
-  "first_trade": 1795758390,
-  "last_trade": 1795772945,
+  "first_trade": 1796010334,
+  "last_trade": 1796010334,
   "txs": [
-   "0xd9fc0cc405eecee10509b53cfe3f2454686a243ab056a6fca1d8e3d6b2281da4",
-   "0xbe1425fa1e7a145b56a9ddbaa224e72b695f39dd99fe7fa30a7a8d3f9e4cfc1f"
+   "0xfbb4188c88e97b726076ea5d62513a765eba4ae5ec38254decd5f4e7b93f2b23",
+   "0xbfd22604499575185e122d45fd8b6e225c5ec7fe86660757694107d8b1d33bfe"
   ],
-  "age_h": 0.0,
+  "age_h": 70.0,
   "prior_markets": 1,
   "condition": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
   "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
@@ -2072,7 +2072,7 @@
   "event": "fed-decision-in-december-20260729232808632",
   "category": "Fed & macro",
   "flagged_at": 1795798147,
-  "updated_at": 1795798147,
+  "updated_at": 1796028047,
   "resolution": null
  },
  "0xbb4c81398ff390fa6459c1f88a0db5111c73527d|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes": {
@@ -2393,7 +2393,13 @@
   "category": "Elections & politics",
   "flagged_at": 1795829394,
   "updated_at": 1795984843,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2006.74,
+   "resolved_at": 1796028240
+  }
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0xa157fcc18df3d9ca0655349b496c2bda2f13756f69c94d1dbca487863b01486c|No": {
   "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0xa157fcc18df3d9ca0655349b496c2bda2f13756f69c94d1dbca487863b01486c|No",
@@ -3013,26 +3019,33 @@
   "key": "0x5ded5d9f1cc5b14d5264973525f38cd3762b8a91|0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75|Yes",
   "score": 7,
   "why": [
-   "wallet 66h old",
-   "$4,450 bet",
-   "long shot @ 0.088",
-   "3 fills (accumulation)"
+   "wallet 70h old",
+   "$21,388 bet",
+   "underdog @ 0.101",
+   "28 fills (accumulation)"
   ],
   "wallet": "0x5ded5d9f1cc5b14d5264973525f38cd3762b8a91",
   "name": "Magnacumlaude",
   "outcome": "Yes",
-  "usd": 4450.0,
-  "shares": 50434.3,
-  "avg_price": 0.0882,
-  "fills": 3,
-  "first_trade": 1795973486,
-  "last_trade": 1795973921,
+  "usd": 21387.63,
+  "shares": 210803.28,
+  "avg_price": 0.1015,
+  "fills": 28,
+  "first_trade": 1795985047,
+  "last_trade": 1795994443,
   "txs": [
-   "0x61d64b81b7f633f07bcdcd7075468544ae8c8e49655d8ca9f119e290197b7af8",
-   "0x4fc2cc0f29a8e893658330f3ed61136e5c4aac202d741ef58fdb1d81891b8782",
-   "0xbe369a3ef1619d962ac91ec2a80334f85a601a8bdd1a2a93b77f73caa6cbb1e2"
+   "0x7544ad934a316eb171c807623f4ac44f9bfcaf8ac4c33da280aeaec8678f99ef",
+   "0x6bc59daab9b218efcb9ff8a4bd72fc2dedea1e5febf39d96ecc8fd4bd03a4a42",
+   "0x5a5932d7535a75a314db233ca4a8381b1cf785bdae5977dd4ab14d20fd0a38df",
+   "0xef708c9fd3e1e45e67e96caa10d81bc648a106d8bcd1fb5902832df5e1cbbf27",
+   "0xdb81cc39273d219010a036c162f4f6511b8905ed03c5c4fb1ff7b3f746d1fec6",
+   "0x74d65a7e217d76b411b3ec1397bea4b0a1bfc78b93941ded98caf761dc8adc24",
+   "0x5f361532c3b726e7dea3a141047c3609fefe12095b05609bd886ef571e4e12b5",
+   "0x744e409cc3c9807c49ce3f7f7bc2ac2b5242db9f47a1e3f1fd9aeea5b5809eee",
+   "0x2b7a1a8c78dc904f4f723be97d965f3a3d43822404547f26f6a7161d37091866",
+   "0xa4a9302126cc37a821800f9388529c84dffc0c98e06a2047a442767f876b7b2b"
   ],
-  "age_h": 66.5,
+  "age_h": 69.7,
   "prior_markets": 13,
   "condition": "0x0f49db97f71c68b1e42a6d16e3de93d85dbf7d4148e3f018eb79e88554be9f75",
   "question": "Will Gavin Newsom win the 2028 Democratic presidential nomination?",
@@ -3040,7 +3053,7 @@
   "event": "democratic-presidential-nominee-2028",
   "category": "Elections & politics",
   "flagged_at": 1795984843,
-  "updated_at": 1795984843,
+  "updated_at": 1796028047,
   "resolution": null
  },
  "0x52514740254bbbe97965652a342909ed39f889d6|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes": {
