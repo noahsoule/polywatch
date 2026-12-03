@@ -103,7 +103,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1480.0,
+   "resolved_at": 1796284240
+  }
  },
  "0xc9e521d9291612a0ec1f0a0de4e586adae09719c|0x39037b0f4d68925a61cbc5b720f0825325d03a6d07cce28e12bd63187f1b3539|Yes": {
   "key": "0xc9e521d9291612a0ec1f0a0de4e586adae09719c|0x39037b0f4d68925a61cbc5b720f0825325d03a6d07cce28e12bd63187f1b3539|Yes",
@@ -674,7 +680,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2337.0,
+   "resolved_at": 1796284240
+  }
  },
  "0x359b4b363503170cf28177b176172b3293779465|0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c|Yes": {
   "key": "0x359b4b363503170cf28177b176172b3293779465|0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c|Yes",
@@ -865,7 +877,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -5080.74,
+   "resolved_at": 1796284240
+  }
  },
  "0xe5982977b7979d9196e0f8585399bcf8e8912f57|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No": {
   "key": "0xe5982977b7979d9196e0f8585399bcf8e8912f57|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No",
@@ -3600,6 +3618,146 @@
   "category": "Corporate",
   "flagged_at": 1796180393,
   "updated_at": 1796180393,
+  "resolution": null
+ },
+ "0xef9b0b21073ab38fbe17716839a139f5915ab0ad|0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec|No": {
+  "key": "0xef9b0b21073ab38fbe17716839a139f5915ab0ad|0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec|No",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,100 bet",
+   "underdog @ 0.238",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xef9b0b21073ab38fbe17716839a139f5915ab0ad",
+  "name": "puffyjaguar1680",
+  "outcome": "No",
+  "usd": 1100.0,
+  "shares": 4617.56,
+  "avg_price": 0.2382,
+  "fills": 3,
+  "first_trade": 1796184556,
+  "last_trade": 1796209994,
+  "txs": [
+   "0x9db2494a96cea2dd02cdded266708a977591d33155105dffa1ebdf6bd429b606",
+   "0x2412fd847e379baf30c479b43adabe03a64017657a3863732222ab084d0fa5c8",
+   "0x5bbaa3f231e58cf22a9cd873adcb52a2e5a064f4a0a5d584d8869ab0225cb319"
+  ],
+  "age_h": 0.2,
+  "prior_markets": 1,
+  "condition": "0xafefe6fc14ffb9bd92f2ad0578696345ed3484a566d393c16e717ccdc67c68ec",
+  "question": "Will Variational launch a token by December 31, 2026?",
+  "slug": "will-variational-launch-a-token-by-december-31-2026-577-621",
+  "event": "will-variational-launch-a-token-in-2025",
+  "category": "Other",
+  "flagged_at": 1796284035,
+  "updated_at": 1796284035,
+  "resolution": null
+ },
+ "0xea3c9016ea74cf5b4a22c80e4dab4b0759163658|0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696|Yes": {
+  "key": "0xea3c9016ea74cf5b4a22c80e4dab4b0759163658|0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696|Yes",
+  "score": 7,
+  "why": [
+   "wallet 1h old",
+   "3 markets traded before",
+   "$1,162 bet",
+   "long shot @ 0.076"
+  ],
+  "wallet": "0xea3c9016ea74cf5b4a22c80e4dab4b0759163658",
+  "name": "0xC598B75D9593F16F3038098ED08EFdD04d44670C-1766834471846",
+  "outcome": "Yes",
+  "usd": 1162.14,
+  "shares": 15225.97,
+  "avg_price": 0.0763,
+  "fills": 1,
+  "first_trade": 1796212796,
+  "last_trade": 1796212796,
+  "txs": [
+   "0xcb73b602209d31e350d95d4a03fd654e03a8e1253d83e77fcf69bf8dabd6d960"
+  ],
+  "age_h": 0.6,
+  "prior_markets": 3,
+  "condition": "0x684e5b72d4e407695397a79ed75ef37273c2655ca2548791a4153233d3744696",
+  "question": "Will NVIDIA be the largest company in the world by market cap on December 31?",
+  "slug": "will-nvidia-be-the-largest-company-in-the-world-by-market-cap-on-december-31-244",
+  "event": "largest-company-end-of-december-2026",
+  "category": "Corporate",
+  "flagged_at": 1796284035,
+  "updated_at": 1796284035,
+  "resolution": null
+ },
+ "0x6cae4cee8c86251e3d3883d3f835ba8897f33aa9|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes": {
+  "key": "0x6cae4cee8c86251e3d3883d3f835ba8897f33aa9|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes",
+  "score": 6,
+  "why": [
+   "wallet 22d old",
+   "6 markets traded before",
+   "$10,039 bet",
+   "underdog @ 0.140",
+   "17 fills (accumulation)"
+  ],
+  "wallet": "0x6cae4cee8c86251e3d3883d3f835ba8897f33aa9",
+  "name": "0xfb40c57e47ac03d69e6bf90b4d7d8eaceec8151a-1794257556832",
+  "outcome": "Yes",
+  "usd": 10039.18,
+  "shares": 71708.44,
+  "avg_price": 0.14,
+  "fills": 17,
+  "first_trade": 1796181805,
+  "last_trade": 1796250832,
+  "txs": [
+   "0xd34326a99ad00675810c4068163879cfbe7f2e47f97aad7beea66cb04d2c26c3",
+   "0x9e48ca8aabdd314a6c0c8e17cb809b7ecfaeb60d0f48011aecb99bf51eba0e0d",
+   "0x5d9a96bbcad17d82c70d5d3529f45981eb4dba11b6c1b8b2a2f93239e9fa806f",
+   "0xa3194745345860a3b14928ba557652100ea1b2f493d19a79d1bcf5ae9e33bd16",
+   "0xcad84dacf887acc3c0d9d0d96b4963a751c6cb7bf5ec4a6137934fbfc1c898a7",
+   "0xc670e0ebf15be73de4954059e53df8be84b58e7e2041559871396913cd80d6d4",
+   "0x0130acfc3e34f3fad792e03e7e04df456f237796c6c77e0431f6a6546dad17c8",
+   "0xae9b99e910f4f00c0ab5005c27a5f379c21de197ecd425236508f3c441868f20",
+   "0x26ba779a9d642fcda02bff645ccf00c47d3879e9d79d34cfe896674672912d6b",
+   "0x1a9ec62886a307c422d67e4024f599c659f540a60bd3658761078f6132cd4c52"
+  ],
+  "age_h": 534.1,
+  "prior_markets": 6,
+  "condition": "0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8",
+  "question": "Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?",
+  "slug": "will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "flagged_at": 1796284035,
+  "updated_at": 1796284035,
+  "resolution": null
+ },
+ "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x1d150c06ff0cdcd893fbd6f52078add1c16086efea6071a66d16a89a9a939e38|Yes": {
+  "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x1d150c06ff0cdcd893fbd6f52078add1c16086efea6071a66d16a89a9a939e38|Yes",
+  "score": 6,
+  "why": [
+   "wallet 129h old",
+   "$1,076 bet",
+   "long shot @ 0.048"
+  ],
+  "wallet": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77",
+  "name": "mopeyhyena7148",
+  "outcome": "Yes",
+  "usd": 1076.46,
+  "shares": 22472.95,
+  "avg_price": 0.0479,
+  "fills": 1,
+  "first_trade": 1796272430,
+  "last_trade": 1796272430,
+  "txs": [
+   "0x61d336d8c4a427c140ea5d388927bda1bbc9ed5b24cff92011557f7c24a2b408"
+  ],
+  "age_h": 129.1,
+  "prior_markets": 32,
+  "condition": "0x1d150c06ff0cdcd893fbd6f52078add1c16086efea6071a66d16a89a9a939e38",
+  "question": "Will the RSA-2048 challenge number be factored by March 31, 2027?",
+  "slug": "will-rsa-2048-be-factored-by-march-31-2027",
+  "event": "will-rsa-2048-be-factored-by",
+  "category": "Other",
+  "flagged_at": 1796284035,
+  "updated_at": 1796284035,
   "resolution": null
  }
 }
