@@ -3976,5 +3976,79 @@
   "flagged_at": 1796371325,
   "updated_at": 1796371325,
   "resolution": null
+ },
+ "0x3c22e8427e0331f6058cc40c771c670253d56061|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes": {
+  "key": "0x3c22e8427e0331f6058cc40c771c670253d56061|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$5,000 bet",
+   "long shot @ 0.022"
+  ],
+  "wallet": "0x3c22e8427e0331f6058cc40c771c670253d56061",
+  "name": "klutzylion6173",
+  "outcome": "Yes",
+  "usd": 5000.0,
+  "shares": 231944.67,
+  "avg_price": 0.0216,
+  "fills": 1,
+  "first_trade": 1796408582,
+  "last_trade": 1796408582,
+  "txs": [
+   "0x9ce1028c351cd682f43426df854f90b4c9ba1a4fea2d544bc69e4aed74e2e8ae"
+  ],
+  "age_h": 0.1,
+  "prior_markets": 1,
+  "condition": "0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e",
+  "question": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+  "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+  "event": "fed-decision-in-december-20260729232808632",
+  "category": "Fed & macro",
+  "flagged_at": 1796417915,
+  "updated_at": 1796417915,
+  "resolution": null
+ },
+ "0x8f28821a0be0f8d51bdb46a9a6295e8069edcae2|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
+  "key": "0x8f28821a0be0f8d51bdb46a9a6295e8069edcae2|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
+  "score": 7,
+  "why": [
+   "wallet 18d old",
+   "8 markets traded before",
+   "$8,191 bet",
+   "long shot @ 0.016",
+   "42 fills (accumulation)"
+  ],
+  "wallet": "0x8f28821a0be0f8d51bdb46a9a6295e8069edcae2",
+  "name": "82727skjwojq",
+  "outcome": "Yes",
+  "usd": 8191.3,
+  "shares": 505417.95,
+  "avg_price": 0.0162,
+  "fills": 42,
+  "first_trade": 1796374950,
+  "last_trade": 1796404471,
+  "txs": [
+   "0x3cde4e531893a78a0489a8765db66d9830ba8e0205066e06a308bc849a6dee93",
+   "0x588d04b6731ecf69501a504738de1da23ce6f1fd4f026d1d70a4a85213e93a6c",
+   "0x6019123c519837e1821f5afe28cc01f45be8a40d72408b85588521a77f1799b1",
+   "0x5627ae1796e5916649614aa3ef0538f8aa5c4e9a85404fde69e1e2ea589f1180",
+   "0xd8f79caa795e349c429eafff37fa4bf404ddf63f7dba721efea35f87dc120a15",
+   "0xb85b761468b2a5c7ed046762bd0fb8e0c3d09746cbbc1a1610583325706c9e0e",
+   "0x4b8ed246862a90b7f9368ed7615946ae621a87589be3d2d12281809aa61aa069",
+   "0x6ff243b961f395cf0a4b7f5858892cd923e6e6102c32cfc7be6814e6754a2b41",
+   "0x690feee8e01297d2b36fa1e5d31814a96feb8a0a489cbec186fb299054b3b89b",
+   "0x0b2f74c3e398f1f778fbc8b98fb2ca8b519dd4e712573085ada2a93a82b0949e"
+  ],
+  "age_h": 425.4,
+  "prior_markets": 8,
+  "condition": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+  "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "event": "fed-decision-in-december-20260729232808632",
+  "category": "Fed & macro",
+  "flagged_at": 1796417915,
+  "updated_at": 1796417915,
+  "resolution": null
  }
 }
