@@ -4050,5 +4050,38 @@
   "flagged_at": 1796417915,
   "updated_at": 1796417915,
   "resolution": null
+ },
+ "0xaaa174d0e12cbae73e9aec8f7e821e846c82550a|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No": {
+  "key": "0xaaa174d0e12cbae73e9aec8f7e821e846c82550a|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,131 bet",
+   "underdog @ 0.122"
+  ],
+  "wallet": "0xaaa174d0e12cbae73e9aec8f7e821e846c82550a",
+  "name": "",
+  "outcome": "No",
+  "usd": 1131.0,
+  "shares": 9272.39,
+  "avg_price": 0.122,
+  "fills": 2,
+  "first_trade": 1796453038,
+  "last_trade": 1796453086,
+  "txs": [
+   "0x1133478317cf0d3b77ca04ea2f0a05595bfde396cc690bbce4de3e12ba4f9f6e",
+   "0x811ae8d31e9313478c823ba5553719b989f3e7229a92c6dc7f207add0a4bc7f0"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d",
+  "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+  "slug": "will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party",
+  "event": "next-general-secretary-of-the-chinese-communist-party",
+  "category": "Elections & politics",
+  "flagged_at": 1796457605,
+  "updated_at": 1796457605,
+  "resolution": null
  }
 }
