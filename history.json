@@ -4113,5 +4113,40 @@
   "flagged_at": 1796543264,
   "updated_at": 1796543264,
   "resolution": null
+ },
+ "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
+  "key": "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes",
+  "score": 8,
+  "why": [
+   "wallet 137h old",
+   "7 markets traded before",
+   "$1,643 bet",
+   "long shot @ 0.047",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae",
+  "name": "FlambyMaxing",
+  "outcome": "Yes",
+  "usd": 1643.1,
+  "shares": 34662.21,
+  "avg_price": 0.0474,
+  "fills": 3,
+  "first_trade": 1796573227,
+  "last_trade": 1796585138,
+  "txs": [
+   "0x3a35d4c61609fa4e80ccbb2e9221c69c9d5ad07138168697c48ce49f1e49165b",
+   "0x6b8432d424dbf3da3810179dbb1af138c0f9f2218be315d937c1cd4d24861a09",
+   "0x328d9bc22a942fdccd2c12c2f9b1c21a48e22d3769be6845fb6304ae1632ff37"
+  ],
+  "age_h": 137.1,
+  "prior_markets": 7,
+  "condition": "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b",
+  "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+  "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "flagged_at": 1796589740,
+  "updated_at": 1796589740,
+  "resolution": null
  }
 }

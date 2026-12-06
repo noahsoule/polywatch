@@ -208,5 +208,15 @@
   "new": 1,
   "resolved": 0,
   "window_h": 12.12
+ },
+ {
+  "at": 1796589740,
+  "duration_s": 170,
+  "markets": 1324,
+  "errors": 0,
+  "hits": 2,
+  "new": 1,
+  "resolved": 0,
+  "window_h": 13.91
  }
 ]
