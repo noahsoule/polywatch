@@ -4081,5 +4081,37 @@
   "flagged_at": 1796457605,
   "updated_at": 1796457605,
   "resolution": null
+ },
+ "0x0e4e108c3ba17de23b3e617afb014db6a69474ef|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
+  "key": "0x0e4e108c3ba17de23b3e617afb014db6a69474ef|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$2,161 bet",
+   "long shot @ 0.017"
+  ],
+  "wallet": "0x0e4e108c3ba17de23b3e617afb014db6a69474ef",
+  "name": "dumpylobster6337",
+  "outcome": "Yes",
+  "usd": 2161.37,
+  "shares": 126158.76,
+  "avg_price": 0.0171,
+  "fills": 1,
+  "first_trade": 1796542746,
+  "last_trade": 1796542746,
+  "txs": [
+   "0xa4bbfbe2be2146cde8621bcc192f2a4c9fd26226888000769d304079426145ab"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0",
+  "question": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+  "event": "fed-decision-in-december-20260729232808632",
+  "category": "Fed & macro",
+  "flagged_at": 1796543264,
+  "updated_at": 1796543264,
+  "resolution": null
  }
 }
