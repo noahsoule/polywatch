@@ -5384,7 +5384,13 @@
   "category": "Other",
   "flagged_at": 1796872762,
   "updated_at": 1796872762,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1320.4,
+   "resolved_at": 1796944016
+  }
  },
  "0xde08226dad08854372e6992d661f4d2715950ad0|0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca|Yes": {
   "key": "0xde08226dad08854372e6992d661f4d2715950ad0|0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca|Yes",
@@ -5418,6 +5424,77 @@
   "category": "Other",
   "flagged_at": 1796872762,
   "updated_at": 1796872762,
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1199.36,
+   "resolved_at": 1796944016
+  }
+ },
+ "0x9533e5e84be23029047076d320025d7be46cd9a3|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No": {
+  "key": "0x9533e5e84be23029047076d320025d7be46cd9a3|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,098 bet",
+   "long shot @ 0.044"
+  ],
+  "wallet": "0x9533e5e84be23029047076d320025d7be46cd9a3",
+  "name": "wittylynx1777",
+  "outcome": "No",
+  "usd": 1098.0,
+  "shares": 24733.66,
+  "avg_price": 0.0444,
+  "fills": 2,
+  "first_trade": 1796903526,
+  "last_trade": 1796903526,
+  "txs": [
+   "0x6d08100b27fb55feef64ac7ef785ba7dcb021468fb1ded90263cd6b8c035b144",
+   "0x32515e7e7e7b90e6ea9ad5f1bb310b405a52f6105bae6975f70e578c36a907bb"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+  "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+  "slug": "will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+  "event": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+  "category": "Geopolitics",
+  "flagged_at": 1796943873,
+  "updated_at": 1796943873,
+  "resolution": null
+ },
+ "0x1534673b11b6bb3445d6d2708e6f10a6b3b1284d|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No": {
+  "key": "0x1534673b11b6bb3445d6d2708e6f10a6b3b1284d|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,000 bet",
+   "long shot @ 0.020"
+  ],
+  "wallet": "0x1534673b11b6bb3445d6d2708e6f10a6b3b1284d",
+  "name": "peppyferret7559",
+  "outcome": "No",
+  "usd": 1000.0,
+  "shares": 50000.0,
+  "avg_price": 0.02,
+  "fills": 1,
+  "first_trade": 1796877585,
+  "last_trade": 1796877585,
+  "txs": [
+   "0x1468abeedc8e53ad72e1af872017abd5437a482ab096bad8868d2e24cf7059ce"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4",
+  "question": "Will Gadi Eizenkot be the next Prime Minister of Israel?",
+  "slug": "will-gadi-eizenkot-be-the-next-prime-minister-of-israel",
+  "event": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+  "category": "Geopolitics",
+  "flagged_at": 1796943873,
+  "updated_at": 1796943873,
   "resolution": null
  }
 }
