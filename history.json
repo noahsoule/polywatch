@@ -176,7 +176,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1154.16,
+   "resolved_at": 1796872904
+  }
  },
  "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes": {
   "key": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes",
@@ -217,7 +223,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -8445.85,
+   "resolved_at": 1796872904
+  }
  },
  "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30|0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8|No": {
   "key": "0x7ad3d7e5cda50dbe1fc5c29a1ffc2f61a9232e30|0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8|No",
@@ -258,7 +270,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -6172.62,
+   "resolved_at": 1796872904
+  }
  },
  "0x4e3a66fb7f59aba0257e0ef906b30cdaa6c09d88|0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b|Yes": {
   "key": "0x4e3a66fb7f59aba0257e0ef906b30cdaa6c09d88|0xbb4d51e6364066d92eb6f9b8413dd7193de70966736044463b205834805a1f3b|Yes",
@@ -380,7 +398,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1234.85,
+   "resolved_at": 1796872904
+  }
  },
  "0x55a3eb8da96daf83df0b616649e54b3bf985d4ab|0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c|Yes": {
   "key": "0x55a3eb8da96daf83df0b616649e54b3bf985d4ab|0xd65891729ce093cc12236856837eba1a0872fc7998fd4294c21346f7db68079c|Yes",
@@ -493,7 +517,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1958.46,
+   "resolved_at": 1796872904
+  }
  },
  "0xae82533b2c0bd4d8e36c59744094a29874bb26b8|0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7|Yes": {
   "key": "0xae82533b2c0bd4d8e36c59744094a29874bb26b8|0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7|Yes",
@@ -979,7 +1009,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -3223.27,
+   "resolved_at": 1796872904
+  }
  },
  "0x67808aa2ada9a19578ad532f1ced7450cb675657|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No": {
   "key": "0x67808aa2ada9a19578ad532f1ced7450cb675657|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No",
@@ -1157,7 +1193,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -24496.71,
+   "resolved_at": 1796872904
+  }
  },
  "0x36625d44b2dc4c12a7da717da2a13af383fbd710|0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4|Yes": {
   "key": "0x36625d44b2dc4c12a7da717da2a13af383fbd710|0xd9fb1184af0064e5e34b129f5b79afa5a17b7e32f2953ab05efed82315fee6d4|Yes",
@@ -1269,7 +1311,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795536739,
   "updated_at": 1795536739,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2700.0,
+   "resolved_at": 1796872904
+  }
  },
  "0x69b2088ae84ac761a396642cf1ff05ef9f33474c|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No": {
   "key": "0x69b2088ae84ac761a396642cf1ff05ef9f33474c|0xe66f6bc1b92d873779c2ffd142511c29492602a732a49e4b1c2bef1653149f24|No",
@@ -1605,7 +1653,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795633078,
   "updated_at": 1795633078,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -8766.95,
+   "resolved_at": 1796872904
+  }
  },
  "0xe26d997e7a86e6561322d9d96c7f31c3b8a1d40d|0x2343926c89946f2e3abe1511dd38a026ca9176b96d6554ec6d7ae5b1a59a6ef9|Yes": {
   "key": "0xe26d997e7a86e6561322d9d96c7f31c3b8a1d40d|0x2343926c89946f2e3abe1511dd38a026ca9176b96d6554ec6d7ae5b1a59a6ef9|Yes",
@@ -1865,7 +1919,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795711926,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -9882.95,
+   "resolved_at": 1796872904
+  }
  },
  "0x2f6fc8d8e075e3ddd09c3bfb49ac7f9469b9fc8d|0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46|Yes": {
   "key": "0x2f6fc8d8e075e3ddd09c3bfb49ac7f9469b9fc8d|0xe944062b6d02b59c5f6c39cd4d35538918053c0c7e5f8d7fa0ab1d4edb9baa46|Yes",
@@ -2109,7 +2169,13 @@
   "category": "Fed & macro",
   "flagged_at": 1795798147,
   "updated_at": 1796028047,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1622.44,
+   "resolved_at": 1796872904
+  }
  },
  "0xbb4c81398ff390fa6459c1f88a0db5111c73527d|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes": {
   "key": "0xbb4c81398ff390fa6459c1f88a0db5111c73527d|0x91e20860241f7c90fcff5ec348a68f953bd66a02d5662ac26cab32ac1f904be6|Yes",
@@ -3270,7 +3336,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796092359,
   "updated_at": 1796180393,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -5753.89,
+   "resolved_at": 1796872904
+  }
  },
  "0x80b7f69339123a68ce934e581c030af98f8ab80f|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes": {
   "key": "0x80b7f69339123a68ce934e581c030af98f8ab80f|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes",
@@ -3411,7 +3483,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796180393,
   "updated_at": 1796180393,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -5536.01,
+   "resolved_at": 1796872904
+  }
  },
  "0xac82f18bc027a549844295476e484c41753702c3|0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56|Yes": {
   "key": "0xac82f18bc027a549844295476e484c41753702c3|0xce610556ec78cfd7894f4169d91fe70e31c2fb49f927fffd7fe7d06530f88d56|Yes",
@@ -3802,7 +3880,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796371325,
   "updated_at": 1796371325,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2475.13,
+   "resolved_at": 1796872904
+  }
  },
  "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes": {
   "key": "0x8ac5587343a63a2b0df2ba8e70489bbaeb85c897|0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37|Yes",
@@ -4008,7 +4092,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796417915,
   "updated_at": 1796417915,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -5000.0,
+   "resolved_at": 1796872904
+  }
  },
  "0x8f28821a0be0f8d51bdb46a9a6295e8069edcae2|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
   "key": "0x8f28821a0be0f8d51bdb46a9a6295e8069edcae2|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
@@ -4050,7 +4140,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796417915,
   "updated_at": 1796417915,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -8191.3,
+   "resolved_at": 1796872904
+  }
  },
  "0xaaa174d0e12cbae73e9aec8f7e821e846c82550a|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No": {
   "key": "0xaaa174d0e12cbae73e9aec8f7e821e846c82550a|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No",
@@ -4117,7 +4213,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796543264,
   "updated_at": 1796543264,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2161.37,
+   "resolved_at": 1796872904
+  }
  },
  "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
   "key": "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes",
@@ -4219,7 +4321,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796632304,
   "updated_at": 1796632304,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -4374.62,
+   "resolved_at": 1796872904
+  }
  },
  "0x26c6ecb78fad1f31375bb09e4e5ef10556d53027|0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8|No": {
   "key": "0x26c6ecb78fad1f31375bb09e4e5ef10556d53027|0x8a4196617dcb703e49d9bb36d3847bf6a75fd364dbd19f8d408ac944bf1a03d8|No",
@@ -4252,7 +4360,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796632304,
   "updated_at": 1796632304,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -3704.68,
+   "resolved_at": 1796872904
+  }
  },
  "0x0d1bfcee40df0980af55dfd50a687f3b15ed5626|0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37|Yes": {
   "key": "0x0d1bfcee40df0980af55dfd50a687f3b15ed5626|0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37|Yes",
@@ -4374,7 +4488,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796632304,
   "updated_at": 1796632304,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1273.9,
+   "resolved_at": 1796872904
+  }
  },
  "0x1337c68978b6cac4f1b85a5556313eb3325baf38|0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37|Yes": {
   "key": "0x1337c68978b6cac4f1b85a5556313eb3325baf38|0x575d41dd1659790a3d92bcd3c078d5d6a9f0f5d16c9a828e600cc85d1d08ea37|Yes",
@@ -4439,7 +4559,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796696193,
   "updated_at": 1796696193,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1979.03,
+   "resolved_at": 1796872904
+  }
  },
  "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b|Yes": {
   "key": "0x4b8c0d311f0758f0826fc49ea7ea7d00e662f5ae|0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b|Yes",
@@ -4780,7 +4906,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796755472,
   "updated_at": 1796755472,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1140.44,
+   "resolved_at": 1796872904
+  }
  },
  "0x72c3594784ab9e32c161970a68e6a98755a03384|0x4c2094a8d7c613e051769685649be978d46f9ea990b80f6fbb9b012e5964d1b9|Yes": {
   "key": "0x72c3594784ab9e32c161970a68e6a98755a03384|0x4c2094a8d7c613e051769685649be978d46f9ea990b80f6fbb9b012e5964d1b9|Yes",
@@ -4863,7 +4995,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -8017.22,
+   "resolved_at": 1796872904
+  }
  },
  "0x023f191f507f283fae3f2f134a5a8f0694e103b2|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes": {
   "key": "0x023f191f507f283fae3f2f134a5a8f0694e103b2|0xa5f8a44504de30fa36fff2406b2b27b3d15476ed50448e4fc3ead4861d8a5e3e|Yes",
@@ -4902,7 +5040,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1933.69,
+   "resolved_at": 1796872904
+  }
  },
  "0x4b2b13657724b2ead87da8ab852ada6f5c98af53|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
   "key": "0x4b2b13657724b2ead87da8ab852ada6f5c98af53|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
@@ -4934,7 +5078,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -4932.99,
+   "resolved_at": 1796872904
+  }
  },
  "0x13ef2e721324952cff15eaaa81d6b7adfb881457|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
   "key": "0x13ef2e721324952cff15eaaa81d6b7adfb881457|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
@@ -4966,7 +5116,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -4140.05,
+   "resolved_at": 1796872904
+  }
  },
  "0xb42f79cf912b536dde90d78f0ce82f1166e8cc0e|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
   "key": "0xb42f79cf912b536dde90d78f0ce82f1166e8cc0e|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
@@ -4998,7 +5154,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2380.0,
+   "resolved_at": 1796872904
+  }
  },
  "0x0a0b09c1e57038cb523f1df613d591c8664d6fe4|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes": {
   "key": "0x0a0b09c1e57038cb523f1df613d591c8664d6fe4|0x723822eb2b143cee54c0bd7c1efba322b21f0051984c266df8879c394f1011c0|Yes",
@@ -5031,7 +5193,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1650.0,
+   "resolved_at": 1796872904
+  }
  },
  "0x3aa8dabb6046433dc615f52997fefd4f61a9826c|0xf17ad24eb4ad57926495b114149c765b9b95bc286eadc91cbbfa901ceb10d0b8|Yes": {
   "key": "0x3aa8dabb6046433dc615f52997fefd4f61a9826c|0xf17ad24eb4ad57926495b114149c765b9b95bc286eadc91cbbfa901ceb10d0b8|Yes",
@@ -5066,7 +5234,13 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1403.08,
+   "resolved_at": 1796872904
+  }
  },
  "0x0a0b09c1e57038cb523f1df613d591c8664d6fe4|0x0bbe79a986a3f84ea82ebe714159fcfaa488f80df878599e2cd9297ea57ee60f|Yes": {
   "key": "0x0a0b09c1e57038cb523f1df613d591c8664d6fe4|0x0bbe79a986a3f84ea82ebe714159fcfaa488f80df878599e2cd9297ea57ee60f|Yes",
@@ -5131,6 +5305,119 @@
   "category": "Fed & macro",
   "flagged_at": 1796816440,
   "updated_at": 1796816440,
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1000.0,
+   "resolved_at": 1796872904
+  }
+ },
+ "0x138fce66178b996650d8da53fc8302d611cdae9b|0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636|Yes": {
+  "key": "0x138fce66178b996650d8da53fc8302d611cdae9b|0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636|Yes",
+  "score": 7,
+  "why": [
+   "wallet 147h old",
+   "only 2 market(s) traded before",
+   "$1,000 bet",
+   "underdog @ 0.228"
+  ],
+  "wallet": "0x138fce66178b996650d8da53fc8302d611cdae9b",
+  "name": "Elikfedik",
+  "outcome": "Yes",
+  "usd": 1000.0,
+  "shares": 4391.52,
+  "avg_price": 0.2277,
+  "fills": 1,
+  "first_trade": 1796826381,
+  "last_trade": 1796826381,
+  "txs": [
+   "0x6510a7e77bda250c58d0008733f2a4325d4683415cb3246e6b5565400d883c43"
+  ],
+  "age_h": 147.3,
+  "prior_markets": 2,
+  "condition": "0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636",
+  "question": "Will Vesna Spasojevi\u0107 Brki\u0107 be the next Prime Minister of Serbia?",
+  "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+  "event": "next-prime-minister-of-serbia-20260629223938642",
+  "category": "Elections & politics",
+  "flagged_at": 1796872762,
+  "updated_at": 1796872762,
+  "resolution": null
+ },
+ "0xde08226dad08854372e6992d661f4d2715950ad0|0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5|Yes": {
+  "key": "0xde08226dad08854372e6992d661f4d2715950ad0|0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5|Yes",
+  "score": 6,
+  "why": [
+   "wallet 121h old",
+   "$1,320 bet",
+   "underdog @ 0.186",
+   "10 fills (accumulation)"
+  ],
+  "wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+  "name": "sternharper",
+  "outcome": "Yes",
+  "usd": 1320.4,
+  "shares": 7086.01,
+  "avg_price": 0.1863,
+  "fills": 10,
+  "first_trade": 1796818401,
+  "last_trade": 1796848469,
+  "txs": [
+   "0x2878ce8b6920847f6562532d6b1671af4dd6c0c51dec91a8e0d3fa2dc897457d",
+   "0x0cb84f94c6b5c28af4947c27568c7e8e4895b54b9c6a0eee4b7ee0c841d20c32",
+   "0xd0dcef98a2a0305122901004b73c8aaef3af51fa92eccecbb3973c79e8b1fbd9",
+   "0xa5b91c5f0ed16f7242b6e74eb35675bdbd88d9398af5c4990aac86b726f09df4",
+   "0x026e447a1ecdb0b653ca186ba62cd9594b0cb7927545630e2c41a0b3776d27c4",
+   "0xbb35ebbb419f048bd2bc8744d57fb848d592095862aff72b0054afa0003a7f5f",
+   "0x4b24fcf25b34c603daea201ea75cbc5dd6b52c8cae11b75d8bb55b31000aa7d1",
+   "0x0915ef65529bb465b7080f329f28a5aae7d85f0dafe123315ad59e0ab44fde37",
+   "0xb0404fe89f7046d9188fbc7e32e97feded9119fa544f199d73d4219da2b4acd6",
+   "0xb34c8efdbfee632aa47aaac8dcd28fa5f8cec9ea9654500cd87a63e5d357f21a"
+  ],
+  "age_h": 120.9,
+  "prior_markets": 139,
+  "condition": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
+  "question": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+  "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
+  "event": "time-person-of-the-year-2026",
+  "category": "Other",
+  "flagged_at": 1796872762,
+  "updated_at": 1796872762,
+  "resolution": null
+ },
+ "0xde08226dad08854372e6992d661f4d2715950ad0|0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca|Yes": {
+  "key": "0xde08226dad08854372e6992d661f4d2715950ad0|0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca|Yes",
+  "score": 6,
+  "why": [
+   "wallet 133h old",
+   "$1,199 bet",
+   "underdog @ 0.177",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
+  "name": "sternharper",
+  "outcome": "Yes",
+  "usd": 1199.36,
+  "shares": 6767.72,
+  "avg_price": 0.1772,
+  "fills": 3,
+  "first_trade": 1796861419,
+  "last_trade": 1796861732,
+  "txs": [
+   "0xf236ad40e89c243c7071ae06d4687612f0e8d91f4c86a51151a16428ab408d57",
+   "0x3b0372edb31c593175c9332d360012e79f383ae53c2fcb3d32b71d0890015bd1",
+   "0xb2dc922eeec6c4cd04148ca3678a5e8b4f8e0230b3c571d0a62ff8caa45bf3b5"
+  ],
+  "age_h": 132.9,
+  "prior_markets": 181,
+  "condition": "0x66c019714a598f639a16c982d67a99258cbbb5173a1025456bab971d88fdddca",
+  "question": "Will Jon Ossoff be TIME Person of the Year 2026?",
+  "slug": "will-jon-ossoff-be-time-person-of-the-year-2026",
+  "event": "time-person-of-the-year-2026",
+  "category": "Other",
+  "flagged_at": 1796872762,
+  "updated_at": 1796872762,
   "resolution": null
  }
 }
