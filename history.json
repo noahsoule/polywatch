@@ -2345,7 +2345,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795829394,
   "updated_at": 1795829394,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2812.63,
+   "resolved_at": 1797002693
+  }
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x405a426de0bc2ba64747ef4317787876bba0acb9a3cbb5d140c359d10cc90c7e|No": {
   "key": "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x405a426de0bc2ba64747ef4317787876bba0acb9a3cbb5d140c359d10cc90c7e|No",
@@ -3374,7 +3380,13 @@
   "category": "Geopolitics",
   "flagged_at": 1796092359,
   "updated_at": 1796092359,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1396.0,
+   "resolved_at": 1797002693
+  }
  },
  "0x5ded5d9f1cc5b14d5264973525f38cd3762b8a91|0xf8446923a5100797caa47c0d0502d2403568d45ccddc995f2aa56a8611dcb024|Yes": {
   "key": "0x5ded5d9f1cc5b14d5264973525f38cd3762b8a91|0xf8446923a5100797caa47c0d0502d2403568d45ccddc995f2aa56a8611dcb024|Yes",
@@ -3631,7 +3643,13 @@
   "category": "Geopolitics",
   "flagged_at": 1796180393,
   "updated_at": 1796180393,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -11533.81,
+   "resolved_at": 1797002693
+  }
  },
  "0x589d5244ee7412ba71e7413e6c0522593cd0624b|0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4|Yes": {
   "key": "0x589d5244ee7412ba71e7413e6c0522593cd0624b|0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4|Yes",
@@ -3921,7 +3939,13 @@
   "category": "Geopolitics",
   "flagged_at": 1796371325,
   "updated_at": 1796371325,
-  "resolution": null
+  "resolution": {
+   "winner": "No",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1336.71,
+   "resolved_at": 1797002693
+  }
  },
  "0xdae0ec3a6c9ad2ac53528aa2377196f41f2073b7|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
   "key": "0xdae0ec3a6c9ad2ac53528aa2377196f41f2073b7|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes",
@@ -5463,7 +5487,13 @@
   "category": "Geopolitics",
   "flagged_at": 1796943873,
   "updated_at": 1796943873,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1098.0,
+   "resolved_at": 1797002693
+  }
  },
  "0x1534673b11b6bb3445d6d2708e6f10a6b3b1284d|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No": {
   "key": "0x1534673b11b6bb3445d6d2708e6f10a6b3b1284d|0xdbe93b5a701f36076a560fa4b9ba59e365a6e8e2ea6a83764640010657277ca4|No",
@@ -5495,6 +5525,88 @@
   "category": "Geopolitics",
   "flagged_at": 1796943873,
   "updated_at": 1796943873,
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1000.0,
+   "resolved_at": 1797002693
+  }
+ },
+ "0xe58dbd161dfcf6e8245484a16d3bc948d151cf4f|0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e|Yes": {
+  "key": "0xe58dbd161dfcf6e8245484a16d3bc948d151cf4f|0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "only 1 market(s) traded before",
+   "$1,981 bet",
+   "underdog @ 0.128",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xe58dbd161dfcf6e8245484a16d3bc948d151cf4f",
+  "name": "hairyfalcon4969",
+  "outcome": "Yes",
+  "usd": 1980.97,
+  "shares": 15472.0,
+  "avg_price": 0.128,
+  "fills": 3,
+  "first_trade": 1796953794,
+  "last_trade": 1796956801,
+  "txs": [
+   "0x4f0bfa86c234c19706f8464c0c97c033b21aaba4ab57b0237208206dbadd6d9e",
+   "0xd63a1417e2f75d5932728979865bbc7a8bed8b4c9a2c0c1b9c374c179d69efda",
+   "0xb31942cc5d67facb982e637619f9c9f02e1fc1afbb07b1b346cdcbfd030d6e57"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 1,
+  "condition": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+  "question": "Government shutdown by December 12?",
+  "slug": "government-shutdown-by-december-12",
+  "event": "government-shutdown-by",
+  "category": "Other",
+  "flagged_at": 1797002547,
+  "updated_at": 1797002547,
+  "resolution": null
+ },
+ "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No": {
+  "key": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No",
+  "score": 8,
+  "why": [
+   "wallet 14h old",
+   "only 1 market(s) traded before",
+   "$1,187 bet",
+   "underdog @ 0.134",
+   "9 fills (accumulation)"
+  ],
+  "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
+  "name": "snootywolf3638",
+  "outcome": "No",
+  "usd": 1187.3,
+  "shares": 8870.73,
+  "avg_price": 0.1338,
+  "fills": 9,
+  "first_trade": 1796953444,
+  "last_trade": 1796997042,
+  "txs": [
+   "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
+   "0x488a99f560e94cfb5f68d00b075467d257172879242e2c4499531d1c582546b7",
+   "0x1de2b0677e0fce0cc88f224e78795af61dd5236581233cc7102cdb0f4ccdc754",
+   "0xb39e34a9bbcc26b2e4cbd68561d340eccdb0454a098ccaa827c1a2fcc917eef8",
+   "0x44718e5479e74e809e41d608e1f187c6ebd275f08f9905d252d1a771370a797f",
+   "0x3aee97436f239bb3ff4d64b2100cb4084eb76ae3cecc88a4fd705e31c959e6bf",
+   "0x4693634f4f10d133731aa5a39a6b6ae95888e4cee9c747cbe0b46e1a8af637e2",
+   "0x58af91c32f2488c1befb7a6c0ac768fb410f2028fdae6c852c4106097790258d",
+   "0xb380a9b08953a6c69d19d6610206175d87841e702c9b883108c00cf830cc742e"
+  ],
+  "age_h": 13.6,
+  "prior_markets": 1,
+  "condition": "0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d",
+  "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
+  "slug": "will-xi-jinping-be-the-next-general-secretary-of-the-chinese-communist-party",
+  "event": "next-general-secretary-of-the-chinese-communist-party",
+  "category": "Elections & politics",
+  "flagged_at": 1797002547,
+  "updated_at": 1797002547,
   "resolution": null
  }
 }
