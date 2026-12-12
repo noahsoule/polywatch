@@ -206,14 +206,14 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     <h2>Methodology</h2>
     <p class="disclaimer">Polywatch surfaces <b>statistical patterns</b> in public trading data. A flagged wallet hasn't been shown to have traded on non-public information; many flags will be lucky guesses, hedges, or new users. Wallets are pseudonymous Polymarket accounts.</p>
     <h3>Which markets</h3>
-    <p>Four times a day the scanner checks open Polymarket markets with at least $10k of volume where a small group could know the outcome before the public: executive and government appointments, corporate actions, rulings, central-bank decisions, military action, award results, and what public figures will say or post. Crypto price, weather and sports markets are excluded.</p>
+    <p>Four times a day the scanner checks Polymarket markets that are open, or have closed since the previous scan, with at least $10k of volume where a small group could know the outcome before the public: executive and government appointments, corporate actions, rulings, central-bank decisions, military action, award results, and what public figures will say or post. Crypto price, weather and sports markets are excluded.</p>
     <h3>What gets scored</h3>
-    <p>Every buy at a price of 0.25 or less since the previous scan, including resting limit orders. Buys are summed per wallet, market and outcome. Positions under $1,000 are ignored. Wallet age and diversification are measured as of the first flagged trade.</p>
+    <p>Every buy at a price of 0.25 or less in the last 72 hours, including resting limit orders. Buys are summed per wallet, market and outcome, and a flagged position keeps growing as the wallet buys more. Positions under $1,000 are ignored. Wallet age and diversification are measured as of the first flagged trade.</p>
     <table>
       <thead><tr><th>Signal</th><th class="num">Points</th></tr></thead>
       <tbody>
         <tr><td>Wallet less than 7 days old (less than 30 days)</td><td class="num">3 (1)</td></tr>
-        <tr><td>Traded 2 or fewer markets before (8 or fewer)</td><td class="num">2 (1)</td></tr>
+        <tr><td>Traded at most 1 other market before (at most 7)</td><td class="num">2 (1)</td></tr>
         <tr><td>Stake of $5,000 or more ($1,000 or more)</td><td class="num">2 (1)</td></tr>
         <tr><td>Average price 0.10 or less (0.25 or less)</td><td class="num">2 (1)</td></tr>
         <tr><td>Built up over 3 or more fills</td><td class="num">1</td></tr>
@@ -520,7 +520,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
           return el("span", {}, [i ? ", " : "", el("a", { href: "https://polygonscan.com/tx/" + encodeURIComponent(h), target: "_blank", rel: "noopener noreferrer", text: h.slice(0, 10) + "…" })]);
         })));
         var info = el("div", {}, [
-          el("div", { text: f.shares.toLocaleString("en-US", { maximumFractionDigits: 0 }) + " shares over " + f.fills + " fill(s), " + fmtTime(f.first_trade) + " to " + fmtTime(f.last_trade) + ". Wallet had traded " + f.prior_markets + " market(s) before." }),
+          el("div", { text: f.shares.toLocaleString("en-US", { maximumFractionDigits: 0 }) + " shares over " + f.fills + " fill(s), " + fmtTime(f.first_trade) + " to " + fmtTime(f.last_trade) + ". Wallet had traded " + f.prior_markets + " other market(s) before." }),
           why, txs
         ]);
         tb.appendChild(el("tr", { class: "detail" }, [el("td", {}), el("td", { colspan: 8 }, [info])]));

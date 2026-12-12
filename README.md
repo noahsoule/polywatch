@@ -4,7 +4,7 @@ Flags unusual long-shot bets on Polymarket's news-sensitive markets (fresh walle
 history, size, low prices, accumulation) using only Polymarket's public read-only APIs.
 A flag is a pattern worth a closer look, not proof of wrongdoing.
 
-- `polywatch.py run` — scheduled job: scan since the previous run (7–48h), merge into `history.json`, record resolutions, build `site/data.js`
+- `polywatch.py run` — scheduled job: scan the last 72h (open markets plus any closed since the previous run), merge into `history.json`, record resolutions, build `site/data.js`
 - `polywatch.py case <wallet> --condition 0x…` — forensic profile of one wallet
 - `polywatch.py scan|watch` — ad-hoc scans
 - `site/` — static dashboard (`index.html` + generated `data.js`), deployed to GitHub Pages

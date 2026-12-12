@@ -4,12 +4,12 @@ on:
   schedule:
     # 4x/day: 00:17, 06:17, 12:17, 18:17 UTC (4:17 PM, 10:17 PM, 4:17 AM, 10:17 AM Pacific standard time).
     # Off the top of the hour because GitHub delays or drops busy :00 schedules.
-    # Each run scans back to the previous run (7-48h), so a late or skipped run leaves no gap.
+    # Each run scans the last 72h, plus markets closed since the previous run, so late runs leave no gap.
     - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
     inputs:
       hours:
-        description: "Look-back window in hours (blank = since the previous run)"
+        description: "Look-back window in hours (blank = 72)"
         default: ""
 
 permissions:

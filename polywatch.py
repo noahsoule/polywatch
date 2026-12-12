@@ -15,7 +15,7 @@ Commands
 
 A hit is a pattern worth a human look, not proof of insider trading.
 """
-import argparse, gzip, json, os, re, sys, time, urllib.parse, urllib.request
+import argparse, gzip, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -60,7 +60,23 @@ SENSITIVE_RE = re.compile(r"""\b(
 SENSITIVE_TAGS = {"politics", "geopolitics", "business", "tech", "economy", "world",
                   "trump", "elon-musk", "fed", "middle-east", "ukraine", "china", "ai",
                   "companies", "big-tech", "mentions", "awards", "courts"}
-EXCLUDE_RE = re.compile(r"\b(bitcoin|btc|eth|solana|price of|up or down|temperature|vs\.?|o/u|spread)\b", re.I)
+EXCLUDE_TAGS = {"sports", "esports", "weather", "crypto-prices", "up-or-down"}
+EXCLUDE_RE = re.compile(r"\b(price of|up or down|temperature|o/u|spread)\b", re.I)
+CRYPTO_RE = re.compile(r"\b(bitcoin|btc|ethereum|eth|solana|xrp|dogecoin)\b", re.I)
+PRICE_RE = re.compile(r"\$\s?\d|\b(above|below|reach|hit|dip|between|price|market cap|all.time high|ath)\b", re.I)
+VERSUS_RE = re.compile(r"\bvs\b", re.I)
+
+
+def is_sensitive(text, tags):
+    """True for news-driven markets; False for crypto prices, weather and sports."""
+    if tags & EXCLUDE_TAGS or EXCLUDE_RE.search(text):
+        return False
+    crypto = CRYPTO_RE.search(text)
+    if crypto and PRICE_RE.search(text):
+        return False
+    if crypto or VERSUS_RE.search(text):  # ambiguous titles need a real keyword, not just a tag
+        return bool(SENSITIVE_RE.search(text))
+    return bool(SENSITIVE_RE.search(text) or tags & SENSITIVE_TAGS)
 
 
 # ---------------------------------------------------------------- http
@@ -124,9 +140,7 @@ def sensitive_markets(min_volume, max_events):
                 if float(m.get("volumeNum") or m.get("volume") or 0) < min_volume:
                     continue
                 text = f"{ev.get('title','')} {q}"
-                if EXCLUDE_RE.search(text):
-                    continue
-                if not (SENSITIVE_RE.search(text) or tags & SENSITIVE_TAGS):
+                if not is_sensitive(text, tags):
                     continue
                 seen.add(cid)
                 out.append({"condition": cid, "question": q, "slug": m.get("slug"),
@@ -137,12 +151,55 @@ def sensitive_markets(min_volume, max_events):
     return out
 
 
+def parse_time(x):
+    """Gamma closedTime ('2026-12-11 22:33:14.19+00') -> epoch seconds, or None."""
+    m = re.match(r"(\d{4}-\d\d-\d\d)[ T](\d\d:\d\d:\d\d)", x or "")
+    if not m:
+        return None
+    return int(datetime.strptime(" ".join(m.groups()), "%Y-%m-%d %H:%M:%S")
+               .replace(tzinfo=timezone.utc).timestamp())
+
+
+def closed_markets(closed_since, window_s, min_volume):
+    """Sensitive markets that closed since `closed_since`: the open list never shows these, so
+    a bet placed and settled between two runs would otherwise go unseen."""
+    out, seen, cursor = [], set(), None
+    while True:
+        d = get(GAMMA + "/markets/keyset", {"closed": "true", "limit": 100, "order": "closedTime",
+                                             "ascending": "false", "volume_num_min": min_volume,
+                                             "include_tag": "true", "after_cursor": cursor})
+        rows = d.get("markets") or []
+        for m in rows:
+            closed = parse_time(m.get("closedTime"))
+            if closed is None:
+                continue
+            if closed < closed_since:
+                return out
+            ev = (m.get("events") or [{}])[0]
+            q, cid = m.get("question") or "", m.get("conditionId")
+            text = f"{ev.get('title', '')} {q}"
+            tags = {(t.get("slug") or "").lower() for t in m.get("tags") or []}
+            if not cid or cid in seen or not is_sensitive(text, tags):
+                continue
+            seen.add(cid)
+            out.append({"condition": cid, "question": q, "slug": m.get("slug"), "event": ev.get("slug"),
+                        "volume": float(m.get("volumeNum") or 0), "liquidity": 0.0,
+                        "category": category(text), "since": closed - window_s, "until": closed})
+        nxt = d.get("next_cursor")
+        if not rows or not nxt:
+            return out
+        if nxt == cursor:
+            raise RuntimeError("closed-market cursor did not advance")
+        cursor = nxt
+
+
 # ---------------------------------------------------------------- wallet profiling
 _profile_cache = {}
 
-def wallet_profile(wallet, before_ts):
-    """Age and diversification of a wallet, using only history up to `before_ts`."""
-    key = (wallet, before_ts // 3600)
+def wallet_profile(wallet, before_ts, condition):
+    """Age and diversification of a wallet, using only history up to `before_ts`.
+    `markets` counts OTHER markets: the feed includes the trade being judged itself."""
+    key = (wallet, before_ts, condition)
     if key in _profile_cache:
         return _profile_cache[key]
     first = get(DATA + "/activity", {"user": wallet, "start": 1, "end": before_ts, "limit": 1,
@@ -155,7 +212,7 @@ def wallet_profile(wallet, before_ts):
             conds.add(a.get("condition_id"))
         elif a.get("type") == "DEPOSIT":
             deposits += float(a.get("usdc_size") or 0)
-    p = {"first_ts": first_ts, "age_h": (before_ts - first_ts) / 3600, "markets": len(conds),
+    p = {"first_ts": first_ts, "age_h": (before_ts - first_ts) / 3600, "markets": len(conds - {condition}),
          "trades": trades, "deposits": deposits}
     _profile_cache[key] = p
     return p
@@ -168,10 +225,10 @@ def score(agg, prof, cfg):
         s += 3; why.append(f"wallet {prof['age_h']:.0f}h old")
     elif prof["age_h"] < 24 * 30:
         s += 1; why.append(f"wallet {prof['age_h']/24:.0f}d old")
-    if prof["markets"] <= 2:
-        s += 2; why.append(f"only {prof['markets']} market(s) traded before")
-    elif prof["markets"] <= 8:
-        s += 1; why.append(f"{prof['markets']} markets traded before")
+    if prof["markets"] <= 1:
+        s += 2; why.append(f"{prof['markets']} other market(s) traded before")
+    elif prof["markets"] <= 7:
+        s += 1; why.append(f"{prof['markets']} other markets traded before")
     if agg["usd"] >= 5 * cfg.min_usd:
         s += 2; why.append(f"${agg['usd']:,.0f} bet")
     elif agg["usd"] >= cfg.min_usd:
@@ -189,6 +246,8 @@ def score(agg, prof, cfg):
 
 # ---------------------------------------------------------------- scanning one market
 def scan_market(m, since, until, cfg):
+    since, until = m.get("since", since), m.get("until", until)  # closed markets carry their own window
+    rows = 0
     buys = defaultdict(lambda: {"usd": 0.0, "shares": 0.0, "fills": 0, "first": None, "last": None,
                                 "outcome": None, "name": None, "txs": []})
     # taker_only=false: informed buyers often rest limit orders (the NVIDIA case was 33/34 maker
@@ -196,6 +255,7 @@ def scan_market(m, since, until, cfg):
     params = {"condition": m["condition"], "side": "BUY", "limit": 1000, "taker_only": "false",
               "filter_type": "CASH", "filter_amount": cfg.min_fill}
     for t in paged("/trades", params, max_pages=cfg.max_pages, stop=lambda r: r["timestamp"] < since):
+        rows += 1
         if t["timestamp"] > until or float(t["price"]) > cfg.max_price:
             continue
         k = (t["proxy_wallet"], t.get("outcome"))
@@ -207,13 +267,16 @@ def scan_market(m, since, until, cfg):
         b["last"] = max(b["last"] or 0, t["timestamp"])
         b["outcome"], b["name"] = t.get("outcome"), t.get("name") or t.get("pseudonym")
         b["txs"].append(t.get("transaction_hash"))
+    if rows >= cfg.max_pages * 1000:
+        print(f"  ! {m['question'][:60]}: too many trades, oldest part of window not read", file=sys.stderr)
+        cfg._truncated = getattr(cfg, "_truncated", 0) + 1
     hits = []
     for (wallet, outcome), b in buys.items():
         if b["usd"] < cfg.min_usd:
             continue
         b["avg_price"] = b["usd"] / b["shares"]
         b["liq"] = m.get("liquidity")
-        prof = wallet_profile(wallet, b["first"])
+        prof = wallet_profile(wallet, b["first"], m["condition"])
         sc, why = score(b, prof, cfg)
         if sc >= cfg.threshold:
             hits.append({"score": sc, "why": why, "wallet": wallet, "name": b["name"], "outcome": outcome,
@@ -235,7 +298,10 @@ def print_hit(h):
 def notify(h):
     if sys.platform == "darwin":
         msg = f"{h['score']}: ${h['usd']:,.0f} {h['outcome']} @ {h['avg_price']} — {h['market']['question'][:80]}"
-        os.system("osascript -e " + json.dumps(f'display notification {json.dumps(msg)} with title "polywatch"') + " >/dev/null 2>&1")
+# text goes in as an argument, never through a shell or into the script source
+        subprocess.run(["osascript", "-e", "on run argv", "-e",
+                        'display notification (item 1 of argv) with title "polywatch"', "-e", "end run", msg],
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False)
 
 
 # ---------------------------------------------------------------- commands
@@ -252,6 +318,11 @@ def cmd_scan(cfg, state=None):
                     "category": category(mk.get("question", ""))}]
     else:
         markets = sensitive_markets(cfg.min_volume, cfg.max_events)
+        closed = closed_markets(getattr(cfg, "_closed_since", since), int(cfg.hours * 3600), cfg.min_volume)
+        known = {m["condition"] for m in closed}
+        markets = [m for m in markets if m["condition"] not in known] + closed
+        cfg._closed = len(closed)
+        print(f"including {len(closed)} market(s) closed since the last run", file=sys.stderr)
     print(f"scanning {len(markets)} market(s), window {ts(since)} → {ts(until)}", file=sys.stderr)
     hits, errors = [], 0
     with ThreadPoolExecutor(max_workers=cfg.workers) as pool:
@@ -333,8 +404,8 @@ def cmd_case(cfg):
                       f"{r['size']:>12,.2f} sh  ${r['usdc_size']:>10,.2f}  @ {r.get('price')}  {r['transaction_hash']}")
         first_buy = next((r for r in rows if (r.get("condition_id") or "").lower() == cond and r.get("side") == "BUY"), None)
         if first_buy:
-            p = wallet_profile(w, first_buy["timestamp"])
-            print(f"\nat first buy: wallet age {p['age_h']:.1f}h, {p['markets']} markets / {p['trades']} trades before, deposits ${p['deposits']:,.0f}")
+            p = wallet_profile(w, first_buy["timestamp"], first_buy["condition_id"])
+            print(f"\nat first buy: wallet age {p['age_h']:.1f}h, {p['markets']} other markets traded before, deposits ${p['deposits']:,.0f}")
 
 
 # ---------------------------------------------------------------- history / dashboard data
@@ -358,12 +429,11 @@ def hkey(h):
 
 
 def merge_hits(history, hits, now):
-    """Insert new flags, update flags whose position grew. Returns count of new/updated."""
+    """Insert new flags. Growth of existing ones is handled by refresh_positions()."""
     n = 0
     for h in hits:
         k = hkey(h)
-        old = history.get(k)
-        if old and old["usd"] >= h["usd"] * 0.999:
+        if k in history:
             continue
         m = h["market"]
         history[k] = {
@@ -373,11 +443,45 @@ def merge_hits(history, hits, now):
             "age_h": round(h["profile"]["age_h"], 1), "prior_markets": h["profile"]["markets"],
             "condition": m["condition"], "question": m["question"], "slug": m.get("slug"),
             "event": m.get("event"), "category": m.get("category") or category(m["question"]),
-            "flagged_at": old["flagged_at"] if old else now, "updated_at": now,
-            "resolution": old.get("resolution") if old else None,
+            "liquidity": m.get("liquidity") or 0, "flagged_at": now, "updated_at": now, "resolution": None,
         }
         n += 1
     return n
+
+
+def apply_fills(h, fills, cfg, now):
+    """Rebuild a flag's totals from all its fills since first_trade. True if the position grew.
+    The score is the highest the position has reached."""
+    fills = [t for t in fills if t.get("outcome") == h["outcome"] and t["timestamp"] >= h["first_trade"]
+             and float(t["price"]) <= cfg.max_price]
+    usd = sum(float(t["size"]) * float(t["price"]) for t in fills)
+    if usd <= h["usd"] * 1.001:
+        return False
+    shares = sum(float(t["size"]) for t in fills)
+    h.update(usd=round(usd, 2), shares=round(shares, 2), avg_price=round(usd / shares, 4), fills=len(fills),
+             last_trade=max(t["timestamp"] for t in fills), updated_at=now,
+             txs=[t.get("transaction_hash") for t in fills[:10]])
+    sc, why = score({"usd": usd, "avg_price": usd / shares, "fills": len(fills), "liq": h.get("liquidity")},
+                    {"age_h": h["age_h"], "markets": h["prior_markets"]}, cfg)
+    if sc >= h["score"]:
+        h["score"], h["why"] = sc, why
+    return True
+
+
+def refresh_positions(history, cfg, now):
+    """Add up later buys on open flags, however small and however many runs they span."""
+    def one(h):
+        try:
+            fills = list(paged("/trades", {"user": h["wallet"], "condition": h["condition"], "side": "BUY",
+                                           "taker_only": "false", "start": h["first_trade"], "limit": 1000,
+                                           "filter_type": "CASH", "filter_amount": cfg.min_fill},
+                               stop=lambda r: r["timestamp"] < h["first_trade"]))
+            return apply_fills(h, fills, cfg, now)
+        except Exception as e:
+            print(f"  ! refresh {h['question'][:50]}: {e}", file=sys.stderr)
+            return False
+    with ThreadPoolExecutor(max_workers=cfg.workers) as pool:
+        return sum(pool.map(one, [h for h in history.values() if not h.get("resolution")]))
 
 
 def resolve(history):
@@ -433,26 +537,25 @@ def cmd_run(cfg):
     t0 = time.time()
     history = load(HISTORY, {})
     runs = load(RUNS, [])
-    if not cfg.hours:  # cover the gap since the previous run so a late/skipped run loses nothing
-        gap_h = (t0 - runs[-1]["at"]) / 3600 + 1 if runs else 25
-        cfg.hours = round(min(48, max(7, gap_h)), 2)
-    if not history and os.path.exists(cfg.log):  # one-time import of earlier ad-hoc scans
-        with open(cfg.log) as f:
-            old = [json.loads(l) for l in f if l.strip()]
-        for h in old:
-            h["market"].setdefault("category", category(h["market"]["question"]))
-        merge_hits(history, old, int(t0))
+    # Always look back at least 72h, so a position built in small pieces over several runs is
+    # summed, and further if the previous run was longer ago than that.
+    gap_h = (t0 - runs[-1]["at"]) / 3600 + 6 if runs else 72
+    if not cfg.hours:
+        cfg.hours = round(min(168, max(72, gap_h)), 2)
+    cfg._closed_since = int(t0 - (cfg.closed_hours or gap_h) * 3600)
     hits = cmd_scan(cfg)
     new = merge_hits(history, hits, int(t0))
+    grown = refresh_positions(history, cfg, int(t0))
     resolved = resolve(history)
     st = getattr(cfg, "_stats", {})
     runs.append({"at": int(t0), "duration_s": round(time.time() - t0), "markets": st.get("markets", 0),
-                 "errors": st.get("errors", 0), "hits": len(hits), "new": new, "resolved": resolved,
+                 "errors": st.get("errors", 0), "hits": len(hits), "new": new, "grown": grown, "resolved": resolved,
+                 "closed_markets": getattr(cfg, "_closed", 0), "truncated": getattr(cfg, "_truncated", 0),
                  "window_h": cfg.hours})
     save(HISTORY, history)
     save(RUNS, runs)
     build_site(history, runs)
-    print(f"run done: {len(hits)} hits ({new} new/updated), {resolved} resolved, "
+    print(f"run done: {len(hits)} hits ({new} new), {grown} grown, {resolved} resolved, "
           f"{len(history)} flags total, {time.time()-t0:.0f}s", file=sys.stderr)
     if cfg.notify:
         for h in hits:
@@ -475,7 +578,7 @@ def main():
     for name in ("scan", "watch", "run"):
         p = sub.add_parser(name)
         p.add_argument("--hours", type=float, default=None if name == "run" else 6,
-                       help="look-back window (default 6; for run: since the previous run + 1h, 7-48h)")
+                       help="look-back window (default 6; for run: 72h, or longer if the previous run is older)")
         p.add_argument("--until", type=int, help="window end, epoch seconds (backtests)")
         p.add_argument("--condition", help="scan a single market by condition id")
         p.add_argument("--min-usd", type=float, default=1000, help="min aggregated bet per wallet/outcome")
@@ -483,11 +586,12 @@ def main():
         p.add_argument("--max-price", type=float, default=0.25, help="only buys at or below this price")
         p.add_argument("--min-volume", type=float, default=10000, help="skip markets below this lifetime volume")
         p.add_argument("--max-events", type=int, default=500, help="how many active events to consider")
-        p.add_argument("--max-pages", type=int, default=10, help="trade pages per market (1000/page)")
+        p.add_argument("--max-pages", type=int, default=30 if name == "run" else 10, help="trade pages per market (1000/page)")
         p.add_argument("--threshold", type=int, default=6, help="min score to report")
         p.add_argument("--log", default=os.path.join(HERE, "alerts.jsonl"))
         p.add_argument("--workers", type=int, default=6, help="markets scanned in parallel")
         if name == "run":
+            p.add_argument("--closed-hours", type=float, help="also check markets closed this long ago (backfill)")
             p.add_argument("--notify", action="store_true")
         if name == "watch":
             p.add_argument("--interval", type=int, default=300)

@@ -288,5 +288,18 @@
   "new": 2,
   "resolved": 6,
   "window_h": 17.3
+ },
+ {
+  "at": 1797033981,
+  "duration_s": 703,
+  "markets": 2773,
+  "errors": 0,
+  "hits": 67,
+  "new": 27,
+  "grown": 0,
+  "resolved": 28,
+  "closed_markets": 1457,
+  "truncated": 0,
+  "window_h": 72
  }
 ]
