@@ -4159,20 +4159,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$9,420 bet",
+   "$10,420 bet",
    "underdog @ 0.119",
-   "29 fills (accumulation)"
+   "30 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 9420.0,
-  "shares": 79455.39,
-  "avg_price": 0.1186,
-  "fills": 29,
+  "usd": 10420.0,
+  "shares": 87319.48,
+  "avg_price": 0.1193,
+  "fills": 30,
   "first_trade": 1796457353,
-  "last_trade": 1797001309,
+  "last_trade": 1797062996,
   "txs": [
+   "0x99dcac2d2814794e3b033eb609794eb72f507c86c30f1c4b1cfd1211cf52a996",
    "0xa68b208b02d44baecf1d58d15950db2ffcea8744e9314c6716292dadcdf41714",
    "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15",
    "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b",
@@ -4181,8 +4182,7 @@
    "0x71943d8275e8affa23bf2ea83ef2c07a2d0c99622e8d6d88fe2673bafb31d600",
    "0xaa8bc24b88796b1a20a5521e7fb60c8cfc2d58c1ca86954b0a41a89fa74b70b6",
    "0xf8d36da243b1d8c0944f1d9d0c5f4e7b74598db65a8cb6d3d975349b3c4e57a7",
-   "0x641ea9c06a2eb9f9a8714dce686d9d56b88a3a2b6b738fa7ff27885fff9a2a0b",
-   "0x47b4515f3b717859272b1db8771d0443ab0a3193976e246e949bff14ea992aff"
+   "0x641ea9c06a2eb9f9a8714dce686d9d56b88a3a2b6b738fa7ff27885fff9a2a0b"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4192,7 +4192,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797033973,
+  "updated_at": 1797068682,
   "resolution": null,
   "liquidity": 0
  },
@@ -5834,20 +5834,21 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$1,187 bet",
+   "$1,269 bet",
    "underdog @ 0.134",
-   "9 fills (accumulation)"
+   "10 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 1187.3,
-  "shares": 8870.73,
-  "avg_price": 0.1338,
-  "fills": 9,
+  "usd": 1269.2,
+  "shares": 9500.73,
+  "avg_price": 0.1336,
+  "fills": 10,
   "first_trade": 1796953444,
-  "last_trade": 1796997042,
+  "last_trade": 1797045256,
   "txs": [
+   "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
    "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
    "0x488a99f560e94cfb5f68d00b075467d257172879242e2c4499531d1c582546b7",
    "0x1de2b0677e0fce0cc88f224e78795af61dd5236581233cc7102cdb0f4ccdc754",
@@ -5866,7 +5867,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797002547,
+  "updated_at": 1797068682,
   "resolution": null,
   "liquidity": 0
  },
@@ -7043,5 +7044,39 @@
    "pnl": -1245.29,
    "resolved_at": 1797034684
   }
+ },
+ "0x8290e0db1e4d27d4ea7d6e100ccc3683756367bd|0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d|Yes": {
+  "key": "0x8290e0db1e4d27d4ea7d6e100ccc3683756367bd|0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d|Yes",
+  "score": 6,
+  "why": [
+   "wallet 62h old",
+   "3 other markets traded before",
+   "$2,000 bet",
+   "underdog @ 0.227"
+  ],
+  "wallet": "0x8290e0db1e4d27d4ea7d6e100ccc3683756367bd",
+  "name": "YOL0",
+  "outcome": "Yes",
+  "usd": 2000.0,
+  "shares": 8825.72,
+  "avg_price": 0.2266,
+  "fills": 2,
+  "first_trade": 1796985408,
+  "last_trade": 1797064990,
+  "txs": [
+   "0xc051d98bce11350f481e4402d64c5f03a41f9f8589c5f72b36d53389d2408379",
+   "0x4626cd89be24527eb266423bfaea33a3f2982350dff042ab9fe1299d0088afa1"
+  ],
+  "age_h": 61.7,
+  "prior_markets": 3,
+  "condition": "0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d",
+  "question": "Will Marco Rubio win the 2028 Republican presidential nomination?",
+  "slug": "will-marco-rubio-win-the-2028-republican-presidential-nomination",
+  "event": "republican-presidential-nominee-2028",
+  "category": "Elections & politics",
+  "liquidity": 553177.60838,
+  "flagged_at": 1797068682,
+  "updated_at": 1797068682,
+  "resolution": null
  }
 }
