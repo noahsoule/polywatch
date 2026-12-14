@@ -2700,7 +2700,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null,
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2301.72,
+   "resolved_at": 1797258712
+  },
   "liquidity": 0
  },
  "0xda4f80ff247936340da3879803e6f00182a2d501|0xbf7a9da08326512f76129d4accf9f7d852dbf1cb7dd2c512479ff40c872f5659|No": {
@@ -2826,7 +2832,13 @@
   "category": "Geopolitics",
   "flagged_at": 1795880420,
   "updated_at": 1795880420,
-  "resolution": null,
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -2916.15,
+   "resolved_at": 1797258712
+  },
   "liquidity": 0
  },
  "0x834a2c2cc6bfcc5652ed2a893b4aecedfd647e77|0x0ff4131bebd7e76a8d4e10951cf22ed92616ed2b5631d71e80721e7afd94f6ed|No": {
@@ -3264,30 +3276,30 @@
   "score": 7,
   "why": [
    "wallet 70h old",
-   "$24,803 bet",
-   "underdog @ 0.103",
-   "41 fills (accumulation)"
+   "$28,604 bet",
+   "underdog @ 0.106",
+   "45 fills (accumulation)"
   ],
   "wallet": "0x5ded5d9f1cc5b14d5264973525f38cd3762b8a91",
   "name": "Magnacumlaude",
   "outcome": "Yes",
-  "usd": 24802.64,
-  "shares": 240559.64,
-  "avg_price": 0.1031,
-  "fills": 41,
+  "usd": 28603.64,
+  "shares": 270007.66,
+  "avg_price": 0.1059,
+  "fills": 45,
   "first_trade": 1795985047,
-  "last_trade": 1796406596,
+  "last_trade": 1797211474,
   "txs": [
+   "0x908800fe4678e633af7caf95c1e254d65a61716b460050378929992d944846fc",
+   "0x162949684f3e87074b652aec62d1c30529c400f1aa3a67b1ad93df1e5a07a874",
+   "0x20c2fde6197add4f147c9f7789b4fd448ed8b1b982ec12f13be2838b1e248b25",
+   "0x725e809199a8215a5d1ee7493f8c2bcfad6dea774d513bea0dccc9973dae4303",
    "0x3336444d573e24338616cf914920d1b9783e19e482279af935d199db7871243b",
    "0x3336444d573e24338616cf914920d1b9783e19e482279af935d199db7871243b",
    "0x3336444d573e24338616cf914920d1b9783e19e482279af935d199db7871243b",
    "0x3336444d573e24338616cf914920d1b9783e19e482279af935d199db7871243b",
    "0x139f301b43bf49b0a5f582955b6b5cf423d27b14d37df1256efda5dd14aceb27",
-   "0x139f301b43bf49b0a5f582955b6b5cf423d27b14d37df1256efda5dd14aceb27",
-   "0x27ff681da16878b19c4ff1b09aab419af5244df71f5e10f528b489b7fc835172",
-   "0xd151b65f0565912d47194f748d3e68767d4e1339b06ce85e1bc0236d2feff9d4",
-   "0x2ada642033421e59db86bacdd11b2bfcad5250daacaa6f695eca5fbef71e4034",
-   "0xb402e8c9e4375c2e575ce98df8577598a1c904c10c46ecb7402d3a9e15429e2c"
+   "0x139f301b43bf49b0a5f582955b6b5cf423d27b14d37df1256efda5dd14aceb27"
   ],
   "age_h": 69.7,
   "prior_markets": 12,
@@ -3297,7 +3309,7 @@
   "event": "democratic-presidential-nominee-2028",
   "category": "Elections & politics",
   "flagged_at": 1795984843,
-  "updated_at": 1797033973,
+  "updated_at": 1797258527,
   "resolution": null,
   "liquidity": 0
  },
@@ -3376,23 +3388,25 @@
  },
  "0x1cc5b6e1a29756977c2b73ccf12d1bac9ff9e81b|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes": {
   "key": "0x1cc5b6e1a29756977c2b73ccf12d1bac9ff9e81b|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes",
-  "score": 7,
+  "score": 8,
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$1,039 bet",
-   "underdog @ 0.150"
+   "$1,394 bet",
+   "underdog @ 0.137",
+   "3 fills (accumulation)"
   ],
   "wallet": "0x1cc5b6e1a29756977c2b73ccf12d1bac9ff9e81b",
   "name": "Dejavu2084",
   "outcome": "Yes",
-  "usd": 1038.81,
-  "shares": 6925.4,
-  "avg_price": 0.15,
-  "fills": 2,
+  "usd": 1394.36,
+  "shares": 10157.71,
+  "avg_price": 0.1373,
+  "fills": 3,
   "first_trade": 1795956467,
-  "last_trade": 1795965598,
+  "last_trade": 1797248517,
   "txs": [
+   "0xb0ed585c91d263a86bf2f0da88633c9a2c31e5b74559000d47a4946591356528",
    "0xdfa65b1844aece943dbdd10c15f25be9e4f525bfb6b3f650b74768441e096127",
    "0x8d66833ae99f209ee9625c7e2f5df444793db74dc0b62300c82a54b631b7adfe"
   ],
@@ -3404,7 +3418,7 @@
   "event": "next-french-presidential-election",
   "category": "Elections & politics",
   "flagged_at": 1795984843,
-  "updated_at": 1795984843,
+  "updated_at": 1797258527,
   "resolution": null,
   "liquidity": 0
  },
@@ -3982,20 +3996,22 @@
   "why": [
    "wallet 24d old",
    "5 other markets traded before",
-   "$44,011 bet",
-   "underdog @ 0.130",
-   "83 fills (accumulation)"
+   "$44,194 bet",
+   "underdog @ 0.129",
+   "85 fills (accumulation)"
   ],
   "wallet": "0x6cae4cee8c86251e3d3883d3f835ba8897f33aa9",
   "name": "0xfb40c57e47ac03d69e6bf90b4d7d8eaceec8151a-1794257556832",
   "outcome": "Yes",
-  "usd": 44010.91,
-  "shares": 339525.13,
-  "avg_price": 0.1296,
-  "fills": 83,
+  "usd": 44194.24,
+  "shares": 341358.47,
+  "avg_price": 0.1295,
+  "fills": 85,
   "first_trade": 1796290106,
-  "last_trade": 1797193922,
+  "last_trade": 1797252783,
   "txs": [
+   "0x1868eb9e7289a996cd39bc7d475173d0f87bc12289f939088717f6a105534132",
+   "0x3011da6d13ae4b0054bba8b2d1a00ba7f5b8a9b3bd7e40b9f08ce683ed0b0844",
    "0xd0293eea415aa814a7a784170c50fd6b42996ad8ca30904a33da7565f215e968",
    "0x063cbc7a49911fe4f225bf8d623446d94629f2c073b11d60ca28ad8ec05dec76",
    "0xe5e41c668fb75a69cbe95a9694ce3b0f08c5cf74f5565760f1cce65947251eb7",
@@ -4003,9 +4019,7 @@
    "0xb6b34a46393c8e73bfd148e8de3b06d15b8610927de8d3ced108cf78edb8c4cf",
    "0x43a9227b8087125da023b6393792cc3f0c9165bab6dd0d6822969eb1ab9f0c12",
    "0xe910d7ba882d0c850449fe1b7e2f7e14fcb4f2ec50bc26aa5c0d942cd16da0ec",
-   "0x3dc936841c33501b1b78a406b3615dfa17d5611c1f1b17b81269a6409ec3cc0e",
-   "0x532e2beb3d55d0f8f4c76946caa46821d97b39c50c61124a9bdde82319c948e6",
-   "0x51b8152bcab62b5a8f26fa9deb11ad075d0817875c07b7e47581830d6729ed7d"
+   "0x3dc936841c33501b1b78a406b3615dfa17d5611c1f1b17b81269a6409ec3cc0e"
   ],
   "age_h": 564.2,
   "prior_markets": 5,
@@ -4015,7 +4029,7 @@
   "event": "next-french-presidential-election",
   "category": "Elections & politics",
   "flagged_at": 1796284035,
-  "updated_at": 1797198879,
+  "updated_at": 1797258527,
   "resolution": null,
   "liquidity": 0
  },
@@ -4171,20 +4185,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$10,620 bet",
+   "$10,920 bet",
    "underdog @ 0.119",
-   "31 fills (accumulation)"
+   "32 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 10620.0,
-  "shares": 88991.23,
-  "avg_price": 0.1193,
-  "fills": 31,
+  "usd": 10920.0,
+  "shares": 91493.34,
+  "avg_price": 0.1194,
+  "fills": 32,
   "first_trade": 1796457353,
-  "last_trade": 1797081791,
+  "last_trade": 1797253552,
   "txs": [
+   "0x9460f64849cbe63a4fa032b2c44be0c219615c1fa27f37613b92e86791d29b87",
    "0x5065030125de522e1f3989d064fd4110c2c2e0f1d6a6a236cbe392794739d3a8",
    "0x99dcac2d2814794e3b033eb609794eb72f507c86c30f1c4b1cfd1211cf52a996",
    "0xa68b208b02d44baecf1d58d15950db2ffcea8744e9314c6716292dadcdf41714",
@@ -4193,8 +4208,7 @@
    "0xb74caacb218b7cea46c768410794f1d9005597dc40de9769cfa3df65aed9f947",
    "0xd76fbb17b59b1fc3ae3320700e6e4cc375a9e8bce8e7fd9361a7f68afc1ecee1",
    "0x71943d8275e8affa23bf2ea83ef2c07a2d0c99622e8d6d88fe2673bafb31d600",
-   "0xaa8bc24b88796b1a20a5521e7fb60c8cfc2d58c1ca86954b0a41a89fa74b70b6",
-   "0xf8d36da243b1d8c0944f1d9d0c5f4e7b74598db65a8cb6d3d975349b3c4e57a7"
+   "0xaa8bc24b88796b1a20a5521e7fb60c8cfc2d58c1ca86954b0a41a89fa74b70b6"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4204,7 +4218,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797136773,
+  "updated_at": 1797258527,
   "resolution": null,
   "liquidity": 0
  },
@@ -7142,24 +7156,28 @@
  },
  "0xfcd83c5be513944cb321c55eb36148b7cbe34b34|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No": {
   "key": "0xfcd83c5be513944cb321c55eb36148b7cbe34b34|0x7dd5070517803451f0b930367b7d4fdde8ebba0a1edae4bb178628360a7d4b0d|No",
-  "score": 7,
+  "score": 8,
   "why": [
    "wallet 25h old",
    "4 other markets traded before",
-   "$3,066 bet",
-   "underdog @ 0.141",
-   "4 fills (accumulation)"
+   "$6,018 bet",
+   "underdog @ 0.142",
+   "8 fills (accumulation)"
   ],
   "wallet": "0xfcd83c5be513944cb321c55eb36148b7cbe34b34",
   "name": "goofyibex7755",
   "outcome": "No",
-  "usd": 3065.82,
-  "shares": 21749.43,
-  "avg_price": 0.141,
-  "fills": 4,
+  "usd": 6018.12,
+  "shares": 42264.06,
+  "avg_price": 0.1424,
+  "fills": 8,
   "first_trade": 1797174166,
-  "last_trade": 1797186548,
+  "last_trade": 1797236671,
   "txs": [
+   "0x5b31fcdd405c7531b12ac38ebad1d6863889c36371803a5c038f428ecd4dcad2",
+   "0x8d7d2d718b9905052c4d8ba6eede9d6ac89d18b15f7f5f9212fbc7c6ae1ff181",
+   "0x9be35d6b8374eac739a590c1af55c68562713f76f38e6653b6743a6805e49208",
+   "0xdeedf7288af25c97740bc3b29fb32971312dd9790417010cae79cbf84e786638",
    "0x4eb1d2372650c130e33bd544cd0b4184e87621380a7df0217a86a1b6bc3223c6",
    "0x626e16b2626e8b0cbab7b5fe765aa371ef2a44ca1f49cd1e9fc92fa18be29eba",
    "0x35995fee0682a3b9864595fb6e853aeca98ca140f407cfd816f17cb3621ca43a",
@@ -7174,7 +7192,7 @@
   "category": "Elections & politics",
   "liquidity": 124684.88032,
   "flagged_at": 1797198879,
-  "updated_at": 1797198879,
+  "updated_at": 1797258527,
   "resolution": null
  },
  "0xf74b7bfa8653931c7ed405634099d9a019ce9ae1|0x67f3f8d0a0ecdfc008c99650284a4674388a8c3029b0eb7ca0abd65dde8d996f|No": {
@@ -7209,6 +7227,78 @@
   "liquidity": 122361.57631,
   "flagged_at": 1797198879,
   "updated_at": 1797198879,
+  "resolution": null
+ },
+ "0xbf28ccf095941a12f7d17f4fec007ce2f3deffb8|0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7|Yes": {
+  "key": "0xbf28ccf095941a12f7d17f4fec007ce2f3deffb8|0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7|Yes",
+  "score": 7,
+  "why": [
+   "wallet 23h old",
+   "$1,335 bet",
+   "long shot @ 0.077",
+   "7 fills (accumulation)"
+  ],
+  "wallet": "0xbf28ccf095941a12f7d17f4fec007ce2f3deffb8",
+  "name": "",
+  "outcome": "Yes",
+  "usd": 1334.98,
+  "shares": 17265.03,
+  "avg_price": 0.0773,
+  "fills": 7,
+  "first_trade": 1797236560,
+  "last_trade": 1797250686,
+  "txs": [
+   "0x1a30542ac50ca4b889fa4df9187c15b052dd099402b5f594ab447fa69c95f008",
+   "0x8be2134927aee321ed4424b548e9ee7991abd2a74491c7e4cce5ba436ee9de9d",
+   "0xa6c8db181bb83381cd75c050c0c1b7a0197c524569751d4cb81a56b39e14a97e",
+   "0xa7805030a513a9b6581a73e9b8f6aae267119f4825c1b67355e15eb7d8011001",
+   "0xa9934837284c9e918327995a4ac095efaaf4715ff088c5077ad87927e28747d5",
+   "0x46faedd54bd62737807276a06f3a268636bf23219aa147d5e0c12b3b264d1cd3",
+   "0xf35274bc276bd886b97d7b83e38eaac957735fc753544f7a6cdaadc4f6e7adb3"
+  ],
+  "age_h": 22.7,
+  "prior_markets": 30,
+  "condition": "0xa01d48a973e40770719dab42faf1aeae5da4376d9eca46e77265c7551d1be0f7",
+  "question": "Will Delcy Rodr\u00edguez be the leader of Venezuela end of 2026?",
+  "slug": "will-delcy-rodrguez-be-the-leader-of-venezuela-end-of-2026",
+  "event": "venezuela-leader-end-of-2026",
+  "category": "Geopolitics",
+  "liquidity": 167413.02145402,
+  "flagged_at": 1797258527,
+  "updated_at": 1797258527,
+  "resolution": null
+ },
+ "0x7022946b4b386c0dd7a06b22edbb2d971b69fe30|0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c|Yes": {
+  "key": "0x7022946b4b386c0dd7a06b22edbb2d971b69fe30|0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c|Yes",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,121 bet",
+   "underdog @ 0.210"
+  ],
+  "wallet": "0x7022946b4b386c0dd7a06b22edbb2d971b69fe30",
+  "name": "Nicogasp",
+  "outcome": "Yes",
+  "usd": 1121.24,
+  "shares": 5339.24,
+  "avg_price": 0.21,
+  "fills": 1,
+  "first_trade": 1797207180,
+  "last_trade": 1797207180,
+  "txs": [
+   "0x7a05fef8dde6a3f12f6b91fb6830c895c57c75ca2b504ce6ac321663add2d800"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c",
+  "question": "Will there be no change in Fed interest rates after the January 2027 meeting?",
+  "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-january-2027-meeting-20260729233815505",
+  "event": "fed-decision-in-january-20260729233815502",
+  "category": "Fed & macro",
+  "liquidity": 573902.03700974,
+  "flagged_at": 1797258527,
+  "updated_at": 1797258527,
   "resolution": null
  }
 }
