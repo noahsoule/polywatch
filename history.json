@@ -299,30 +299,30 @@
   "why": [
    "wallet 27d old",
    "1 other market(s) traded before",
-   "$20,545 bet",
+   "$21,254 bet",
    "long shot @ 0.014",
-   "37 fills (accumulation)"
+   "40 fills (accumulation)"
   ],
   "wallet": "0x4e3a66fb7f59aba0257e0ef906b30cdaa6c09d88",
   "name": "alhamdalila",
   "outcome": "Yes",
-  "usd": 20544.79,
-  "shares": 1437652.19,
-  "avg_price": 0.0143,
-  "fills": 37,
+  "usd": 21254.1,
+  "shares": 1555870.33,
+  "avg_price": 0.0137,
+  "fills": 40,
   "first_trade": 1796289062,
-  "last_trade": 1797023076,
+  "last_trade": 1797446251,
   "txs": [
+   "0xeac826d4e674f115b772a810a54ac7343f78f5fe6360c813933dcdbdd3d1baaa",
+   "0xacc2699bc380f6bb04b8396739fadc1eb112e5e80b93cce3a9de3c3dcb9543bb",
+   "0x8b4539ed2dff093f87cc32234cd3746ce91120645c54c0a199655354c29d9500",
    "0xa84be0dab8b9b4b5152a01713a0abc176fcdbb2175689f26a8b5454edc9b0f84",
    "0x607bbc02ac51b87c0b68af860acce4be2537635b4653f29baa7c0c065da0df21",
    "0x1b137d0e66f2e5a74a5d116685a3e6825c549f98b59b3dd3d442cab3d11ffef5",
    "0xc3d88881a6bfcd6c141e8af595487c54062166b4bbcbb2d8b7f523877c5442ca",
    "0xdc631da4482698612628f334e31d4c2166b88434777fc62088b789b148e6433c",
    "0xbc84f7d62d352886ef57cea05ebbbe49ef64a7a8d632454814bbe193ca7bcd66",
-   "0x2f3590ebf0fc5bff9623c8ece2393012cf487799fe133d0fdd793a8ef9b27967",
-   "0xdab5e826664f92574c371458400aa198d9c777253914509fa04e0d43e732f955",
-   "0xd7b2aebf561e7d3706012099fd1dbdc6cb60104e3774eb9f6b20a0422075aec7",
-   "0x6d2974c197ad4e9f5db568bb74553af1bfe058004e9861a5815e37f19f5dacdf"
+   "0x2f3590ebf0fc5bff9623c8ece2393012cf487799fe133d0fdd793a8ef9b27967"
   ],
   "age_h": 649.2,
   "prior_markets": 1,
@@ -332,7 +332,7 @@
   "event": "will-the-iranian-regime-fall-by-the-end-of-2026",
   "category": "Geopolitics",
   "flagged_at": 1795536739,
-  "updated_at": 1797033973,
+  "updated_at": 1797455583,
   "resolution": null,
   "liquidity": 0
  },
@@ -552,20 +552,21 @@
   "why": [
    "wallet 47h old",
    "1 other market(s) traded before",
-   "$1,621 bet",
-   "long shot @ 0.096",
-   "11 fills (accumulation)"
+   "$1,672 bet",
+   "long shot @ 0.097",
+   "12 fills (accumulation)"
   ],
   "wallet": "0xae82533b2c0bd4d8e36c59744094a29874bb26b8",
   "name": "gonetocarolina",
   "outcome": "Yes",
-  "usd": 1621.18,
-  "shares": 16907.39,
-  "avg_price": 0.0959,
-  "fills": 11,
+  "usd": 1672.24,
+  "shares": 17313.71,
+  "avg_price": 0.0966,
+  "fills": 12,
   "first_trade": 1795357144,
-  "last_trade": 1795370939,
+  "last_trade": 1797426237,
   "txs": [
+   "0xe59115a44d154295e0ba490f5878cbf6c5f662f56946d4709916d13f5feeb451",
    "0xf34c86649806eed24360798360c2cfdf672d16990058af7e1bcbcb3ebd501e5e",
    "0xade85f57c3e7c4265d2fb662ad3f787c21fa2ab2ab5dabd02e847039473cc2e3",
    "0x0e3a678df04b1329f752b20ce07100949064c23918c2a27fbf4f5cfeefc19e68",
@@ -574,8 +575,7 @@
    "0xc3ced4487b8d1e2fa5f1715e282b0bbcbb2f041f15bc81f81cc19364426de793",
    "0xd6131936b634a025ad7052a19580372fe44865770b6361a0ab43285918c79db6",
    "0xe681763dd76c464350a4903f14c86d067c368a395140a9cc8ae9039e9270e49d",
-   "0x5115adaa77722563ec0a580f86eb5ac8caf5e4ab5cd5bc801538dad972eb0197",
-   "0xc7e4a47817a1577403bd9420f609e379e696f61c1d1116ac610ff655da1407d4"
+   "0x5115adaa77722563ec0a580f86eb5ac8caf5e4ab5cd5bc801538dad972eb0197"
   ],
   "age_h": 46.7,
   "prior_markets": 1,
@@ -585,7 +585,7 @@
   "event": "venezuela-leader-end-of-2026",
   "category": "Other",
   "flagged_at": 1795536739,
-  "updated_at": 1795536739,
+  "updated_at": 1797455583,
   "resolution": null,
   "liquidity": 0
  },
@@ -5872,20 +5872,21 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$1,269 bet",
-   "underdog @ 0.134",
-   "10 fills (accumulation)"
+   "$1,670 bet",
+   "underdog @ 0.135",
+   "11 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 1269.2,
-  "shares": 9500.73,
-  "avg_price": 0.1336,
-  "fills": 10,
+  "usd": 1669.68,
+  "shares": 12359.65,
+  "avg_price": 0.1351,
+  "fills": 11,
   "first_trade": 1796953444,
-  "last_trade": 1797045256,
+  "last_trade": 1797415713,
   "txs": [
+   "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a",
    "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
    "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
    "0x488a99f560e94cfb5f68d00b075467d257172879242e2c4499531d1c582546b7",
@@ -5894,8 +5895,7 @@
    "0x44718e5479e74e809e41d608e1f187c6ebd275f08f9905d252d1a771370a797f",
    "0x3aee97436f239bb3ff4d64b2100cb4084eb76ae3cecc88a4fd705e31c959e6bf",
    "0x4693634f4f10d133731aa5a39a6b6ae95888e4cee9c747cbe0b46e1a8af637e2",
-   "0x58af91c32f2488c1befb7a6c0ac768fb410f2028fdae6c852c4106097790258d",
-   "0xb380a9b08953a6c69d19d6610206175d87841e702c9b883108c00cf830cc742e"
+   "0x58af91c32f2488c1befb7a6c0ac768fb410f2028fdae6c852c4106097790258d"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797068682,
+  "updated_at": 1797455583,
   "resolution": null,
   "liquidity": 0
  },
@@ -7384,20 +7384,21 @@
   "why": [
    "wallet 67h old",
    "2 other markets traded before",
-   "$2,076 bet",
-   "long shot @ 0.065",
-   "4 fills (accumulation)"
+   "$2,286 bet",
+   "long shot @ 0.062",
+   "5 fills (accumulation)"
   ],
   "wallet": "0xae250d7d31fa7155447ddcba8db7f05b1437dfb7",
   "name": "",
   "outcome": "Yes",
-  "usd": 2076.15,
-  "shares": 31908.04,
-  "avg_price": 0.0651,
-  "fills": 4,
+  "usd": 2286.12,
+  "shares": 37157.38,
+  "avg_price": 0.0615,
+  "fills": 5,
   "first_trade": 1797371232,
-  "last_trade": 1797402779,
+  "last_trade": 1797437412,
   "txs": [
+   "0x26bad6d305fc337190773fe95d33315b2512e663b8f13ee156a2c32d76af2346",
    "0x8de3512caf15dcfd772a8a73aa5c17e1847c969a66a84313ab2998231c17ca23",
    "0x2daa2e8b980e62967e36e5b891c408a7efdd5c410ad4bb3131bd0213a8ecf2dc",
    "0xa849ad1187682094744c3b6b248a5361abc6d7179cbb8ef5ddc860dd4d14d69d",
@@ -7412,7 +7413,7 @@
   "category": "Geopolitics",
   "liquidity": 122278.899560055,
   "flagged_at": 1797410519,
-  "updated_at": 1797410519,
+  "updated_at": 1797455583,
   "resolution": null
  },
  "0x599ae37e00d093dd8d5e85634c04c026b0016124|0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c|Yes": {
@@ -7456,6 +7457,78 @@
   "liquidity": 822039.4526184,
   "flagged_at": 1797410519,
   "updated_at": 1797410519,
+  "resolution": null
+ },
+ "0x8bc9d3b149df02244dde2582022303b64fd9d18f|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
+  "key": "0x8bc9d3b149df02244dde2582022303b64fd9d18f|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes",
+  "score": 9,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$2,900 bet",
+   "long shot @ 0.054",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0x8bc9d3b149df02244dde2582022303b64fd9d18f",
+  "name": "rustyquail2735",
+  "outcome": "Yes",
+  "usd": 2900.0,
+  "shares": 53349.65,
+  "avg_price": 0.0544,
+  "fills": 3,
+  "first_trade": 1797453000,
+  "last_trade": 1797454638,
+  "txs": [
+   "0x6342ec807b42f541288e333444bca858c282374efa1c346c03383b88292d95b8",
+   "0x4550d4489bd8a48c60c0746a248d79886d6f0eb266dcc970bcaac3ec624a4175",
+   "0xf65f014170ddc81dc29404969404dc03b9c7fc400c0a72bc7797b611c8f5d167"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b",
+  "question": "Will Fran\u00e7ois Hollande win the 2027 French presidential election?",
+  "slug": "will-franois-hollande-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "liquidity": 373368.527275044,
+  "flagged_at": 1797455583,
+  "updated_at": 1797455583,
+  "resolution": null
+ },
+ "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d|No": {
+  "key": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d|No",
+  "score": 6,
+  "why": [
+   "wallet 38h old",
+   "$1,694 bet",
+   "underdog @ 0.196",
+   "4 fills (accumulation)"
+  ],
+  "wallet": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c",
+  "name": "0x7FlwE2545cGHh9kmHxSr2kL938Deknunswec",
+  "outcome": "No",
+  "usd": 1694.14,
+  "shares": 8651.77,
+  "avg_price": 0.1958,
+  "fills": 4,
+  "first_trade": 1797448805,
+  "last_trade": 1797450878,
+  "txs": [
+   "0xedcdb23d0a98e91c73ba8edbf11e364b7f46d60f337a4b8f478a577db40310bd",
+   "0xf534f71fd17c4354ff63e163e3baea8da284aa6eb61cb912c2540fe51d599379",
+   "0x2cbeaacabc921188a11a3636d98219d585fa1b47f9a2e1e5701285265b0e6c1c",
+   "0x7124eb1d0fd18ceb508cd1b0c7da757e40988340ea6cfa56b9d1f06adff53742"
+  ],
+  "age_h": 37.7,
+  "prior_markets": 113,
+  "condition": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
+  "question": "Will David Sacks leave the Trump administration before 2027?",
+  "slug": "will-david-sacks-leave-the-trump-administration-before-2027",
+  "event": "who-will-leave-trump-administration-before-2027",
+  "category": "Elections & politics",
+  "liquidity": 37340.52151091,
+  "flagged_at": 1797455583,
+  "updated_at": 1797455583,
   "resolution": null
  }
 }
