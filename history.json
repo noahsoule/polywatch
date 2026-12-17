@@ -7530,5 +7530,105 @@
   "flagged_at": 1797455583,
   "updated_at": 1797455583,
   "resolution": null
+ },
+ "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4|Yes": {
+  "key": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$2,841 bet",
+   "long shot @ 0.050"
+  ],
+  "wallet": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59",
+  "name": "nuttypanda1011",
+  "outcome": "Yes",
+  "usd": 2841.21,
+  "shares": 56824.14,
+  "avg_price": 0.05,
+  "fills": 2,
+  "first_trade": 1797462654,
+  "last_trade": 1797462995,
+  "txs": [
+   "0xc58083da0280b0c13b9d8968f7eb1b3dc3c2bd2deccb88ee47338d649bb4f2c3",
+   "0xb1d02ff981b5e29af7ebd4ed4ee4a0400cbef20bc46397235df4748d41dc27f9"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x352b48203f4838cf28f6065ac9d55798c411664723749f3166f0abe3bf64efa4",
+  "question": "Will Crude Oil reach a new all-time high by March 31, 2027?",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-march-31-2027",
+  "event": "crude-oil-all-time-high-by",
+  "category": "Other",
+  "liquidity": 172565.472034,
+  "flagged_at": 1797487534,
+  "updated_at": 1797487534,
+  "resolution": null
+ },
+ "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x062387a9b41e16b2afdf994f8f3918eaecba0dbc68d336e8d3415004bb34bb81|Yes": {
+  "key": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x062387a9b41e16b2afdf994f8f3918eaecba0dbc68d336e8d3415004bb34bb81|Yes",
+  "score": 6,
+  "why": [
+   "wallet 1h old",
+   "2 other markets traded before",
+   "$1,932 bet",
+   "underdog @ 0.198"
+  ],
+  "wallet": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59",
+  "name": "nuttypanda1011",
+  "outcome": "Yes",
+  "usd": 1932.08,
+  "shares": 9752.11,
+  "avg_price": 0.1981,
+  "fills": 1,
+  "first_trade": 1797467990,
+  "last_trade": 1797467990,
+  "txs": [
+   "0x54b2dba092a38eba456d766c0d2f1d471516dbebded5f18c13d6c8368f7ab6f9"
+  ],
+  "age_h": 1.5,
+  "prior_markets": 2,
+  "condition": "0x062387a9b41e16b2afdf994f8f3918eaecba0dbc68d336e8d3415004bb34bb81",
+  "question": "Will Crude Oil reach a new all-time high by September 30, 2027?",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-september-30-2027",
+  "event": "crude-oil-all-time-high-by",
+  "category": "Other",
+  "liquidity": 55078.24113555,
+  "flagged_at": 1797487534,
+  "updated_at": 1797487534,
+  "resolution": null
+ },
+ "0x73e53833cfc37cfb96bd4666ce9691bcad311f5c|0x7e8f5719d8bfe17efd4b94cee2d8da3dc9f9486918b2a709c015821b5d2ddc75|Yes": {
+  "key": "0x73e53833cfc37cfb96bd4666ce9691bcad311f5c|0x7e8f5719d8bfe17efd4b94cee2d8da3dc9f9486918b2a709c015821b5d2ddc75|Yes",
+  "score": 6,
+  "why": [
+   "wallet 10h old",
+   "6 other markets traded before",
+   "$1,583 bet",
+   "underdog @ 0.240"
+  ],
+  "wallet": "0x73e53833cfc37cfb96bd4666ce9691bcad311f5c",
+  "name": "",
+  "outcome": "Yes",
+  "usd": 1583.28,
+  "shares": 6597.0,
+  "avg_price": 0.24,
+  "fills": 1,
+  "first_trade": 1797462488,
+  "last_trade": 1797462488,
+  "txs": [
+   "0xb7c596a4e0fe0e4e1ae8aca9117535024a8746baceeaa31ee2249c00b5a46110"
+  ],
+  "age_h": 9.6,
+  "prior_markets": 6,
+  "condition": "0x7e8f5719d8bfe17efd4b94cee2d8da3dc9f9486918b2a709c015821b5d2ddc75",
+  "question": "Will the average Ornn B200 rental price in March 2027 be above $10.00?",
+  "slug": "b200-average-rental-price-in-march-2027-above-10pt00",
+  "event": "b200-average-rental-price-in-march-2027",
+  "category": "Other",
+  "liquidity": 65001.0153,
+  "flagged_at": 1797487534,
+  "updated_at": 1797487534,
+  "resolution": null
  }
 }
