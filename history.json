@@ -4914,20 +4914,22 @@
   "score": 6,
   "why": [
    "wallet 79h old",
-   "$1,981 bet",
-   "underdog @ 0.176",
-   "13 fills (accumulation)"
+   "$2,114 bet",
+   "underdog @ 0.162",
+   "15 fills (accumulation)"
   ],
   "wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
   "name": "sternharper",
   "outcome": "Yes",
-  "usd": 1980.51,
-  "shares": 11243.15,
-  "avg_price": 0.1762,
-  "fills": 13,
+  "usd": 2113.85,
+  "shares": 13022.47,
+  "avg_price": 0.1623,
+  "fills": 15,
   "first_trade": 1796666739,
-  "last_trade": 1796907867,
+  "last_trade": 1797529509,
   "txs": [
+   "0x964b7fb09aa76bf2338aa49fc268c4bc94192bb112c06fde70519cb680538b99",
+   "0x1e5e09068b8ff2fcee0e60436c299e420a2a09a4d77ec38c54df8967d4f1a8aa",
    "0xcb5ff271fa81659dd3a6e2388feaccb0ca6e3a0fc323478e6e8554a8fd61da6d",
    "0x9bc0fa1580bd42ce3c1f43e5cd774026944d33b202615401d3e1a276d5613b1c",
    "0xf60c15fb3665fa16f2cd1971b41be6b739c629dbc153e791e84d41abadcb1b15",
@@ -4935,9 +4937,7 @@
    "0x248dbe0238f3c4c9b3ff673c3f5bbb570eed5731fc9b3f94319ec587dd48a135",
    "0xb42f3c8f80850b92774912b2b0ddece77a6d0a350b1c3c86a653caed3632eae3",
    "0x29ec730ce3aed2f63fcfe323cb86d24c12e00c051934b5d1802b94f936c47ab3",
-   "0xff5899d9ebde964c0f7431424c7612b4a7e178b012ad2080da7f74dd86e617bb",
-   "0x197bc4e0790998e4add12a4e72f3f0f60300068198fe9790c9928e0ba21bd094",
-   "0x7cb94f8d2b28121860c0e135667da8edf6b74a7d190efa4c298911f5cb6ad7eb"
+   "0xff5899d9ebde964c0f7431424c7612b4a7e178b012ad2080da7f74dd86e617bb"
   ],
   "age_h": 78.8,
   "prior_markets": 106,
@@ -4947,7 +4947,7 @@
   "event": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
   "category": "Elections & politics",
   "flagged_at": 1796696193,
-  "updated_at": 1797033973,
+  "updated_at": 1797545653,
   "resolution": null,
   "liquidity": 0
  },
@@ -5872,20 +5872,22 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$1,670 bet",
-   "underdog @ 0.135",
-   "11 fills (accumulation)"
+   "$1,870 bet",
+   "underdog @ 0.136",
+   "13 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 1669.68,
-  "shares": 12359.65,
-  "avg_price": 0.1351,
-  "fills": 11,
+  "usd": 1870.15,
+  "shares": 13791.87,
+  "avg_price": 0.1356,
+  "fills": 13,
   "first_trade": 1796953444,
-  "last_trade": 1797415713,
+  "last_trade": 1797520386,
   "txs": [
+   "0xc51c54f4ea22bd0af3354a6b5dd7244daab5f1f4a4b81d9aa9540d748529c840",
+   "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338",
    "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a",
    "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
    "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
@@ -5893,9 +5895,7 @@
    "0x1de2b0677e0fce0cc88f224e78795af61dd5236581233cc7102cdb0f4ccdc754",
    "0xb39e34a9bbcc26b2e4cbd68561d340eccdb0454a098ccaa827c1a2fcc917eef8",
    "0x44718e5479e74e809e41d608e1f187c6ebd275f08f9905d252d1a771370a797f",
-   "0x3aee97436f239bb3ff4d64b2100cb4084eb76ae3cecc88a4fd705e31c959e6bf",
-   "0x4693634f4f10d133731aa5a39a6b6ae95888e4cee9c747cbe0b46e1a8af637e2",
-   "0x58af91c32f2488c1befb7a6c0ac768fb410f2028fdae6c852c4106097790258d"
+   "0x3aee97436f239bb3ff4d64b2100cb4084eb76ae3cecc88a4fd705e31c959e6bf"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797455583,
+  "updated_at": 1797545653,
   "resolution": null,
   "liquidity": 0
  },
@@ -7629,6 +7629,111 @@
   "liquidity": 65001.0153,
   "flagged_at": 1797487534,
   "updated_at": 1797487534,
+  "resolution": null
+ },
+ "0x8bd3bc0cfbf26f06fcef961c2f3a9ed307daa587|0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b|Yes": {
+  "key": "0x8bd3bc0cfbf26f06fcef961c2f3a9ed307daa587|0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b|Yes",
+  "score": 9,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,778 bet",
+   "long shot @ 0.036",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0x8bd3bc0cfbf26f06fcef961c2f3a9ed307daa587",
+  "name": "Gluglumaxing",
+  "outcome": "Yes",
+  "usd": 1778.0,
+  "shares": 49680.73,
+  "avg_price": 0.0358,
+  "fills": 3,
+  "first_trade": 1797454937,
+  "last_trade": 1797534529,
+  "txs": [
+   "0x216cc4c8a37fdc2f854d4432e1be6df17ef1a7f6ab480a03e6a1e0adaf008f1a",
+   "0x6c3b066e6dcd466196d8c44177237665a59ea0bf48648ae6d682f3deb8298a69",
+   "0xc882b48310eb7e5a9ce19f1c147abfdee491fb4bc537352c22b244625a28f315"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0xcfc6e088b78e695e831e094f7aa1197c16b2436e5984b12fb9286361804b8e1b",
+  "question": "Will Rapha\u00ebl Glucksmann win the 2027 French presidential election?",
+  "slug": "will-raphal-glucksmann-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "liquidity": 310260.657431011,
+  "flagged_at": 1797545653,
+  "updated_at": 1797545653,
+  "resolution": null
+ },
+ "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8|Yes": {
+  "key": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8|Yes",
+  "score": 6,
+  "why": [
+   "wallet 57h old",
+   "$4,400 bet",
+   "underdog @ 0.158",
+   "4 fills (accumulation)"
+  ],
+  "wallet": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c",
+  "name": "0x7FlwE2545cGHh9kmHxSr2kL938Deknunswec",
+  "outcome": "Yes",
+  "usd": 4399.65,
+  "shares": 27921.66,
+  "avg_price": 0.1576,
+  "fills": 4,
+  "first_trade": 1797519447,
+  "last_trade": 1797540258,
+  "txs": [
+   "0x4ee033f42a16bcc6672b6648ac310287cf81a9e161ea5cdbcbe0965c41935eed",
+   "0xfabe49b8efc5e0120824ef811b9de70b18a6f8cc1a0217e7df8756773efa666c",
+   "0x90858d570944900e3e1313a172c096c7d837265c145f1adbccbfe12f802ee3e3",
+   "0xfab8deedcea01efa2650e7d58ef119af13e4fca5552269ffaf11715be7134586"
+  ],
+  "age_h": 57.3,
+  "prior_markets": 231,
+  "condition": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
+  "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "slug": "will-russia-announce-a-new-forced-mobilization-by-december-31-2026",
+  "event": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+  "category": "Geopolitics",
+  "liquidity": 37847.71079,
+  "flagged_at": 1797545653,
+  "updated_at": 1797545653,
+  "resolution": null
+ },
+ "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x6764c56ef72b0fab0d07c764d54b93dfd95e906916c99c1abd4290842c3a5209|Yes": {
+  "key": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x6764c56ef72b0fab0d07c764d54b93dfd95e906916c99c1abd4290842c3a5209|Yes",
+  "score": 6,
+  "why": [
+   "wallet 15h old",
+   "2 other markets traded before",
+   "$2,000 bet",
+   "underdog @ 0.155"
+  ],
+  "wallet": "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59",
+  "name": "nuttypanda1011",
+  "outcome": "Yes",
+  "usd": 2000.0,
+  "shares": 12931.02,
+  "avg_price": 0.1547,
+  "fills": 1,
+  "first_trade": 1797516527,
+  "last_trade": 1797516527,
+  "txs": [
+   "0x6999d1235d69b75343211696a45212b878cb8a7b04b676365f2756c091628b25"
+  ],
+  "age_h": 15.0,
+  "prior_markets": 2,
+  "condition": "0x6764c56ef72b0fab0d07c764d54b93dfd95e906916c99c1abd4290842c3a5209",
+  "question": "Will Crude Oil reach a new all-time high by June 30, 2027?",
+  "slug": "will-crude-oil-reach-a-new-all-time-high-by-june-30-2027",
+  "event": "crude-oil-all-time-high-by",
+  "category": "Other",
+  "liquidity": 79354.0630602,
+  "flagged_at": 1797545653,
+  "updated_at": 1797545653,
   "resolution": null
  }
 }
