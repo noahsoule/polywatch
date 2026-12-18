@@ -7669,23 +7669,24 @@
  },
  "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8|Yes": {
   "key": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c|0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8|Yes",
-  "score": 6,
+  "score": 7,
   "why": [
    "wallet 57h old",
-   "$4,400 bet",
-   "underdog @ 0.158",
-   "4 fills (accumulation)"
+   "$5,588 bet",
+   "underdog @ 0.147",
+   "5 fills (accumulation)"
   ],
   "wallet": "0xd925df77a896183ef5d9045b2f0ed95cb7c0851c",
   "name": "0x7FlwE2545cGHh9kmHxSr2kL938Deknunswec",
   "outcome": "Yes",
-  "usd": 4399.65,
-  "shares": 27921.66,
-  "avg_price": 0.1576,
-  "fills": 4,
+  "usd": 5587.73,
+  "shares": 37921.66,
+  "avg_price": 0.1473,
+  "fills": 5,
   "first_trade": 1797519447,
-  "last_trade": 1797540258,
+  "last_trade": 1797546672,
   "txs": [
+   "0xa38ea47ab5e2926e1d63495f400eebfdd41852c104d8f62458491e3c73040963",
    "0x4ee033f42a16bcc6672b6648ac310287cf81a9e161ea5cdbcbe0965c41935eed",
    "0xfabe49b8efc5e0120824ef811b9de70b18a6f8cc1a0217e7df8756773efa666c",
    "0x90858d570944900e3e1313a172c096c7d837265c145f1adbccbfe12f802ee3e3",
@@ -7700,7 +7701,7 @@
   "category": "Geopolitics",
   "liquidity": 37847.71079,
   "flagged_at": 1797545653,
-  "updated_at": 1797545653,
+  "updated_at": 1797572176,
   "resolution": null
  },
  "0x2a59e6aa9af4894d3df14cbfdb1b94474e012d59|0x6764c56ef72b0fab0d07c764d54b93dfd95e906916c99c1abd4290842c3a5209|Yes": {
