@@ -7736,5 +7736,41 @@
   "flagged_at": 1797545653,
   "updated_at": 1797545653,
   "resolution": null
+ },
+ "0xaee255d57363180ce19552d804f6950d93bcab79|0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4|Yes": {
+  "key": "0xaee255d57363180ce19552d804f6950d93bcab79|0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4|Yes",
+  "score": 6,
+  "why": [
+   "wallet 17d old",
+   "1 other market(s) traded before",
+   "$2,840 bet",
+   "underdog @ 0.147",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xaee255d57363180ce19552d804f6950d93bcab79",
+  "name": "Itachiroma",
+  "outcome": "Yes",
+  "usd": 2839.92,
+  "shares": 19351.28,
+  "avg_price": 0.1468,
+  "fills": 3,
+  "first_trade": 1797605490,
+  "last_trade": 1797606265,
+  "txs": [
+   "0x4d33c773a2f0de2c58eb59ae66ed01fb2c7974ec25ab7c2b4408345251c51602",
+   "0xb95f12edd155cb5313aef63726585269586d8eb99c1528a9cfeae005f03551c7",
+   "0x6fa4667aa50da56b5ba37e17d67b676ddd5713bad70429ddb19f559b92b02226"
+  ],
+  "age_h": 403.4,
+  "prior_markets": 1,
+  "condition": "0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4",
+  "question": "Russia x Ukraine ceasefire by March 31, 2027?",
+  "slug": "russia-x-ukraine-ceasefire-by-march-31-2027",
+  "event": "russia-x-ukraine-ceasefire-by",
+  "category": "Geopolitics",
+  "liquidity": 78764.36169515,
+  "flagged_at": 1797631794,
+  "updated_at": 1797631794,
+  "resolution": null
  }
 }

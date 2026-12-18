@@ -470,5 +470,18 @@
   "closed_markets": 15,
   "truncated": 0,
   "window_h": 72
+ },
+ {
+  "at": 1797631794,
+  "duration_s": 201,
+  "markets": 1349,
+  "errors": 0,
+  "hits": 9,
+  "new": 1,
+  "grown": 0,
+  "resolved": 0,
+  "closed_markets": 37,
+  "truncated": 0,
+  "window_h": 72
  }
 ]
