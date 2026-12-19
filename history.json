@@ -7384,20 +7384,21 @@
   "why": [
    "wallet 67h old",
    "2 other markets traded before",
-   "$2,286 bet",
-   "long shot @ 0.062",
-   "5 fills (accumulation)"
+   "$3,391 bet",
+   "long shot @ 0.058",
+   "6 fills (accumulation)"
   ],
   "wallet": "0xae250d7d31fa7155447ddcba8db7f05b1437dfb7",
   "name": "",
   "outcome": "Yes",
-  "usd": 2286.12,
-  "shares": 37157.38,
-  "avg_price": 0.0615,
-  "fills": 5,
+  "usd": 3391.22,
+  "shares": 58008.31,
+  "avg_price": 0.0585,
+  "fills": 6,
   "first_trade": 1797371232,
-  "last_trade": 1797437412,
+  "last_trade": 1797647578,
   "txs": [
+   "0xf5b4a9734e8b34452348179ee914c6dc8523f8f06ba041502b13fc3f0b8e2063",
    "0x26bad6d305fc337190773fe95d33315b2512e663b8f13ee156a2c32d76af2346",
    "0x8de3512caf15dcfd772a8a73aa5c17e1847c969a66a84313ab2998231c17ca23",
    "0x2daa2e8b980e62967e36e5b891c408a7efdd5c410ad4bb3131bd0213a8ecf2dc",
@@ -7413,7 +7414,7 @@
   "category": "Geopolitics",
   "liquidity": 122278.899560055,
   "flagged_at": 1797410519,
-  "updated_at": 1797455583,
+  "updated_at": 1797657976,
   "resolution": null
  },
  "0x599ae37e00d093dd8d5e85634c04c026b0016124|0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c|Yes": {
