@@ -7744,20 +7744,21 @@
   "why": [
    "wallet 17d old",
    "1 other market(s) traded before",
-   "$2,840 bet",
+   "$2,904 bet",
    "underdog @ 0.147",
-   "3 fills (accumulation)"
+   "4 fills (accumulation)"
   ],
   "wallet": "0xaee255d57363180ce19552d804f6950d93bcab79",
   "name": "Itachiroma",
   "outcome": "Yes",
-  "usd": 2839.92,
-  "shares": 19351.28,
+  "usd": 2904.01,
+  "shares": 19778.54,
   "avg_price": 0.1468,
-  "fills": 3,
+  "fills": 4,
   "first_trade": 1797605490,
-  "last_trade": 1797606265,
+  "last_trade": 1797681752,
   "txs": [
+   "0x530124683e49cbda3f5ec87c46f5541e810ed6835f6a5e72ef2ac5f3df4d0341",
    "0x4d33c773a2f0de2c58eb59ae66ed01fb2c7974ec25ab7c2b4408345251c51602",
    "0xb95f12edd155cb5313aef63726585269586d8eb99c1528a9cfeae005f03551c7",
    "0x6fa4667aa50da56b5ba37e17d67b676ddd5713bad70429ddb19f559b92b02226"
@@ -7771,7 +7772,7 @@
   "category": "Geopolitics",
   "liquidity": 78764.36169515,
   "flagged_at": 1797631794,
-  "updated_at": 1797631794,
+  "updated_at": 1797683372,
   "resolution": null
  }
 }
