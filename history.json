@@ -4957,20 +4957,21 @@
   "why": [
    "wallet 8h old",
    "1 other market(s) traded before",
-   "$4,109 bet",
-   "long shot @ 0.077",
-   "19 fills (accumulation)"
+   "$4,319 bet",
+   "long shot @ 0.056",
+   "20 fills (accumulation)"
   ],
   "wallet": "0x03d427cbbf1645d657383b7ae8b87e35ad4c93de",
   "name": "feistydeer0413",
   "outcome": "Yes",
-  "usd": 4108.72,
-  "shares": 53593.62,
-  "avg_price": 0.0767,
-  "fills": 19,
+  "usd": 4318.51,
+  "shares": 76622.91,
+  "avg_price": 0.0564,
+  "fills": 20,
   "first_trade": 1796692610,
-  "last_trade": 1797400673,
+  "last_trade": 1797727818,
   "txs": [
+   "0x18b18f3afa265d9a9b534634ed30783035f9315500cb181d112a1dccd471bafb",
    "0xaf51d76bbc813aba3ff9205aab0c71b7a4bdd7c0152d8b29fe544601214addfe",
    "0xee8d4e7ae0a88e5d6a6ec4da18f18569276aca77f4f172551b656c7fb9239720",
    "0x6f80f5b733960674494d19d17e40ee31e327b089c0cb7df9f1e74ce5e8843d3c",
@@ -4979,8 +4980,7 @@
    "0x5fbad19610e8bedf333d23d774ea8c8820106813db1642dda280d3c4f3392a34",
    "0xc1489f5dd82e8547f7fddde1ab5e3b87c44557c2132b161b459b65860a75cabf",
    "0x0acb6b74d13807860fcdcb931f82937a0a13ede730f3498c62d28197c56f10e7",
-   "0xf6cc0224327d094e9c9faf36e894fd7b029e1480a689d6b612097b582b53a87e",
-   "0xe1f221ae554ef21f3382eb08fc3b768ae328843d147a402cb13f9450f33ebea6"
+   "0xf6cc0224327d094e9c9faf36e894fd7b029e1480a689d6b612097b582b53a87e"
   ],
   "age_h": 8.3,
   "prior_markets": 1,
@@ -4990,7 +4990,7 @@
   "event": "tesla-and-spacex-merger-officially-announced-by-june-30",
   "category": "Corporate",
   "flagged_at": 1796755472,
-  "updated_at": 1797410519,
+  "updated_at": 1797743778,
   "resolution": null,
   "liquidity": 0
  },
@@ -5872,20 +5872,22 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$1,925 bet",
+   "$2,049 bet",
    "underdog @ 0.136",
-   "14 fills (accumulation)"
+   "16 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 1924.95,
-  "shares": 14191.87,
-  "avg_price": 0.1356,
-  "fills": 14,
+  "usd": 2048.89,
+  "shares": 15070.88,
+  "avg_price": 0.136,
+  "fills": 16,
   "first_trade": 1796953444,
-  "last_trade": 1797579159,
+  "last_trade": 1797739716,
   "txs": [
+   "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
+   "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
    "0xfbdd763ab31670482122076e59789056963564a165d9fd3c23d33b21eb235a89",
    "0xc51c54f4ea22bd0af3354a6b5dd7244daab5f1f4a4b81d9aa9540d748529c840",
    "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338",
@@ -5893,9 +5895,7 @@
    "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
    "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
    "0x488a99f560e94cfb5f68d00b075467d257172879242e2c4499531d1c582546b7",
-   "0x1de2b0677e0fce0cc88f224e78795af61dd5236581233cc7102cdb0f4ccdc754",
-   "0xb39e34a9bbcc26b2e4cbd68561d340eccdb0454a098ccaa827c1a2fcc917eef8",
-   "0x44718e5479e74e809e41d608e1f187c6ebd275f08f9905d252d1a771370a797f"
+   "0x1de2b0677e0fce0cc88f224e78795af61dd5236581233cc7102cdb0f4ccdc754"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797598741,
+  "updated_at": 1797743778,
   "resolution": null,
   "liquidity": 0
  },
