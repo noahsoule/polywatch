@@ -4185,20 +4185,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$11,220 bet",
+   "$11,440 bet",
    "underdog @ 0.119",
-   "33 fills (accumulation)"
+   "34 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 11220.0,
-  "shares": 93925.56,
-  "avg_price": 0.1195,
-  "fills": 33,
+  "usd": 11440.0,
+  "shares": 95977.19,
+  "avg_price": 0.1192,
+  "fills": 34,
   "first_trade": 1796457353,
-  "last_trade": 1797343869,
+  "last_trade": 1797822251,
   "txs": [
+   "0xa0051f493054f73cb416c898ddf08bba75a4ef9b83a409cce935b7946d5d9386",
    "0x3d98822819bcd64cb73a5ee3415d75fde1949411aa8afab79e2bfb0358c9f44b",
    "0x9460f64849cbe63a4fa032b2c44be0c219615c1fa27f37613b92e86791d29b87",
    "0x5065030125de522e1f3989d064fd4110c2c2e0f1d6a6a236cbe392794739d3a8",
@@ -4207,8 +4208,7 @@
    "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15",
    "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b",
    "0xb74caacb218b7cea46c768410794f1d9005597dc40de9769cfa3df65aed9f947",
-   "0xd76fbb17b59b1fc3ae3320700e6e4cc375a9e8bce8e7fd9361a7f68afc1ecee1",
-   "0x71943d8275e8affa23bf2ea83ef2c07a2d0c99622e8d6d88fe2673bafb31d600"
+   "0xd76fbb17b59b1fc3ae3320700e6e4cc375a9e8bce8e7fd9361a7f68afc1ecee1"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4218,7 +4218,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797343721,
+  "updated_at": 1797832359,
   "resolution": null,
   "liquidity": 0
  },
@@ -7817,19 +7817,20 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$1,340 bet",
-   "underdog @ 0.134"
+   "$1,472 bet",
+   "underdog @ 0.131"
   ],
   "wallet": "0x048b9adc9aec0dab3d497c72200a6a0dd6cfdabd",
   "name": "ishowgreed",
   "outcome": "Yes",
-  "usd": 1340.0,
-  "shares": 10000.0,
-  "avg_price": 0.134,
-  "fills": 1,
+  "usd": 1472.0,
+  "shares": 11200.0,
+  "avg_price": 0.1314,
+  "fills": 2,
   "first_trade": 1797758924,
-  "last_trade": 1797758924,
+  "last_trade": 1797822353,
   "txs": [
+   "0xf2a9dd42ac76ba66b12f6aadb133b520ced168540f69e2bd00e3980d96a41a40",
    "0xe27b4aa898c12b4c8729c68da87fc209019e6beecfadbef50aea53944ba134e8"
   ],
   "age_h": 0.0,
@@ -7841,7 +7842,7 @@
   "category": "Geopolitics",
   "liquidity": 48226.568261426,
   "flagged_at": 1797770148,
-  "updated_at": 1797770148,
+  "updated_at": 1797832359,
   "resolution": null
  }
 }
