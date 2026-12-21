@@ -4185,20 +4185,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$11,440 bet",
+   "$11,640 bet",
    "underdog @ 0.119",
-   "34 fills (accumulation)"
+   "35 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 11440.0,
-  "shares": 95977.19,
+  "usd": 11640.0,
+  "shares": 97669.01,
   "avg_price": 0.1192,
-  "fills": 34,
+  "fills": 35,
   "first_trade": 1796457353,
-  "last_trade": 1797822251,
+  "last_trade": 1797852312,
   "txs": [
+   "0x7e1faed705385674ccc18ce8cfe043570b2e888ca1a148c27728a7b5b638f0f4",
    "0xa0051f493054f73cb416c898ddf08bba75a4ef9b83a409cce935b7946d5d9386",
    "0x3d98822819bcd64cb73a5ee3415d75fde1949411aa8afab79e2bfb0358c9f44b",
    "0x9460f64849cbe63a4fa032b2c44be0c219615c1fa27f37613b92e86791d29b87",
@@ -4207,8 +4208,7 @@
    "0xa68b208b02d44baecf1d58d15950db2ffcea8744e9314c6716292dadcdf41714",
    "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15",
    "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b",
-   "0xb74caacb218b7cea46c768410794f1d9005597dc40de9769cfa3df65aed9f947",
-   "0xd76fbb17b59b1fc3ae3320700e6e4cc375a9e8bce8e7fd9361a7f68afc1ecee1"
+   "0xb74caacb218b7cea46c768410794f1d9005597dc40de9769cfa3df65aed9f947"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4218,7 +4218,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797832359,
+  "updated_at": 1797867875,
   "resolution": null,
   "liquidity": 0
  },
@@ -5872,20 +5872,21 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$2,142 bet",
+   "$2,222 bet",
    "underdog @ 0.136",
-   "17 fills (accumulation)"
+   "18 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 2142.28,
-  "shares": 15783.88,
-  "avg_price": 0.1357,
-  "fills": 17,
+  "usd": 2222.08,
+  "shares": 16383.88,
+  "avg_price": 0.1356,
+  "fills": 18,
   "first_trade": 1796953444,
-  "last_trade": 1797752426,
+  "last_trade": 1797858146,
   "txs": [
+   "0xc0d94346df6835a18d9cc73955778100485869ce38f644d831692ae1519b5317",
    "0xa1d682c7dd6a7dc7af67a3a62c1d17d7fcd6af3b7a10537702d20dd93358a6e5",
    "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
    "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
@@ -5894,8 +5895,7 @@
    "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338",
    "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a",
    "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
-   "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42",
-   "0x488a99f560e94cfb5f68d00b075467d257172879242e2c4499531d1c582546b7"
+   "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797770148,
+  "updated_at": 1797867875,
   "resolution": null,
   "liquidity": 0
  },
@@ -7740,24 +7740,27 @@
  },
  "0xaee255d57363180ce19552d804f6950d93bcab79|0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4|Yes": {
   "key": "0xaee255d57363180ce19552d804f6950d93bcab79|0x3242b643a0452825cb80a26cf8b775a0fc4dc5b473a0923664f00fb88951ebc4|Yes",
-  "score": 6,
+  "score": 7,
   "why": [
    "wallet 17d old",
    "1 other market(s) traded before",
-   "$2,904 bet",
-   "underdog @ 0.147",
-   "4 fills (accumulation)"
+   "$9,895 bet",
+   "underdog @ 0.149",
+   "7 fills (accumulation)"
   ],
   "wallet": "0xaee255d57363180ce19552d804f6950d93bcab79",
   "name": "Itachiroma",
   "outcome": "Yes",
-  "usd": 2904.01,
-  "shares": 19778.54,
-  "avg_price": 0.1468,
-  "fills": 4,
+  "usd": 9895.28,
+  "shares": 66530.28,
+  "avg_price": 0.1487,
+  "fills": 7,
   "first_trade": 1797605490,
-  "last_trade": 1797681752,
+  "last_trade": 1797849555,
   "txs": [
+   "0x5bebfbde8aab8297ed35954ff07966f2c1fc91397b7728ca22eebbd8fac7eaec",
+   "0xee816b9de569d7a8b1d743285c2e37c3915481dd9587f825ed08b55d0311f1da",
+   "0xbe026efac3dd6f9e97301fec0ce4bfb1e98c44d894ec39d68fcf159e5cdb4c1d",
    "0x530124683e49cbda3f5ec87c46f5541e810ed6835f6a5e72ef2ac5f3df4d0341",
    "0x4d33c773a2f0de2c58eb59ae66ed01fb2c7974ec25ab7c2b4408345251c51602",
    "0xb95f12edd155cb5313aef63726585269586d8eb99c1528a9cfeae005f03551c7",
@@ -7772,7 +7775,7 @@
   "category": "Geopolitics",
   "liquidity": 78764.36169515,
   "flagged_at": 1797631794,
-  "updated_at": 1797683372,
+  "updated_at": 1797867875,
   "resolution": null
  },
  "0x9a8ad44ffb91f2e5c418ba7fc077d9b8ce22f4cd|0xe6d5e5da83874cd82c9b651a8a5d4fc541a800a295fb62e85124b4f5a04a4b7d|Yes": {
