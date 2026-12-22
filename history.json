@@ -4914,20 +4914,22 @@
   "score": 6,
   "why": [
    "wallet 79h old",
-   "$2,114 bet",
-   "underdog @ 0.162",
-   "15 fills (accumulation)"
+   "$2,297 bet",
+   "underdog @ 0.110",
+   "17 fills (accumulation)"
   ],
   "wallet": "0xde08226dad08854372e6992d661f4d2715950ad0",
   "name": "sternharper",
   "outcome": "Yes",
-  "usd": 2113.85,
-  "shares": 13022.47,
-  "avg_price": 0.1623,
-  "fills": 15,
+  "usd": 2296.75,
+  "shares": 20972.47,
+  "avg_price": 0.1095,
+  "fills": 17,
   "first_trade": 1796666739,
-  "last_trade": 1797529509,
+  "last_trade": 1797892658,
   "txs": [
+   "0x74d38cd7719f6f2f5e27d6755c8d863cf104920fc059d029587669ddce9324a6",
+   "0x70925c7cdf4e3820b483921690a7ed7db51badd0899945e59a9d3f076d072925",
    "0x964b7fb09aa76bf2338aa49fc268c4bc94192bb112c06fde70519cb680538b99",
    "0x1e5e09068b8ff2fcee0e60436c299e420a2a09a4d77ec38c54df8967d4f1a8aa",
    "0xcb5ff271fa81659dd3a6e2388feaccb0ca6e3a0fc323478e6e8554a8fd61da6d",
@@ -4935,9 +4937,7 @@
    "0xf60c15fb3665fa16f2cd1971b41be6b739c629dbc153e791e84d41abadcb1b15",
    "0xf9a0c2cc7283b144d765ea752ae21b3d5926d7c8dc3de8f8ac1e9ae9c9a2924b",
    "0x248dbe0238f3c4c9b3ff673c3f5bbb570eed5731fc9b3f94319ec587dd48a135",
-   "0xb42f3c8f80850b92774912b2b0ddece77a6d0a350b1c3c86a653caed3632eae3",
-   "0x29ec730ce3aed2f63fcfe323cb86d24c12e00c051934b5d1802b94f936c47ab3",
-   "0xff5899d9ebde964c0f7431424c7612b4a7e178b012ad2080da7f74dd86e617bb"
+   "0xb42f3c8f80850b92774912b2b0ddece77a6d0a350b1c3c86a653caed3632eae3"
   ],
   "age_h": 78.8,
   "prior_markets": 106,
@@ -4947,7 +4947,7 @@
   "event": "howard-lutnick-out-as-secretary-of-commerce-by-december-31",
   "category": "Elections & politics",
   "flagged_at": 1796696193,
-  "updated_at": 1797545653,
+  "updated_at": 1797900439,
   "resolution": null,
   "liquidity": 0
  },
@@ -5872,20 +5872,21 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$2,222 bet",
-   "underdog @ 0.136",
-   "18 fills (accumulation)"
+   "$2,302 bet",
+   "underdog @ 0.135",
+   "19 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 2222.08,
-  "shares": 16383.88,
-  "avg_price": 0.1356,
-  "fills": 18,
+  "usd": 2301.92,
+  "shares": 17032.99,
+  "avg_price": 0.1351,
+  "fills": 19,
   "first_trade": 1796953444,
-  "last_trade": 1797858146,
+  "last_trade": 1797884342,
   "txs": [
+   "0xa001258494f922a5becf545b32ee8422133a9d297686f3b11cedaa93fbd3ef03",
    "0xc0d94346df6835a18d9cc73955778100485869ce38f644d831692ae1519b5317",
    "0xa1d682c7dd6a7dc7af67a3a62c1d17d7fcd6af3b7a10537702d20dd93358a6e5",
    "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
@@ -5894,8 +5895,7 @@
    "0xc51c54f4ea22bd0af3354a6b5dd7244daab5f1f4a4b81d9aa9540d748529c840",
    "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338",
    "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a",
-   "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797",
-   "0xd8507fabb2b1e6de21312c6f483d36d4861343ab69afb679a86d6fd01b679b42"
+   "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797867875,
+  "updated_at": 1797900439,
   "resolution": null,
   "liquidity": 0
  },
@@ -7846,6 +7846,41 @@
   "liquidity": 48226.568261426,
   "flagged_at": 1797770148,
   "updated_at": 1797832359,
+  "resolution": null
+ },
+ "0x01e849957ad1a2c775ccd67abe4ee1c89599221b|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes": {
+  "key": "0x01e849957ad1a2c775ccd67abe4ee1c89599221b|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes",
+  "score": 6,
+  "why": [
+   "5 other markets traded before",
+   "$5,080 bet",
+   "long shot @ 0.059",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0x01e849957ad1a2c775ccd67abe4ee1c89599221b",
+  "name": "BasedHollander",
+  "outcome": "Yes",
+  "usd": 5079.63,
+  "shares": 86574.56,
+  "avg_price": 0.0587,
+  "fills": 3,
+  "first_trade": 1797873749,
+  "last_trade": 1797884283,
+  "txs": [
+   "0xb7c7dd2ff192d1ad737258298899954e9c002c90a8e3f66a05d7a37bbd7f3be0",
+   "0x02e1aa26093ab70a723d6c3aa2f20beece35c7bcd5e39cf688cc15c95dec8e1f",
+   "0x2894b65a0a40a4e8ce6d19fb071b7c3111128e23f084430799394ab8d7795efa"
+  ],
+  "age_h": 20792.4,
+  "prior_markets": 5,
+  "condition": "0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714",
+  "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+  "slug": "will-john-mcentee-win-the-2028-republican-presidential-nomination",
+  "event": "republican-presidential-nominee-2028",
+  "category": "Elections & politics",
+  "liquidity": 459288.406992,
+  "flagged_at": 1797900439,
+  "updated_at": 1797900439,
   "resolution": null
  }
 }
