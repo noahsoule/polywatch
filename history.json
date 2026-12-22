@@ -7882,5 +7882,139 @@
   "flagged_at": 1797900439,
   "updated_at": 1797900439,
   "resolution": null
+ },
+ "0x6feffbf89a8fab36913d8f329007d3f42bb80325|0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58|No": {
+  "key": "0x6feffbf89a8fab36913d8f329007d3f42bb80325|0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58|No",
+  "score": 9,
+  "why": [
+   "wallet 1h old",
+   "1 other market(s) traded before",
+   "$26,000 bet",
+   "underdog @ 0.130",
+   "124% of listed liquidity"
+  ],
+  "wallet": "0x6feffbf89a8fab36913d8f329007d3f42bb80325",
+  "name": "0x249fb98f7073ffe0e8bace55b05fee1c641438a9",
+  "outcome": "No",
+  "usd": 26000.0,
+  "shares": 200000.0,
+  "avg_price": 0.13,
+  "fills": 1,
+  "first_trade": 1797961875,
+  "last_trade": 1797961875,
+  "txs": [
+   "0xdafde2f7012427d69aad992e9b25016efdada1476d69102c53716b4b06938d71"
+  ],
+  "age_h": 0.7,
+  "prior_markets": 1,
+  "condition": "0x033aaadfa7ae7e1f8741b3f39f4419c74eb3c40e900d7071d2a49851c5822e58",
+  "question": "US x Iran effective ceasefire continues through December 25, 2026?",
+  "slug": "us-x-iran-effective-ceasefire-continues-through-december-25-20261130",
+  "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "category": "Geopolitics",
+  "liquidity": 20904.07486612,
+  "flagged_at": 1797981413,
+  "updated_at": 1797981413,
+  "resolution": null
+ },
+ "0x22a06abd2d7a443d0e2d60142e78e3fcf154b6f5|0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000|No": {
+  "key": "0x22a06abd2d7a443d0e2d60142e78e3fcf154b6f5|0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000|No",
+  "score": 8,
+  "why": [
+   "wallet 1h old",
+   "3 other markets traded before",
+   "$5,500 bet",
+   "underdog @ 0.250",
+   "47% of listed liquidity"
+  ],
+  "wallet": "0x22a06abd2d7a443d0e2d60142e78e3fcf154b6f5",
+  "name": "goopytrout1158",
+  "outcome": "No",
+  "usd": 5500.0,
+  "shares": 22000.0,
+  "avg_price": 0.25,
+  "fills": 1,
+  "first_trade": 1797962894,
+  "last_trade": 1797962894,
+  "txs": [
+   "0x65263f8731269ce1edc2a2f33cdde5d9f8189376d2b44a455c992e60838ee260"
+  ],
+  "age_h": 1.0,
+  "prior_markets": 3,
+  "condition": "0x018ac0a72a04707e8a9dd4867ea65d5e7a000000000000000000000000000000",
+  "question": "Will the Houthis successfully target shipping by December 31, 2026?",
+  "slug": "will-the-houthis-successfully-target-shipping-by-december-31-2026",
+  "event": "houthis-successfully-target-shipping-byptptpt-20261201",
+  "category": "Other",
+  "liquidity": 11609.63521212,
+  "flagged_at": 1797981413,
+  "updated_at": 1797981413,
+  "resolution": null
+ },
+ "0x6feffbf89a8fab36913d8f329007d3f42bb80325|0xaa1cd339b9dc1c9c4d5a9ab9a9df9347f958ec03e3e4a4d7434811b83a6eebd2|No": {
+  "key": "0x6feffbf89a8fab36913d8f329007d3f42bb80325|0xaa1cd339b9dc1c9c4d5a9ab9a9df9347f958ec03e3e4a4d7434811b83a6eebd2|No",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,055 bet",
+   "long shot @ 0.053"
+  ],
+  "wallet": "0x6feffbf89a8fab36913d8f329007d3f42bb80325",
+  "name": "0x249fb98f7073ffe0e8bace55b05fee1c641438a9",
+  "outcome": "No",
+  "usd": 1055.43,
+  "shares": 19913.69,
+  "avg_price": 0.053,
+  "fills": 1,
+  "first_trade": 1797959211,
+  "last_trade": 1797959211,
+  "txs": [
+   "0x7a9bae5a0744155b87af67af2eb8c3a3727e8b56a7bf65d4227fac37a1223962"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0xaa1cd339b9dc1c9c4d5a9ab9a9df9347f958ec03e3e4a4d7434811b83a6eebd2",
+  "question": "US x Iran effective ceasefire continues through December 22, 2026?",
+  "slug": "us-x-iran-effective-ceasefire-continues-through-december-22-20261130",
+  "event": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "category": "Geopolitics",
+  "liquidity": 14499.329187008,
+  "flagged_at": 1797981413,
+  "updated_at": 1797981413,
+  "resolution": null
+ },
+ "0x4f0cc6bcb4040984aefaba7b4e90790d238556fe|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
+  "key": "0x4f0cc6bcb4040984aefaba7b4e90790d238556fe|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,021 bet",
+   "long shot @ 0.054"
+  ],
+  "wallet": "0x4f0cc6bcb4040984aefaba7b4e90790d238556fe",
+  "name": "whoontdi",
+  "outcome": "Yes",
+  "usd": 1020.55,
+  "shares": 18752.54,
+  "avg_price": 0.0544,
+  "fills": 1,
+  "first_trade": 1797976628,
+  "last_trade": 1797976628,
+  "txs": [
+   "0x28ae09e2c85888860e7ab248be2e3c047c008b19283b2be72eface59a5439d89"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+  "question": "Will the U.S. invade Cuba in 2026?",
+  "slug": "will-the-us-invade-cuba-in-2026",
+  "event": "will-the-us-invade-cuba-in-2026",
+  "category": "Geopolitics",
+  "liquidity": 102492.867086083,
+  "flagged_at": 1797981413,
+  "updated_at": 1797981413,
+  "resolution": null
  }
 }
