@@ -4185,20 +4185,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$11,640 bet",
+   "$12,040 bet",
    "underdog @ 0.119",
-   "35 fills (accumulation)"
+   "36 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 11640.0,
-  "shares": 97669.01,
-  "avg_price": 0.1192,
-  "fills": 35,
+  "usd": 12040.0,
+  "shares": 101488.39,
+  "avg_price": 0.1186,
+  "fills": 36,
   "first_trade": 1796457353,
-  "last_trade": 1797852312,
+  "last_trade": 1797908513,
   "txs": [
+   "0x50901706b49893626a07fe46c7a318a355911f8ad9b7c29ac8d1a9623c90ed19",
    "0x7e1faed705385674ccc18ce8cfe043570b2e888ca1a148c27728a7b5b638f0f4",
    "0xa0051f493054f73cb416c898ddf08bba75a4ef9b83a409cce935b7946d5d9386",
    "0x3d98822819bcd64cb73a5ee3415d75fde1949411aa8afab79e2bfb0358c9f44b",
@@ -4207,8 +4208,7 @@
    "0x99dcac2d2814794e3b033eb609794eb72f507c86c30f1c4b1cfd1211cf52a996",
    "0xa68b208b02d44baecf1d58d15950db2ffcea8744e9314c6716292dadcdf41714",
    "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15",
-   "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b",
-   "0xb74caacb218b7cea46c768410794f1d9005597dc40de9769cfa3df65aed9f947"
+   "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4218,7 +4218,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797867875,
+  "updated_at": 1797949181,
   "resolution": null,
   "liquidity": 0
  },
