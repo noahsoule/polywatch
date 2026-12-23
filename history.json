@@ -7238,20 +7238,21 @@
   "score": 7,
   "why": [
    "wallet 23h old",
-   "$2,320 bet",
+   "$2,419 bet",
    "long shot @ 0.082",
-   "9 fills (accumulation)"
+   "10 fills (accumulation)"
   ],
   "wallet": "0xbf28ccf095941a12f7d17f4fec007ce2f3deffb8",
   "name": "",
   "outcome": "Yes",
-  "usd": 2320.39,
-  "shares": 28438.81,
-  "avg_price": 0.0816,
-  "fills": 9,
+  "usd": 2418.98,
+  "shares": 29523.64,
+  "avg_price": 0.0819,
+  "fills": 10,
   "first_trade": 1797236560,
-  "last_trade": 1797295860,
+  "last_trade": 1798004826,
   "txs": [
+   "0x0be891edb01e52ee2ac9786e8fb312d4046b22ad6d695073fa352a9b7ca51c40",
    "0x2d3f98266c7fe690add9ecb4bccda07970498d96bd599e5398d854d413f6ecb7",
    "0x52dc1bdf5b9203b4b672aac66f958cd5ac4d2fa4cf1e25d0e93c4b092c771365",
    "0x1a30542ac50ca4b889fa4df9187c15b052dd099402b5f594ab447fa69c95f008",
@@ -7271,7 +7272,7 @@
   "category": "Geopolitics",
   "liquidity": 167413.02145402,
   "flagged_at": 1797258527,
-  "updated_at": 1797343721,
+  "updated_at": 1798006467,
   "resolution": null
  },
  "0x7022946b4b386c0dd7a06b22edbb2d971b69fe30|0xf6e7c89ec4b5d3c887ed9b70dfbcac9392e287367783ce475d32e8c16ed9f61c|Yes": {
@@ -8015,6 +8016,75 @@
   "liquidity": 102492.867086083,
   "flagged_at": 1797981413,
   "updated_at": 1797981413,
+  "resolution": null
+ },
+ "0x473eb9ea0b32ed7bb201d4768b4b26a3a0054d9e|0xc8e8cb697b98533a0abe9c8beb605f30aae8e519f425086e7b059e50aa90b993|Yes": {
+  "key": "0x473eb9ea0b32ed7bb201d4768b4b26a3a0054d9e|0xc8e8cb697b98533a0abe9c8beb605f30aae8e519f425086e7b059e50aa90b993|Yes",
+  "score": 9,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$5,136 bet",
+   "long shot @ 0.034"
+  ],
+  "wallet": "0x473eb9ea0b32ed7bb201d4768b4b26a3a0054d9e",
+  "name": "heftylobster6664",
+  "outcome": "Yes",
+  "usd": 5135.96,
+  "shares": 151215.19,
+  "avg_price": 0.034,
+  "fills": 1,
+  "first_trade": 1797996637,
+  "last_trade": 1797996637,
+  "txs": [
+   "0xc6ce0a8d435058449e66fb7b1bbd7a0b0536d6de69912f8e5003a5f499ed1453"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0xc8e8cb697b98533a0abe9c8beb605f30aae8e519f425086e7b059e50aa90b993",
+  "question": "Will John McEntee win the 2028 US Presidential Election?",
+  "slug": "will-john-mcentee-win-the-2028-us-presidential-election",
+  "event": "presidential-election-winner-2028",
+  "category": "Elections & politics",
+  "liquidity": 282453.034845026,
+  "flagged_at": 1798006467,
+  "updated_at": 1798006467,
+  "resolution": null
+ },
+ "0xcda8b28faf2742e719fbd9c637d737efc4d393cb|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes": {
+  "key": "0xcda8b28faf2742e719fbd9c637d737efc4d393cb|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes",
+  "score": 9,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$3,595 bet",
+   "long shot @ 0.095",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xcda8b28faf2742e719fbd9c637d737efc4d393cb",
+  "name": "AtticusWilly.",
+  "outcome": "Yes",
+  "usd": 3595.14,
+  "shares": 38018.16,
+  "avg_price": 0.0946,
+  "fills": 3,
+  "first_trade": 1797988382,
+  "last_trade": 1797988498,
+  "txs": [
+   "0x290376791bb9027deaec31dbf177329706e550e2523877f084ef982c4f5b18ee",
+   "0x9b1ad69ea9fc7a5940938408d5d79557660d2cb1de61b17a68661c0bde241edb",
+   "0x30a86edb1978342772427b38fa93c47c1a61b4334fa94384207a815e5560df47"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714",
+  "question": "Will John McEntee win the 2028 Republican presidential nomination?",
+  "slug": "will-john-mcentee-win-the-2028-republican-presidential-nomination",
+  "event": "republican-presidential-nominee-2028",
+  "category": "Elections & politics",
+  "liquidity": 506806.772865211,
+  "flagged_at": 1798006467,
+  "updated_at": 1798006467,
   "resolution": null
  }
 }
