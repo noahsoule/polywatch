@@ -4185,20 +4185,21 @@
   "why": [
    "wallet 113h old",
    "5 other markets traded before",
-   "$12,040 bet",
+   "$12,340 bet",
    "underdog @ 0.119",
-   "36 fills (accumulation)"
+   "37 fills (accumulation)"
   ],
   "wallet": "0x93712d82809056e2acb9c077c8d009eee8a866ff",
   "name": "goofyclam4868",
   "outcome": "Yes",
-  "usd": 12040.0,
-  "shares": 101488.39,
-  "avg_price": 0.1186,
-  "fills": 36,
+  "usd": 12340.0,
+  "shares": 103992.11,
+  "avg_price": 0.1187,
+  "fills": 37,
   "first_trade": 1796457353,
-  "last_trade": 1797908513,
+  "last_trade": 1798017999,
   "txs": [
+   "0xf6990837d3067dbfd264c11ebe6448f89f6e4a02be9aee8e2a9805f1ea2fb817",
    "0x50901706b49893626a07fe46c7a318a355911f8ad9b7c29ac8d1a9623c90ed19",
    "0x7e1faed705385674ccc18ce8cfe043570b2e888ca1a148c27728a7b5b638f0f4",
    "0xa0051f493054f73cb416c898ddf08bba75a4ef9b83a409cce935b7946d5d9386",
@@ -4207,8 +4208,7 @@
    "0x5065030125de522e1f3989d064fd4110c2c2e0f1d6a6a236cbe392794739d3a8",
    "0x99dcac2d2814794e3b033eb609794eb72f507c86c30f1c4b1cfd1211cf52a996",
    "0xa68b208b02d44baecf1d58d15950db2ffcea8744e9314c6716292dadcdf41714",
-   "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15",
-   "0xb7f8c8fea016c8e21f9c01e0fcfd02d87bb378f92f677bbb475999aad4d8394b"
+   "0x348e7ce8486f827584b8385b153fd037be0769192ce105d9b0bc1e842a329f15"
   ],
   "age_h": 112.6,
   "prior_markets": 5,
@@ -4218,7 +4218,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1796371325,
-  "updated_at": 1797949181,
+  "updated_at": 1798034598,
   "resolution": null,
   "liquidity": 0
  },
@@ -8085,6 +8085,48 @@
   "liquidity": 506806.772865211,
   "flagged_at": 1798006467,
   "updated_at": 1798006467,
+  "resolution": null
+ },
+ "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d|Yes": {
+  "key": "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b|0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d|Yes",
+  "score": 6,
+  "why": [
+   "0 other market(s) traded before",
+   "$1,166 bet",
+   "long shot @ 0.007",
+   "13 fills (accumulation)"
+  ],
+  "wallet": "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b",
+  "name": "JosiahCrab",
+  "outcome": "Yes",
+  "usd": 1165.82,
+  "shares": 166757.99,
+  "avg_price": 0.007,
+  "fills": 13,
+  "first_trade": 1797862625,
+  "last_trade": 1798034156,
+  "txs": [
+   "0x5d753d566ce9a80549734d06cb7039a9feee02fcffe689b656ec3add5c1ef54f",
+   "0x24148ac6131cf7ca974d25b422b924f7e3837d8db04abafae083da41d9de9c96",
+   "0xf176a84374fc56b21c96fdb88da988b49c60873c7e879ed5c688194446f4fd26",
+   "0x0940e8f93b0fdccd4df8365633fd93cb551445e9ef15516b26e9c1b9ebb2dcff",
+   "0x58a54265be47d0844af2432d5741449eb25256e04cf9d7a769b6cfd9c9812a80",
+   "0xbca269442dd82f9f942a6a8f48458a403550146961750da0ccb494deaa5ab7e4",
+   "0xcaa744fe905536770f56481c257cc3e353544ff76acdb9b26dd8e5c6b4e33abc",
+   "0x726f03cc28ded698847b3dea11f7c64f31639ad2ea3651b3e919c7680b858180",
+   "0x147ac9c590fad7c9183332f3a93b614cbcb2ad3ea1386327d861cca9922865ce",
+   "0xd8be25209c82f5c12204a656b3a828888440ca199138b58206d4496d2128b6fe"
+  ],
+  "age_h": 2183.5,
+  "prior_markets": 0,
+  "condition": "0x6bd56627aa21311850825edb27e53434a0e17a4f782be0086bc07f71eee00d0d",
+  "question": "Putin out as President of Russia by December 31, 2026?",
+  "slug": "putin-out-before-2027-346",
+  "event": "putin-out-before-2027",
+  "category": "Geopolitics",
+  "liquidity": 204685.836449131,
+  "flagged_at": 1798034598,
+  "updated_at": 1798034598,
   "resolution": null
  }
 }
