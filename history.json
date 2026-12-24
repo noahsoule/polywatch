@@ -5872,20 +5872,21 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$2,302 bet",
+   "$2,532 bet",
    "underdog @ 0.135",
-   "19 fills (accumulation)"
+   "20 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 2301.92,
-  "shares": 17032.99,
-  "avg_price": 0.1351,
-  "fills": 19,
+  "usd": 2531.87,
+  "shares": 18788.3,
+  "avg_price": 0.1348,
+  "fills": 20,
   "first_trade": 1796953444,
-  "last_trade": 1797884342,
+  "last_trade": 1798074430,
   "txs": [
+   "0x718cddb4a11a081d7c47c285c2bf1f239c0b720a8ea834ee2c32828486ac806f",
    "0xa001258494f922a5becf545b32ee8422133a9d297686f3b11cedaa93fbd3ef03",
    "0xc0d94346df6835a18d9cc73955778100485869ce38f644d831692ae1519b5317",
    "0xa1d682c7dd6a7dc7af67a3a62c1d17d7fcd6af3b7a10537702d20dd93358a6e5",
@@ -5894,8 +5895,7 @@
    "0xfbdd763ab31670482122076e59789056963564a165d9fd3c23d33b21eb235a89",
    "0xc51c54f4ea22bd0af3354a6b5dd7244daab5f1f4a4b81d9aa9540d748529c840",
    "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338",
-   "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a",
-   "0xe395f026350b9f10f6e4deba0561993d9f39601a710dce1f0587097f3efb2797"
+   "0x5acac632dd73b81be39a0d0cdf95f21a85db9f480c7f1f955dbd35a94370e95a"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1797900439,
+  "updated_at": 1798093295,
   "resolution": null,
   "liquidity": 0
  },
@@ -8270,6 +8270,42 @@
   "liquidity": 16639.06897,
   "flagged_at": 1798067571,
   "updated_at": 1798067571,
+  "resolution": null
+ },
+ "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a|0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6|Yes": {
+  "key": "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a|0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6|Yes",
+  "score": 7,
+  "why": [
+   "wallet 32h old",
+   "5 other markets traded before",
+   "$1,524 bet",
+   "underdog @ 0.126",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a",
+  "name": "Msbug",
+  "outcome": "Yes",
+  "usd": 1523.75,
+  "shares": 12103.4,
+  "avg_price": 0.1259,
+  "fills": 3,
+  "first_trade": 1797900206,
+  "last_trade": 1798091695,
+  "txs": [
+   "0xd1498c282ae2dcf95ca4853e4e9d4f00320052b51c2449b0fe1fe55f241b3e89",
+   "0xc54ebcf8b103913f82ef1103d06444770de2467b138c9fd7e66c95a4e337a211",
+   "0x97238dfd2e17038d5664985c4dcae148acb615d79fdbbf8651a434eb31048996"
+  ],
+  "age_h": 32.0,
+  "prior_markets": 5,
+  "condition": "0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6",
+  "question": "Will Ron DeSantis win the 2028 Republican presidential nomination?",
+  "slug": "will-ron-desantis-win-the-2028-republican-presidential-nomination",
+  "event": "republican-presidential-nominee-2028",
+  "category": "Elections & politics",
+  "liquidity": 465549.376978,
+  "flagged_at": 1798093295,
+  "updated_at": 1798093295,
   "resolution": null
  }
 }
