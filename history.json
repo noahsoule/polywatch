@@ -5872,30 +5872,30 @@
   "why": [
    "wallet 14h old",
    "0 other market(s) traded before",
-   "$2,605 bet",
-   "underdog @ 0.134",
-   "21 fills (accumulation)"
+   "$2,994 bet",
+   "underdog @ 0.133",
+   "24 fills (accumulation)"
   ],
   "wallet": "0xa244dcfa3ab42e041484b9561576e23ec3e0ecc1",
   "name": "snootywolf3638",
   "outcome": "No",
-  "usd": 2604.63,
-  "shares": 19374.92,
-  "avg_price": 0.1344,
-  "fills": 21,
+  "usd": 2993.75,
+  "shares": 22577.79,
+  "avg_price": 0.1326,
+  "fills": 24,
   "first_trade": 1796953444,
-  "last_trade": 1798100287,
+  "last_trade": 1798161757,
   "txs": [
+   "0xd323eaefcb951a0d8a1b004bb56ca2a529ef5a75b9f2fae8f7579d39a1c40392",
+   "0xd2e795f9cfea6930ab6d6ef7e764c721f8ae8b56b4e4026a6b7d31e0b5e3e41e",
+   "0xd2e795f9cfea6930ab6d6ef7e764c721f8ae8b56b4e4026a6b7d31e0b5e3e41e",
    "0x347255a97ace2ae54e4290777be63680f059466d630fb8d8305e237f0113fca8",
    "0x718cddb4a11a081d7c47c285c2bf1f239c0b720a8ea834ee2c32828486ac806f",
    "0xa001258494f922a5becf545b32ee8422133a9d297686f3b11cedaa93fbd3ef03",
    "0xc0d94346df6835a18d9cc73955778100485869ce38f644d831692ae1519b5317",
    "0xa1d682c7dd6a7dc7af67a3a62c1d17d7fcd6af3b7a10537702d20dd93358a6e5",
    "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
-   "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3",
-   "0xfbdd763ab31670482122076e59789056963564a165d9fd3c23d33b21eb235a89",
-   "0xc51c54f4ea22bd0af3354a6b5dd7244daab5f1f4a4b81d9aa9540d748529c840",
-   "0x2c953b6a3c7a66f9e6fff34cc3b40239e54231a12975104ce90185769280c338"
+   "0xef8ae079f336f145d903ff41ad138ccddc546315113d878d8185af6b748138b3"
   ],
   "age_h": 13.6,
   "prior_markets": 0,
@@ -5905,7 +5905,7 @@
   "event": "next-general-secretary-of-the-chinese-communist-party",
   "category": "Elections & politics",
   "flagged_at": 1797002547,
-  "updated_at": 1798138523,
+  "updated_at": 1798179845,
   "resolution": null,
   "liquidity": 0
  },
@@ -8278,20 +8278,21 @@
   "why": [
    "wallet 32h old",
    "5 other markets traded before",
-   "$2,784 bet",
+   "$4,044 bet",
    "underdog @ 0.126",
-   "4 fills (accumulation)"
+   "5 fills (accumulation)"
   ],
   "wallet": "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a",
   "name": "Msbug",
   "outcome": "Yes",
-  "usd": 2783.75,
-  "shares": 22103.4,
-  "avg_price": 0.1259,
-  "fills": 4,
+  "usd": 4043.75,
+  "shares": 32103.4,
+  "avg_price": 0.126,
+  "fills": 5,
   "first_trade": 1797900206,
-  "last_trade": 1798127304,
+  "last_trade": 1798140633,
   "txs": [
+   "0x6d6d87bf1a40bb815b9f9d2848a6c8f22dead11cf8248d889ed891f61b40bf58",
    "0x4810817580f76199d035bb9fcc649f1116f807c6d1268b4203b1de93d29f3c97",
    "0xd1498c282ae2dcf95ca4853e4e9d4f00320052b51c2449b0fe1fe55f241b3e89",
    "0xc54ebcf8b103913f82ef1103d06444770de2467b138c9fd7e66c95a4e337a211",
@@ -8306,7 +8307,7 @@
   "category": "Elections & politics",
   "liquidity": 465549.376978,
   "flagged_at": 1798093295,
-  "updated_at": 1798138523,
+  "updated_at": 1798179845,
   "resolution": null
  },
  "0xaa86ba0a39da6fecbf2f60c1fe42a9ad7b9f50eb|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes": {
@@ -8376,6 +8377,76 @@
   "liquidity": 610132.510035544,
   "flagged_at": 1798138523,
   "updated_at": 1798138523,
+  "resolution": null
+ },
+ "0xecef81aab26d1c4ab6457eab4f73097675be7af9|0xcb0435359047119a7c21536b540a98362a079cabb684746939faf9df9ab4774f|No": {
+  "key": "0xecef81aab26d1c4ab6457eab4f73097675be7af9|0xcb0435359047119a7c21536b540a98362a079cabb684746939faf9df9ab4774f|No",
+  "score": 6,
+  "why": [
+   "wallet 17d old",
+   "1 other market(s) traded before",
+   "$4,261 bet",
+   "underdog @ 0.150",
+   "4 fills (accumulation)"
+  ],
+  "wallet": "0xecef81aab26d1c4ab6457eab4f73097675be7af9",
+  "name": "Ipaidthepricemansorryforlettingedown",
+  "outcome": "No",
+  "usd": 4260.57,
+  "shares": 28433.87,
+  "avg_price": 0.1498,
+  "fills": 4,
+  "first_trade": 1798151668,
+  "last_trade": 1798152239,
+  "txs": [
+   "0x069d47ccfe40ea9c0a817141674d03ed3a8adc31faf130a96a6a61c7aaf59b67",
+   "0x69d8b96b9bf540b64567d6a8316749c81c630c957e09ada1830cf9cdd59232ae",
+   "0x3438e7eec2b07239c2e715cb76229477674480446b3f0f4de85ac50f0a5af1ad",
+   "0x68dc18b49a23c888606f8a61b8ecd3d7ca8d6ad6d1095b6a1a63ca0ee6f8fd62"
+  ],
+  "age_h": 411.9,
+  "prior_markets": 1,
+  "condition": "0xcb0435359047119a7c21536b540a98362a079cabb684746939faf9df9ab4774f",
+  "question": "Variational FDV above $100M one day after launch?",
+  "slug": "variational-fdv-above-100m-one-day-after-launch-519",
+  "event": "variational-fdv-above-one-day-after-launch",
+  "category": "Other",
+  "liquidity": 49931.963144,
+  "flagged_at": 1798179845,
+  "updated_at": 1798179845,
+  "resolution": null
+ },
+ "0xdb2516ef0bfde7df22533abe111bffe277786827|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes": {
+  "key": "0xdb2516ef0bfde7df22533abe111bffe277786827|0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8|Yes",
+  "score": 6,
+  "why": [
+   "wallet 13d old",
+   "1 other market(s) traded before",
+   "$1,075 bet",
+   "long shot @ 0.100"
+  ],
+  "wallet": "0xdb2516ef0bfde7df22533abe111bffe277786827",
+  "name": "muddywolf0333",
+  "outcome": "Yes",
+  "usd": 1074.9,
+  "shares": 10748.98,
+  "avg_price": 0.1,
+  "fills": 1,
+  "first_trade": 1798156049,
+  "last_trade": 1798156049,
+  "txs": [
+   "0x162c3f87fb8d43ccb5a90fee9dc81a375a57a8f8835af430382c031960eb5627"
+  ],
+  "age_h": 311.1,
+  "prior_markets": 1,
+  "condition": "0x174ea87d011bfd0b230efc45e0b4d0756d38af91f0ffbab70013a582603c2be8",
+  "question": "Will Jean-Luc M\u00e9lenchon win the 2027 French presidential election?",
+  "slug": "will-jean-luc-mlenchon-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "liquidity": 878301.17316537,
+  "flagged_at": 1798179845,
+  "updated_at": 1798179845,
   "resolution": null
  }
 }
