@@ -3996,20 +3996,22 @@
   "why": [
    "wallet 24d old",
    "5 other markets traded before",
-   "$77,582 bet",
+   "$77,883 bet",
    "underdog @ 0.115",
-   "111 fills (accumulation)"
+   "113 fills (accumulation)"
   ],
   "wallet": "0x6cae4cee8c86251e3d3883d3f835ba8897f33aa9",
   "name": "0xfb40c57e47ac03d69e6bf90b4d7d8eaceec8151a-1794257556832",
   "outcome": "Yes",
-  "usd": 77581.59,
-  "shares": 675231.93,
-  "avg_price": 0.1149,
-  "fills": 111,
+  "usd": 77882.7,
+  "shares": 678243.04,
+  "avg_price": 0.1148,
+  "fills": 113,
   "first_trade": 1796290106,
-  "last_trade": 1798219399,
+  "last_trade": 1798239667,
   "txs": [
+   "0x47c9e843b0c057756ec687b69d9ad43255e2eeb92a40c5caf218f92a0b68fbc0",
+   "0x0c776011752a9fe2b6484f743348c77da34b0c090248ae7b220db2c48a6006dc",
    "0x54c67de8a5ab9e3138f338d410086460748b5c57f547fcae377719e4247e67ea",
    "0x05e353e65d8d401b2874584a256e4a6e3751bf68f9640f60f3abb646879f9af1",
    "0x73a69ab3dc8ecde02fd84a94d03c6419ea1ebb1e78237f05a2120274f31a3fb9",
@@ -4017,9 +4019,7 @@
    "0x26b266c0d2fcbc0132ecc201f1ec91a8640ed10aa4b24412c9036ee9cf979512",
    "0x971b378fca06a4300cb2f973f58085b9592ba7a4e9d5a54652b3ca47fb3e9e0c",
    "0x6d31cc2377fb6c6351136c37d920c21389c6ff7452ecfb023b12489710a9bcd2",
-   "0xb8fbf6cf42f2fd78a6dfebfd5d3b6641ed1ad5fb80ebce1c8d909485662f6c7c",
-   "0x87bf7f0b860ed7fe6baaf379addf92d3c7a84d82ba059b02ad4efe0aff4a49ce",
-   "0x4fb49e6aa690328359e011e235d85966a2f5645a1a4dde5e2bd9820f1e005de0"
+   "0xb8fbf6cf42f2fd78a6dfebfd5d3b6641ed1ad5fb80ebce1c8d909485662f6c7c"
   ],
   "age_h": 564.2,
   "prior_markets": 5,
@@ -4029,7 +4029,7 @@
   "event": "next-french-presidential-election",
   "category": "Elections & politics",
   "flagged_at": 1796284035,
-  "updated_at": 1798224558,
+  "updated_at": 1798265472,
   "resolution": null,
   "liquidity": 0
  },
@@ -7983,7 +7983,13 @@
   "liquidity": 14499.329187008,
   "flagged_at": 1797981413,
   "updated_at": 1797981413,
-  "resolution": null
+  "resolution": {
+   "winner": "Yes",
+   "won": false,
+   "payout": 0.0,
+   "pnl": -1055.43,
+   "resolved_at": 1798265680
+  }
  },
  "0x4f0cc6bcb4040984aefaba7b4e90790d238556fe|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
   "key": "0x4f0cc6bcb4040984aefaba7b4e90790d238556fe|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
@@ -8235,30 +8241,30 @@
   "why": [
    "wallet 3h old",
    "2 other markets traded before",
-   "$1,716 bet",
-   "underdog @ 0.203",
-   "17 fills (accumulation)"
+   "$2,021 bet",
+   "underdog @ 0.205",
+   "22 fills (accumulation)"
   ],
   "wallet": "0xa64792f37a587d9e4d83dc962f789c5b0622a7c1",
   "name": "squishycrow8846",
   "outcome": "Yes",
-  "usd": 1716.02,
-  "shares": 8469.6,
-  "avg_price": 0.2026,
-  "fills": 17,
+  "usd": 2020.72,
+  "shares": 9854.6,
+  "avg_price": 0.2051,
+  "fills": 22,
   "first_trade": 1798041140,
-  "last_trade": 1798128937,
+  "last_trade": 1798241231,
   "txs": [
+   "0xdeae1cabb5d3e6293e60fd4772cfa1c23427a7c32270297e3df2e6dc5c35a0ef",
+   "0xaa846df25134fb4d88d02c9a47df2cbfec2484cdd9d56972a6c75d8f618d55c5",
+   "0x7a4a5646269edb6d79705fc915b508debb159d99b779c1a9c277be805ac9b8c5",
+   "0x02010fd1650dc383d157c75ea87dfb128e7c750cd2559bdcd16f398089832267",
+   "0x11802309ef6cb0c8b6003585b1aab701c40fa7f8c4bc9f0aee988ee2fab61270",
    "0xb358ba6dcafd94174198e53fb2d454c599b5d1a3e5dc3cb75e1db3b198c06d53",
    "0xa2cd0f295365862d4abbdfe966eee75f618c48d98f24af468740766d4cde53d2",
    "0xe9fff87f9e12489c012b67855ecb55d50a65b469397737eefa3f28eadbae1ada",
    "0x727e8e4c83d00556a2ae2d7065068ca6210b17a92dbdbca08d1ef85000f553cf",
-   "0x023e28d2a89d20e5c86ae204b1d2dc064c93a9fd24d6dc0934080a106319b48e",
-   "0xb4257d18d888892c69e116fd4321225563892b18a0edf0cdd7c8a000260045d5",
-   "0x5bbc7c113b33744a64423b61cbb1f5005925a85f8d8d0ec3d54061fc302ff0ac",
-   "0x2fed70ed922e7dec2158e5b7ecad22eab5ea330d9f0ee824c06ee1daf93ffddb",
-   "0xe483b9a0e0ec91668aaa44b0efa7a7e601291502a250f60b5fecf510b1c4f637",
-   "0x41e0abb0d7a513ec05b481a3d47cc16ea11377c637a25f294fbcf011a7873ce4"
+   "0x023e28d2a89d20e5c86ae204b1d2dc064c93a9fd24d6dc0934080a106319b48e"
   ],
   "age_h": 3.2,
   "prior_markets": 2,
@@ -8269,7 +8275,7 @@
   "category": "Corporate",
   "liquidity": 16639.06897,
   "flagged_at": 1798067571,
-  "updated_at": 1798138523,
+  "updated_at": 1798265472,
   "resolution": null
  },
  "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a|0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6|Yes": {
@@ -8455,20 +8461,21 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$7,322 bet",
+   "$7,384 bet",
    "long shot @ 0.090",
-   "6 fills (accumulation)"
+   "7 fills (accumulation)"
   ],
   "wallet": "0xb624310b4ce6a83558a7e57a42ffcf39043025d1",
   "name": "thebitcointroy-162",
   "outcome": "Yes",
-  "usd": 7322.0,
-  "shares": 81025.75,
-  "avg_price": 0.0904,
-  "fills": 6,
+  "usd": 7384.03,
+  "shares": 81841.93,
+  "avg_price": 0.0902,
+  "fills": 7,
   "first_trade": 1798203083,
-  "last_trade": 1798216826,
+  "last_trade": 1798248499,
   "txs": [
+   "0x26315674fdc496da4a7b00623c54d74e3b4d08b655c8a9d314e061fd37192911",
    "0x188ad2d2c27a1fc6e6459bc3d0088c4c4b95b36952ee34409b357c12f2860bdd",
    "0x9bc8b6ed086abefc420533de3d5a47e659006853562175c989f8f7bd1938727d",
    "0x05abd86a094a565c419e0ab5a038e7174483d607567fd6f83c68600763845677",
@@ -8485,7 +8492,7 @@
   "category": "Elections & politics",
   "liquidity": 606201.981961265,
   "flagged_at": 1798224558,
-  "updated_at": 1798224558,
+  "updated_at": 1798265472,
   "resolution": null
  },
  "0x980cdb85dc80bb6d8af5094d9998376ca6bf84c3|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
@@ -8558,6 +8565,79 @@
   "liquidity": 48590.9196661,
   "flagged_at": 1798224558,
   "updated_at": 1798224558,
+  "resolution": null
+ },
+ "0x1d0c755a58f0279896462704e4f0601fef61140d|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
+  "key": "0x1d0c755a58f0279896462704e4f0601fef61140d|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
+  "score": 9,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$2,784 bet",
+   "long shot @ 0.096",
+   "6 fills (accumulation)"
+  ],
+  "wallet": "0x1d0c755a58f0279896462704e4f0601fef61140d",
+  "name": "",
+  "outcome": "Yes",
+  "usd": 2784.46,
+  "shares": 28923.55,
+  "avg_price": 0.0963,
+  "fills": 6,
+  "first_trade": 1798254481,
+  "last_trade": 1798255450,
+  "txs": [
+   "0x86ba79b011a0bd6f0676fa4e1de3b028e20583c41eb76d7e6cd1a3796b966467",
+   "0xe9cf8b46f795c94d1b0758d49d2b82e17ffe78869f406e249fb4f06665c4abc6",
+   "0x43bc979743a7edb9a06b901424fd0bc5ef6dea9e9c96af4d45cc09f4ececdfaa",
+   "0xc1bfc0e1ddafcffe848ac019b93dc86a49d4ac6dd2da4689d643b2de44630196",
+   "0x4c2fd634b22554b5c41a2dc45268966dc90737945af479e8f3bf897ee9d12a24",
+   "0x7d1468a92526b273a20b4b9c32ad15ff312944a9240c60c6e88f4740195b9f93"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+  "question": "Will the U.S. invade Cuba in 2026?",
+  "slug": "will-the-us-invade-cuba-in-2026",
+  "event": "will-the-us-invade-cuba-in-2026",
+  "category": "Geopolitics",
+  "liquidity": 107869.904579127,
+  "flagged_at": 1798265472,
+  "updated_at": 1798265472,
+  "resolution": null
+ },
+ "0xc522d6d66656d8c9bbca4d9c9b00e7812f58ed25|0x43b3bc105e75c59d4745892067c57220702f869dc86296793a45429f1ad29773|Yes": {
+  "key": "0xc522d6d66656d8c9bbca4d9c9b00e7812f58ed25|0x43b3bc105e75c59d4745892067c57220702f869dc86296793a45429f1ad29773|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$5,474 bet",
+   "underdog @ 0.210"
+  ],
+  "wallet": "0xc522d6d66656d8c9bbca4d9c9b00e7812f58ed25",
+  "name": "windytoad6813",
+  "outcome": "Yes",
+  "usd": 5474.06,
+  "shares": 26103.78,
+  "avg_price": 0.2097,
+  "fills": 2,
+  "first_trade": 1798229126,
+  "last_trade": 1798229126,
+  "txs": [
+   "0xac9560dd8589ddc51f995a7aef173547efcc6978943c75dc1ce75722e203de60",
+   "0xbddb98c2fd49d81f7f104f2be38dc7e87453a77e7d9757dba0c68bfdcd9319e8"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x43b3bc105e75c59d4745892067c57220702f869dc86296793a45429f1ad29773",
+  "question": "Will Russia invade another country by December 31, 2027?",
+  "slug": "will-russia-invade-another-country-by-december-31-2027",
+  "event": "will-russia-invade-another-country-in-2026",
+  "category": "Geopolitics",
+  "liquidity": 138813.89996847,
+  "flagged_at": 1798265472,
+  "updated_at": 1798265472,
   "resolution": null
  }
 }
