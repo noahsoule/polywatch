@@ -8098,20 +8098,21 @@
   "score": 6,
   "why": [
    "0 other market(s) traded before",
-   "$1,778 bet",
+   "$1,838 bet",
    "long shot @ 0.006",
-   "19 fills (accumulation)"
+   "20 fills (accumulation)"
   ],
   "wallet": "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b",
   "name": "JosiahCrab",
   "outcome": "Yes",
-  "usd": 1778.08,
-  "shares": 298054.99,
-  "avg_price": 0.006,
-  "fills": 19,
+  "usd": 1837.95,
+  "shares": 310029.99,
+  "avg_price": 0.0059,
+  "fills": 20,
   "first_trade": 1797862625,
-  "last_trade": 1798296251,
+  "last_trade": 1798336087,
   "txs": [
+   "0x34de35ca9fea1d1614829ae7f770229280d1cc4c27c9dfcdcbdb2fa8aaa00f22",
    "0x1d94cc30b243a220faf854dccb0189a5a87ac7ee167c6bb49c53301f243f3cd3",
    "0xf6c5f21c751ef249d7355e9e3ee6c960b6c59c8c5cdf6665376b166a5000c5e7",
    "0x4dfc94977f187600965953b9c2f98ac6bb437da83fa580cb501583135b671931",
@@ -8120,8 +8121,7 @@
    "0xa7559d4bfbc47632a38a10c883e4c5046617020a5b326badf6e8fafabc91c60f",
    "0x5d753d566ce9a80549734d06cb7039a9feee02fcffe689b656ec3add5c1ef54f",
    "0x24148ac6131cf7ca974d25b422b924f7e3837d8db04abafae083da41d9de9c96",
-   "0xf176a84374fc56b21c96fdb88da988b49c60873c7e879ed5c688194446f4fd26",
-   "0x0940e8f93b0fdccd4df8365633fd93cb551445e9ef15516b26e9c1b9ebb2dcff"
+   "0xf176a84374fc56b21c96fdb88da988b49c60873c7e879ed5c688194446f4fd26"
   ],
   "age_h": 2183.5,
   "prior_markets": 0,
@@ -8132,7 +8132,7 @@
   "category": "Geopolitics",
   "liquidity": 204685.836449131,
   "flagged_at": 1798034598,
-  "updated_at": 1798322474,
+  "updated_at": 1798351099,
   "resolution": null
  },
  "0xeecd4c937361970f4b09eb6a23df867b1069785d|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
@@ -8647,20 +8647,21 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$16,964 bet",
-   "underdog @ 0.130",
-   "20 fills (accumulation)"
+   "$17,964 bet",
+   "underdog @ 0.124",
+   "21 fills (accumulation)"
   ],
   "wallet": "0xf8746455c58e45e9356a33331ded5d50df5196c0",
   "name": "splashyant2154",
   "outcome": "Yes",
-  "usd": 16964.01,
-  "shares": 130334.05,
-  "avg_price": 0.1302,
-  "fills": 20,
+  "usd": 17964.01,
+  "shares": 145051.11,
+  "avg_price": 0.1238,
+  "fills": 21,
   "first_trade": 1798276684,
-  "last_trade": 1798315277,
+  "last_trade": 1798348270,
   "txs": [
+   "0xa3b540dbff98259693593e4ffc532fca8698153e4a61dc7ce2ecdd284a24ce9c",
    "0x4f78a68aacedd2d25014b36371437237c191042a69785d716f4edf5ff8822304",
    "0xd4f28aea40cf02d6175dd36defa51a8dfca07838b7088f3da735b5d1cfd596ab",
    "0x82e4818f5809e7a1b2ba9e351cb1d99ccbfaafb229b7b3219349b23a4f98c82a",
@@ -8669,8 +8670,7 @@
    "0xd6b509d6a103eca562c48b97f574d2055b23eb68d6e8bbf22a4330b706e3c791",
    "0x1d5e6c902ceb95b3d63a42e73e00809ca3015db4a6f5e38d556602ac1822324c",
    "0x3dd7f427d204cd6e0e4dd28fda7fcd91c632b588871ba26f4700f98bb478a258",
-   "0x01ea4e42119b4e4fb7ac8835426cd0c076e998f57dc45d083077d750d756f4a5",
-   "0xe36f0f7a8e5774c21984aa3710b8bd17b162707c9e61a9bf113d5740049be477"
+   "0x01ea4e42119b4e4fb7ac8835426cd0c076e998f57dc45d083077d750d756f4a5"
   ],
   "age_h": 0.0,
   "prior_markets": 0,
@@ -8681,7 +8681,7 @@
   "category": "Geopolitics",
   "liquidity": 135233.72266433,
   "flagged_at": 1798291505,
-  "updated_at": 1798322474,
+  "updated_at": 1798351099,
   "resolution": null
  },
  "0xb92c0b158b292077b25d600977c9eb143cd38b20|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes": {
@@ -8826,6 +8826,42 @@
   "liquidity": 277658.877624038,
   "flagged_at": 1798322474,
   "updated_at": 1798322474,
+  "resolution": null
+ },
+ "0x3c86d1bd8dce1ca1dfd4f87c29160ca8f7a751ff|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
+  "key": "0x3c86d1bd8dce1ca1dfd4f87c29160ca8f7a751ff|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
+  "score": 9,
+  "why": [
+   "wallet 91h old",
+   "0 other market(s) traded before",
+   "$2,164 bet",
+   "long shot @ 0.060",
+   "3 fills (accumulation)"
+  ],
+  "wallet": "0x3c86d1bd8dce1ca1dfd4f87c29160ca8f7a751ff",
+  "name": "flappyhound1181",
+  "outcome": "Yes",
+  "usd": 2163.54,
+  "shares": 36051.5,
+  "avg_price": 0.06,
+  "fills": 3,
+  "first_trade": 1798235746,
+  "last_trade": 1798341904,
+  "txs": [
+   "0xc7181d0c22c343b11efcc0779b70bd4db909852301fc7d8a1a8c7f430eb5b2b0",
+   "0x1e5575a77a63e5d8a93045aec9a8410c67040d3f2bd6b6b4c515dec4219245a2",
+   "0xaa3531eaf062455ae586c7d8031662bd4bd2bba80839ec6549c469e61eabbd33"
+  ],
+  "age_h": 90.7,
+  "prior_markets": 0,
+  "condition": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+  "question": "Will the U.S. invade Cuba in 2026?",
+  "slug": "will-the-us-invade-cuba-in-2026",
+  "event": "will-the-us-invade-cuba-in-2026",
+  "category": "Geopolitics",
+  "liquidity": 303788.84498703,
+  "flagged_at": 1798351099,
+  "updated_at": 1798351099,
   "resolution": null
  }
 }
