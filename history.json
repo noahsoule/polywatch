@@ -8241,20 +8241,22 @@
   "why": [
    "wallet 3h old",
    "2 other markets traded before",
-   "$2,193 bet",
+   "$2,363 bet",
    "underdog @ 0.206",
-   "24 fills (accumulation)"
+   "26 fills (accumulation)"
   ],
   "wallet": "0xa64792f37a587d9e4d83dc962f789c5b0622a7c1",
   "name": "squishycrow8846",
   "outcome": "Yes",
-  "usd": 2193.03,
-  "shares": 10668.6,
-  "avg_price": 0.2056,
-  "fills": 24,
+  "usd": 2362.71,
+  "shares": 11483.6,
+  "avg_price": 0.2057,
+  "fills": 26,
   "first_trade": 1798041140,
-  "last_trade": 1798315156,
+  "last_trade": 1798375214,
   "txs": [
+   "0xdab9b3fe1b0e3eb9a70180f5420640b7ab2d9dfcf1f884517d700ec4f9ae5206",
+   "0xd1b9ceb9c8e70daa08a345a600092b36813d47e0c416e55d2ff07752a9dba147",
    "0x30892630294ac9760411acdf19296ce832cc87a43ea935a657cec4365a335582",
    "0xcd08946ecf0ff7a36604110f86b3b5b4bd6cee1d14c462ae3d7d049595aee34e",
    "0xdeae1cabb5d3e6293e60fd4772cfa1c23427a7c32270297e3df2e6dc5c35a0ef",
@@ -8262,9 +8264,7 @@
    "0x7a4a5646269edb6d79705fc915b508debb159d99b779c1a9c277be805ac9b8c5",
    "0x02010fd1650dc383d157c75ea87dfb128e7c750cd2559bdcd16f398089832267",
    "0x11802309ef6cb0c8b6003585b1aab701c40fa7f8c4bc9f0aee988ee2fab61270",
-   "0xb358ba6dcafd94174198e53fb2d454c599b5d1a3e5dc3cb75e1db3b198c06d53",
-   "0xa2cd0f295365862d4abbdfe966eee75f618c48d98f24af468740766d4cde53d2",
-   "0xe9fff87f9e12489c012b67855ecb55d50a65b469397737eefa3f28eadbae1ada"
+   "0xb358ba6dcafd94174198e53fb2d454c599b5d1a3e5dc3cb75e1db3b198c06d53"
   ],
   "age_h": 3.2,
   "prior_markets": 2,
@@ -8275,7 +8275,7 @@
   "category": "Corporate",
   "liquidity": 16639.06897,
   "flagged_at": 1798067571,
-  "updated_at": 1798322474,
+  "updated_at": 1798378571,
   "resolution": null
  },
  "0xb839dd3d292f38144531bb66d8f3c8982ebbf83a|0x64d31a2af85518c6718a5757a35b840f08eca20c1e22c0eb1e96ec01cc55b8b6|Yes": {
@@ -8722,23 +8722,25 @@
  },
  "0x5bdc3b7e3b414fe2acab76e5d8f032362ad654f1|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
   "key": "0x5bdc3b7e3b414fe2acab76e5d8f032362ad654f1|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
-  "score": 7,
+  "score": 8,
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$1,513 bet",
-   "underdog @ 0.178"
+   "$1,622 bet",
+   "underdog @ 0.151",
+   "3 fills (accumulation)"
   ],
   "wallet": "0x5bdc3b7e3b414fe2acab76e5d8f032362ad654f1",
   "name": "",
   "outcome": "Yes",
-  "usd": 1512.76,
-  "shares": 8508.4,
-  "avg_price": 0.1778,
-  "fills": 2,
+  "usd": 1622.26,
+  "shares": 10761.25,
+  "avg_price": 0.1508,
+  "fills": 3,
   "first_trade": 1798270211,
-  "last_trade": 1798272650,
+  "last_trade": 1798370191,
   "txs": [
+   "0x1cf08b1637b55af70f82b46ec9d61053a1c110742eaf054181ccfe9da07ceda4",
    "0xaee8ac23df44bcf2e9ffd2d6aa9479863f33466ef0afbd4282f085e611137dee",
    "0x78e3afbb64dfb52e985dbef100582c8bd0fd31a4a6b9e0514fcac8dd24f6c5b1"
   ],
@@ -8751,7 +8753,7 @@
   "category": "Geopolitics",
   "liquidity": 135233.72266433,
   "flagged_at": 1798291505,
-  "updated_at": 1798291505,
+  "updated_at": 1798378571,
   "resolution": null
  },
  "0x24b9bb9e36183e2086169cb5a0e733762df959a6|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
@@ -8834,20 +8836,21 @@
   "why": [
    "wallet 91h old",
    "0 other market(s) traded before",
-   "$2,164 bet",
-   "long shot @ 0.060",
-   "3 fills (accumulation)"
+   "$3,764 bet",
+   "long shot @ 0.061",
+   "4 fills (accumulation)"
   ],
   "wallet": "0x3c86d1bd8dce1ca1dfd4f87c29160ca8f7a751ff",
   "name": "flappyhound1181",
   "outcome": "Yes",
-  "usd": 2163.54,
-  "shares": 36051.5,
-  "avg_price": 0.06,
-  "fills": 3,
+  "usd": 3763.54,
+  "shares": 61769.6,
+  "avg_price": 0.0609,
+  "fills": 4,
   "first_trade": 1798235746,
-  "last_trade": 1798341904,
+  "last_trade": 1798356031,
   "txs": [
+   "0x135685eb9d2c7f2e3985b6285616297a36c0f36ed54407c1f63baeedb294abf8",
    "0xc7181d0c22c343b11efcc0779b70bd4db909852301fc7d8a1a8c7f430eb5b2b0",
    "0x1e5575a77a63e5d8a93045aec9a8410c67040d3f2bd6b6b4c515dec4219245a2",
    "0xaa3531eaf062455ae586c7d8031662bd4bd2bba80839ec6549c469e61eabbd33"
@@ -8861,7 +8864,49 @@
   "category": "Geopolitics",
   "liquidity": 303788.84498703,
   "flagged_at": 1798351099,
-  "updated_at": 1798351099,
+  "updated_at": 1798378571,
+  "resolution": null
+ },
+ "0x776f7fb93be970d678068e00674b54af0ff10478|0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224|No": {
+  "key": "0x776f7fb93be970d678068e00674b54af0ff10478|0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224|No",
+  "score": 6,
+  "why": [
+   "$6,031 bet",
+   "long shot @ 0.030",
+   "11 fills (accumulation)",
+   "30% of listed liquidity"
+  ],
+  "wallet": "0x776f7fb93be970d678068e00674b54af0ff10478",
+  "name": "0x776f7fb93be970D678068E00674B54af0FF10478-1771711639781",
+  "outcome": "No",
+  "usd": 6031.09,
+  "shares": 201036.36,
+  "avg_price": 0.03,
+  "fills": 11,
+  "first_trade": 1798206488,
+  "last_trade": 1798313413,
+  "txs": [
+   "0x498d4b64f2aa6c7b544b8ab6228c05c2ccafe43d958b60d6b069609c2e022683",
+   "0x0e9faf4fe074ca48b62ba9c29f57321dc6dcf844c2e6314bd9c535a825ec5ce1",
+   "0xbb171b94b1cb927ed9685a53d24defedd8ec091e217d31bdf1f0c4d9160f3195",
+   "0xb2e22b6f3eb5e2cb377a855027d1fbca30219c4362cd488c8dd4560bb105e694",
+   "0xe134d3fddb30397b3dc586b4dde43a41e0fd15b214eb192c2d6332bc9ba01a8e",
+   "0xa1a49da740f4fea392897181846bfa38066dca4f2ac73190bfde9502ff3c6273",
+   "0x299ff66ef267647fef1791574f2aba182f3adbde476c2437a1f92fc7449f9544",
+   "0x49f713aedc9b221c80f925828834e8451e34daaaa802e6da9974cb82405f7b43",
+   "0xe2361fc3768d7a6cd423063e97eb64e541eea307e4fc183abc8c96e3a26d509d",
+   "0x6ccd4d6644c96fa2d8456a325d5569a3e902232c5924e395550cd879b8733caf"
+  ],
+  "age_h": 8104.9,
+  "prior_markets": 51,
+  "condition": "0xf3b7f542408aee7b835daaaa3a5354d2ef7a6b591233d16f1876b8ef16499224",
+  "question": "Israel x Iran ceasefire continues through December 28?",
+  "slug": "israel-x-iran-ceasefire-continues-through-december-28",
+  "event": "israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
+  "category": "Geopolitics",
+  "liquidity": 20104.098571535,
+  "flagged_at": 1798378571,
+  "updated_at": 1798378571,
   "resolution": null
  }
 }
