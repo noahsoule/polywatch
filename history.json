@@ -8098,30 +8098,30 @@
   "score": 6,
   "why": [
    "0 other market(s) traded before",
-   "$1,838 bet",
+   "$2,212 bet",
    "long shot @ 0.006",
-   "20 fills (accumulation)"
+   "23 fills (accumulation)"
   ],
   "wallet": "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b",
   "name": "JosiahCrab",
   "outcome": "Yes",
-  "usd": 1837.95,
-  "shares": 310029.99,
-  "avg_price": 0.0059,
-  "fills": 20,
+  "usd": 2212.08,
+  "shares": 397072.99,
+  "avg_price": 0.0056,
+  "fills": 23,
   "first_trade": 1797862625,
-  "last_trade": 1798336087,
+  "last_trade": 1798393289,
   "txs": [
+   "0xc3ec9d610267d759f74ded33cbea40aa57649a1afe06678113537c459068826f",
+   "0xb662b4375392e45ff94a6923823fe62dfe4dd2753eac45831c9dbb6511990694",
+   "0xae6ff4b03bcae54e3b43359e4a20248efa8ee3bbe157dc27c7023ec02b21236d",
    "0x34de35ca9fea1d1614829ae7f770229280d1cc4c27c9dfcdcbdb2fa8aaa00f22",
    "0x1d94cc30b243a220faf854dccb0189a5a87ac7ee167c6bb49c53301f243f3cd3",
    "0xf6c5f21c751ef249d7355e9e3ee6c960b6c59c8c5cdf6665376b166a5000c5e7",
    "0x4dfc94977f187600965953b9c2f98ac6bb437da83fa580cb501583135b671931",
    "0xa1beb48a9247221059ce66d84ee7ddb960e3d358c0bc7ae10983606d42f66e36",
    "0xe3ff016c06cc5e3471fa7aed626bf4b4fa72daad8980487ea26bbb87f2803bb2",
-   "0xa7559d4bfbc47632a38a10c883e4c5046617020a5b326badf6e8fafabc91c60f",
-   "0x5d753d566ce9a80549734d06cb7039a9feee02fcffe689b656ec3add5c1ef54f",
-   "0x24148ac6131cf7ca974d25b422b924f7e3837d8db04abafae083da41d9de9c96",
-   "0xf176a84374fc56b21c96fdb88da988b49c60873c7e879ed5c688194446f4fd26"
+   "0xa7559d4bfbc47632a38a10c883e4c5046617020a5b326badf6e8fafabc91c60f"
   ],
   "age_h": 2183.5,
   "prior_markets": 0,
@@ -8132,7 +8132,7 @@
   "category": "Geopolitics",
   "liquidity": 204685.836449131,
   "flagged_at": 1798034598,
-  "updated_at": 1798351099,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0xeecd4c937361970f4b09eb6a23df867b1069785d|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
@@ -8322,20 +8322,25 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$1,155 bet",
+   "$1,503 bet",
    "long shot @ 0.080",
-   "3 fills (accumulation)"
+   "8 fills (accumulation)"
   ],
   "wallet": "0xaa86ba0a39da6fecbf2f60c1fe42a9ad7b9f50eb",
   "name": "spongykoala5708",
   "outcome": "Yes",
-  "usd": 1155.41,
-  "shares": 14442.64,
+  "usd": 1502.62,
+  "shares": 18782.7,
   "avg_price": 0.08,
-  "fills": 3,
+  "fills": 8,
   "first_trade": 1798065316,
-  "last_trade": 1798118437,
+  "last_trade": 1798399756,
   "txs": [
+   "0xd53f3bd187ff0488223b2e6be66976eef4c907f9e0941864772080ba5dd23aa6",
+   "0x489821775a42c9be37f98b06654dfd06b535d6ad52b8ada92ce539a09cbd7cc0",
+   "0xbd4b32abdf952ce913cd6e8b56c84e92397cd9b039e8c0ae1e7fce3fac21d285",
+   "0x3f42bd39becaa4598a51d401e3c202a5012f058d760d84a02b39791d36bdf48e",
+   "0x1ab9ac3491e0667e5c479c8fb7dcabab6b73607c404839b918ac21c69356ab39",
    "0x08f3be9d40f52b3fbb17a8fba615f3c60337fd40705f64adb737c1019d61ea0c",
    "0x069058a9d255cbcd478d59bd7666e8388d4727b5e86de8cd5b0f1522d66092e0",
    "0x754756afd6d0a23b0171da7a7ce02f11b22affdb8a271d052753333ce2f3af00"
@@ -8349,7 +8354,7 @@
   "category": "Elections & politics",
   "liquidity": 900509.39492432,
   "flagged_at": 1798138523,
-  "updated_at": 1798138523,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0xf45c7e03482858fd17397707fca3ae3ba855d865|0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d|Yes": {
@@ -8428,19 +8433,20 @@
   "why": [
    "wallet 13d old",
    "1 other market(s) traded before",
-   "$1,075 bet",
-   "long shot @ 0.100"
+   "$3,814 bet",
+   "long shot @ 0.093"
   ],
   "wallet": "0xdb2516ef0bfde7df22533abe111bffe277786827",
   "name": "muddywolf0333",
   "outcome": "Yes",
-  "usd": 1074.9,
-  "shares": 10748.98,
-  "avg_price": 0.1,
-  "fills": 1,
+  "usd": 3813.97,
+  "shares": 41183.11,
+  "avg_price": 0.0926,
+  "fills": 2,
   "first_trade": 1798156049,
-  "last_trade": 1798156049,
+  "last_trade": 1798392685,
   "txs": [
+   "0xbaf47824515d7307beedb0f4e870f087e1262b6911b50d35a0c05442b72420c3",
    "0x162c3f87fb8d43ccb5a90fee9dc81a375a57a8f8835af430382c031960eb5627"
   ],
   "age_h": 311.1,
@@ -8452,7 +8458,7 @@
   "category": "Elections & politics",
   "liquidity": 878301.17316537,
   "flagged_at": 1798179845,
-  "updated_at": 1798179845,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0xb624310b4ce6a83558a7e57a42ffcf39043025d1|0x90ba5eeb935da5a2e7d16ee635ae441f95b5b62fd0db9336eb9f8a59645bf714|Yes": {
@@ -8461,28 +8467,30 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$7,512 bet",
+   "$8,665 bet",
    "long shot @ 0.090",
-   "8 fills (accumulation)"
+   "11 fills (accumulation)"
   ],
   "wallet": "0xb624310b4ce6a83558a7e57a42ffcf39043025d1",
   "name": "thebitcointroy-162",
   "outcome": "Yes",
-  "usd": 7511.85,
-  "shares": 83294.4,
-  "avg_price": 0.0902,
-  "fills": 8,
+  "usd": 8665.47,
+  "shares": 96725.23,
+  "avg_price": 0.0896,
+  "fills": 11,
   "first_trade": 1798203083,
-  "last_trade": 1798293280,
+  "last_trade": 1798391357,
   "txs": [
+   "0xc76da6eacf42bc916c1bbf22f68d44d533f646512ba669146f7c15f1886c92d3",
+   "0x994241d6a6c73476ba914aee93ab6fcc131c1b998af1160b35fc662650f49f5b",
+   "0xf1ba5fab319c4dc16d1df700fdb418ede4f11f07e52325cd971d63bd365ef9eb",
    "0x2b7e9511c28df65f96f752abf307e9f2ce3c4675789b758b1559ac8112a2a656",
    "0x26315674fdc496da4a7b00623c54d74e3b4d08b655c8a9d314e061fd37192911",
    "0x188ad2d2c27a1fc6e6459bc3d0088c4c4b95b36952ee34409b357c12f2860bdd",
    "0x9bc8b6ed086abefc420533de3d5a47e659006853562175c989f8f7bd1938727d",
    "0x05abd86a094a565c419e0ab5a038e7174483d607567fd6f83c68600763845677",
    "0x844f1da23ce18d15f897e7fddfd4d0db80def3733834a2d978293706038352c6",
-   "0xfc0495ad1358abcb0f1089d7e3f3a29c8d80bb78797ce4b94e22de13d2e95403",
-   "0xc45dcbd530d227fbfd12380dd4c6d480a0edfd4554f7da208113858b47a8c5e8"
+   "0xfc0495ad1358abcb0f1089d7e3f3a29c8d80bb78797ce4b94e22de13d2e95403"
   ],
   "age_h": 0.0,
   "prior_markets": 0,
@@ -8493,7 +8501,7 @@
   "category": "Elections & politics",
   "liquidity": 606201.981961265,
   "flagged_at": 1798224558,
-  "updated_at": 1798322474,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0x980cdb85dc80bb6d8af5094d9998376ca6bf84c3|0xa203cc908da0d417590e01f89fb651a335650d6b797da76ac28726d5f8c7610b|Yes": {
@@ -8502,20 +8510,21 @@
   "why": [
    "wallet 20h old",
    "3 other markets traded before",
-   "$1,539 bet",
-   "long shot @ 0.047",
-   "6 fills (accumulation)"
+   "$2,487 bet",
+   "long shot @ 0.050",
+   "7 fills (accumulation)"
   ],
   "wallet": "0x980cdb85dc80bb6d8af5094d9998376ca6bf84c3",
   "name": "",
   "outcome": "Yes",
-  "usd": 1539.01,
-  "shares": 32890.61,
-  "avg_price": 0.0468,
-  "fills": 6,
+  "usd": 2487.36,
+  "shares": 50219.61,
+  "avg_price": 0.0495,
+  "fills": 7,
   "first_trade": 1798208278,
-  "last_trade": 1798212944,
+  "last_trade": 1798394099,
   "txs": [
+   "0x29cd16d348710b803ab4a533779cd57b3456548f95015aa117bf651f3b5d8dda",
    "0x409d26c2f25b4ef68c8ace302f9ba72a4412f273efd9f6f61c4a89a9e67a1ef1",
    "0xd651a3299537c3fb93e8854025c4a3a53db9b962fc5a8329f584412abc8ee521",
    "0x330237827565c3efc11f78c4e90c2a1dd052b5fe6184bdb5e75608d56cd5e3ed",
@@ -8532,7 +8541,7 @@
   "category": "Elections & politics",
   "liquidity": 617850.822965108,
   "flagged_at": 1798224558,
-  "updated_at": 1798224558,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0x2ddd1b144c1cb7714feb59aa0e742b95fa571e37|0x76e7f72aef4e8533e5f3e6672f223899682d52849e022cac8592a7a4f56cb1a7|No": {
@@ -8795,20 +8804,21 @@
   "why": [
    "wallet 25h old",
    "1 other market(s) traded before",
-   "$17,604 bet",
+   "$17,690 bet",
    "long shot @ 0.048",
-   "8 fills (accumulation)"
+   "9 fills (accumulation)"
   ],
   "wallet": "0xb624310b4ce6a83558a7e57a42ffcf39043025d1",
   "name": "thebitcointroy-162",
   "outcome": "Yes",
-  "usd": 17603.88,
-  "shares": 370263.66,
+  "usd": 17689.88,
+  "shares": 372263.66,
   "avg_price": 0.0475,
-  "fills": 8,
+  "fills": 9,
   "first_trade": 1798293320,
-  "last_trade": 1798293986,
+  "last_trade": 1798391773,
   "txs": [
+   "0xafa72cbb2fbbda8b6e20e841ab3e420d208199780d84eeefe55f06e6a3484f91",
    "0xb4fd3dbb77cd8b3590d5690d63f938e578027344afd60e887f2742c50fabb4d6",
    "0xe81ad64dc15eea9ff06a3497dd1ee5f7408798dcae785ce72e616e433cd71308",
    "0x645e7836c6bd8834036fc9d89a0934d5b9b83434cad4a97f90afe363043b1f2c",
@@ -8827,7 +8837,7 @@
   "category": "Elections & politics",
   "liquidity": 277658.877624038,
   "flagged_at": 1798322474,
-  "updated_at": 1798322474,
+  "updated_at": 1798410418,
   "resolution": null
  },
  "0x3c86d1bd8dce1ca1dfd4f87c29160ca8f7a751ff|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
@@ -8907,6 +8917,45 @@
   "liquidity": 20104.098571535,
   "flagged_at": 1798378571,
   "updated_at": 1798378571,
+  "resolution": null
+ },
+ "0xf924d9b0dca63e5b97a3f79b3da9b52f05ea59ef|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
+  "key": "0xf924d9b0dca63e5b97a3f79b3da9b52f05ea59ef|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes",
+  "score": 8,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,012 bet",
+   "underdog @ 0.111",
+   "6 fills (accumulation)"
+  ],
+  "wallet": "0xf924d9b0dca63e5b97a3f79b3da9b52f05ea59ef",
+  "name": "mopeycougar1846",
+  "outcome": "Yes",
+  "usd": 1011.66,
+  "shares": 9101.71,
+  "avg_price": 0.1112,
+  "fills": 6,
+  "first_trade": 1798384649,
+  "last_trade": 1798385269,
+  "txs": [
+   "0xad3f8c84bd57250b5a1ccc652a4d1d60e7164bb084ac054712c28a67d7f32e66",
+   "0x84f77e07db17a12c2b2e089a58b807de11d199203503ac7c3769a71d0c54c5ad",
+   "0x779f67bba427a627d9d6a7deb2b1ff3b24549e6fd877e09b583eccf88b22ff7c",
+   "0x623c106afabfbbecbd369a83f34c0d489fe6a4fe12113ad3c1089647c3d29d25",
+   "0x1adebbe1c435c65f207e958d733086ba84819d7a337ccbb0f30f40b0ae929a1b",
+   "0x66d71a7831b28a2f3cdbd9c2652ad066c4c1aa0702b8b39a999f78172ccd7d54"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+  "question": "US strike on Cuba by December 31?",
+  "slug": "us-strike-on-cuba-by-december-31",
+  "event": "us-strike-on-cuba-by",
+  "category": "Geopolitics",
+  "liquidity": 117817.515734408,
+  "flagged_at": 1798410418,
+  "updated_at": 1798410418,
   "resolution": null
  }
 }
