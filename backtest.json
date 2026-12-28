@@ -1,0 +1,803 @@
+{
+ "ran_at": 1797186861,
+ "threshold": 6,
+ "cases": [
+  {
+   "id": "nvidia",
+   "event": "Huang leaves and rejoins NVIDIA",
+   "date": "2026-11",
+   "status": "reported as suspicious",
+   "source": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
+   "tuned": true,
+   "wallets": [
+    {
+     "name": "ljhggk",
+     "wallet": "0xdf8616e18da2ad636713f4bf4367794e810606bb",
+     "caught": true,
+     "winning_bets": 2,
+     "flagged_bets": 2,
+     "bet": {
+      "question": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
+      "slug": "will-jensen-huang-rejoin-nvidia-by-december-31-2026",
+      "condition": "0x27748e74503ff93d998d1e857980c43eca77c38efd61f642dd43d41a18525250",
+      "outcome": "Yes",
+      "profit": 103935,
+      "stake": 6624,
+      "avg_price": 0.06,
+      "in_scope": true,
+      "first": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$1,080 bet",
+        "long shot @ 0.051",
+        "4 fills (accumulation)"
+       ],
+       "at": 1795126754,
+       "usd": 1080,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$1,080 bet",
+        "long shot @ 0.051",
+        "4 fills (accumulation)"
+       ],
+       "at": 1795126754,
+       "usd": 1080,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1795442400,
+      "lead_h": 87.7,
+      "miss": null
+     },
+     "others_flagged": 1
+    }
+   ]
+  },
+  {
+   "id": "maduro",
+   "event": "Capture of Maduro",
+   "date": "2026-01",
+   "status": "convicted of wire fraud, acquitted on 4 other counts (Dec 2026)",
+   "source": "https://abcnews.com/US/soldier-polymarket-bets-maduro-raid-convicted-wire-fraud/story?id=139022648",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "Burdensome-Mix",
+     "wallet": "0x31a56e9e690c621ed21de08cb559e9524cdb8ed9",
+     "caught": true,
+     "winning_bets": 3,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "Maduro out by January 31, 2026?",
+      "slug": "maduro-out-by-january-31-2026-318",
+      "condition": "0x580adc1327de9bf7c179ef5aaffa3377bb5cb252b7d6390b027172d43fd6f993",
+      "outcome": "Yes",
+      "profit": 404221,
+      "stake": 32538,
+      "avg_price": 0.074,
+      "in_scope": true,
+      "first": {
+       "score": 8,
+       "why": [
+        "wallet 91h old",
+        "1 other market(s) traded before",
+        "$1,238 bet",
+        "long shot @ 0.090"
+       ],
+       "at": 1767140415,
+       "usd": 1238,
+       "age_h": 91.2,
+       "markets": 1
+      },
+      "best": {
+       "score": 10,
+       "why": [
+        "wallet 91h old",
+        "1 other market(s) traded before",
+        "$6,323 bet",
+        "long shot @ 0.072",
+        "3 fills (accumulation)"
+       ],
+       "at": 1767311875,
+       "usd": 6323,
+       "age_h": 91.2,
+       "markets": 1
+      },
+      "moved_at": 1767432600,
+      "lead_h": 81.2,
+      "miss": null
+     },
+     "others_flagged": 4
+    }
+   ]
+  },
+  {
+   "id": "google",
+   "event": "Google Year in Search",
+   "date": "2025-12",
+   "status": "criminal charges",
+   "source": "https://www.npr.org/2026/05/27/nx-s1-5836659/google-polymarket-insider-trading-doj-charges",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "0xafEe (AlphaRaccoon)",
+     "wallet": "0xee50a31c3f5a7c77824b12a941a54388a2827ed6",
+     "caught": false,
+     "winning_bets": 22,
+     "flagged_bets": 0,
+     "bet": {
+      "question": "Will d4vd be the #1 searched person on Google this year?",
+      "slug": "will-d4vd-be-the-1-searched-person-on-google-this-year",
+      "condition": "0xea17b1284d10617a57f910b2ea63bdef481b1724a4b899d454ff104bea67b657",
+      "outcome": "Yes",
+      "profit": 194458,
+      "stake": 10650,
+      "avg_price": 0.052,
+      "in_scope": true,
+      "first": null,
+      "best": {
+       "score": 5,
+       "why": [
+        "$5,143 bet",
+        "long shot @ 0.041",
+        "6 fills (accumulation)"
+       ],
+       "at": 1764539602,
+       "usd": 5143,
+       "age_h": 13511.5,
+       "markets": 65
+      },
+      "moved_at": 1764818400,
+      "lead_h": null,
+      "miss": "best score 5: $5,143 bet; long shot @ 0.041; 6 fills (accumulation)"
+     },
+     "others_flagged": 2
+    }
+   ]
+  },
+  {
+   "id": "nobel",
+   "event": "Nobel Peace Prize",
+   "date": "2025-10",
+   "status": "investigated by the Nobel Institute",
+   "source": "https://www.casino.org/blog/prediction-markets-nobel-peace-prize/",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "dirtycup",
+     "wallet": "0x234cc49e43dff8b3207bbd3a8a2579f339cb9867",
+     "caught": false,
+     "winning_bets": 1,
+     "flagged_bets": 0,
+     "bet": {
+      "question": "Will Mar\u00eda Corina Machado win the Nobel Peace Prize in 2025?",
+      "slug": "will-mara-corina-machado-win-the-nobel-peace-prize-in-2025",
+      "condition": "0x14a3dfeba8b22a32feb0f10763db68bc4d2abeb5bff90e9ae20de53793b35a1d",
+      "outcome": "Yes",
+      "profit": 30634,
+      "stake": 68374,
+      "avg_price": 0.691,
+      "in_scope": true,
+      "first": null,
+      "best": null,
+      "moved_at": null,
+      "lead_h": null,
+      "miss": "paid 0.69 on average, above the 0.25 price limit"
+     },
+     "others_flagged": null
+    },
+    {
+     "name": "6741",
+     "wallet": "0xa430506774f9efaf39903ee7e0db1351f66891ca",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "Will Mar\u00eda Corina Machado win the Nobel Peace Prize in 2025?",
+      "slug": "will-mara-corina-machado-win-the-nobel-peace-prize-in-2025",
+      "condition": "0x14a3dfeba8b22a32feb0f10763db68bc4d2abeb5bff90e9ae20de53793b35a1d",
+      "outcome": "Yes",
+      "profit": 71941,
+      "stake": 43339,
+      "avg_price": 0.344,
+      "in_scope": true,
+      "first": {
+       "score": 8,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$2,422 bet",
+        "long shot @ 0.071"
+       ],
+       "at": 1760050009,
+       "usd": 2422,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$2,642 bet",
+        "long shot @ 0.075",
+        "3 fills (accumulation)"
+       ],
+       "at": 1760050459,
+       "usd": 2642,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1760052600,
+      "lead_h": 0.7,
+      "miss": null
+     },
+     "others_flagged": 0
+    }
+   ]
+  },
+  {
+   "id": "iran-strike",
+   "event": "US strikes on Iran",
+   "date": "2026-02",
+   "status": "flagged by Bubblemaps",
+   "source": "https://www.theblock.co/post/391650/fresh-accounts-netted-1-million-on-polymarket-hours-before-us-airstrikes-on-iran-bubblemaps",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "0x1caA\u202646a0",
+     "wallet": "0x1caa6a7ad0c6916aef7b67946de2e57ad24846a0",
+     "caught": true,
+     "winning_bets": 3,
+     "flagged_bets": 2,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 499853,
+      "stake": 60828,
+      "avg_price": 0.108,
+      "in_scope": true,
+      "first": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$7,198 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772055606,
+       "usd": 7198,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$7,198 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772055606,
+       "usd": 7198,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1772259600,
+      "lead_h": 56.7,
+      "miss": null
+     },
+     "others_flagged": 93
+    },
+    {
+     "name": "Planktonbets",
+     "wallet": "0x38745db27f7360a287f6ca3c9b6a6a9c76149801",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 174233,
+      "stake": 26514,
+      "avg_price": 0.132,
+      "in_scope": true,
+      "first": {
+       "score": 6,
+       "why": [
+        "wallet 9d old",
+        "6 other markets traded before",
+        "$6,000 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772142288,
+       "usd": 6000,
+       "age_h": 208.2,
+       "markets": 6
+      },
+      "best": {
+       "score": 6,
+       "why": [
+        "wallet 9d old",
+        "6 other markets traded before",
+        "$6,000 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772142288,
+       "usd": 6000,
+       "age_h": 208.2,
+       "markets": 6
+      },
+      "moved_at": 1772259600,
+      "lead_h": 32.6,
+      "miss": null
+     },
+     "others_flagged": 93
+    },
+    {
+     "name": "Dicedicedice",
+     "wallet": "0xdde15ebd95330ce69136dc0ccd810d22382e02c5",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 119964,
+      "stake": 29991,
+      "avg_price": 0.2,
+      "in_scope": true,
+      "first": {
+       "score": 8,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$11,272 bet",
+        "underdog @ 0.200"
+       ],
+       "at": 1772237235,
+       "usd": 11272,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$11,544 bet",
+        "underdog @ 0.200",
+        "3 fills (accumulation)"
+       ],
+       "at": 1772237361,
+       "usd": 11544,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1772259600,
+      "lead_h": 6.2,
+      "miss": null
+     },
+     "others_flagged": 93
+    },
+    {
+     "name": "Neodbs",
+     "wallet": "0x56efadc9defe5b7a21af751e0d026f2cf54136db",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 88954,
+      "stake": 9884,
+      "avg_price": 0.1,
+      "in_scope": true,
+      "first": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$9,884 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772146430,
+       "usd": 9884,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$9,884 bet",
+        "long shot @ 0.100"
+       ],
+       "at": 1772146430,
+       "usd": 9884,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1772259600,
+      "lead_h": 31.4,
+      "miss": null
+     },
+     "others_flagged": 93
+    },
+    {
+     "name": "nothingeverhappens911",
+     "wallet": "0xa4eb52229991c074bc560f825bf2776d77acd010",
+     "caught": true,
+     "winning_bets": 2,
+     "flagged_bets": 2,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 32400,
+      "stake": 7600,
+      "avg_price": 0.19,
+      "in_scope": true,
+      "first": {
+       "score": 7,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$4,087 bet",
+        "underdog @ 0.190"
+       ],
+       "at": 1772240143,
+       "usd": 4087,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$5,024 bet",
+        "underdog @ 0.190",
+        "5 fills (accumulation)"
+       ],
+       "at": 1772240207,
+       "usd": 5024,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1772259600,
+      "lead_h": 5.4,
+      "miss": null
+     },
+     "others_flagged": 93
+    },
+    {
+     "name": "Anon (0x3811\u20268f61)",
+     "wallet": "0x3811e09bb2fa30aff16d9be28c09ee9bba478f61",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 45556,
+      "stake": 10000,
+      "avg_price": 0.18,
+      "in_scope": true,
+      "first": {
+       "score": 8,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$10,000 bet",
+        "underdog @ 0.180"
+       ],
+       "at": 1772232181,
+       "usd": 10000,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 8,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$10,000 bet",
+        "underdog @ 0.180"
+       ],
+       "at": 1772232181,
+       "usd": 10000,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1772259600,
+      "lead_h": 7.6,
+      "miss": null
+     },
+     "others_flagged": 93
+    }
+   ]
+  },
+  {
+   "id": "iran-ceasefire",
+   "event": "US-Iran ceasefire",
+   "date": "2026-04",
+   "status": "flagged by Lookonchain",
+   "source": "https://defi-planet.com/2026/04/suspected-insider-bets-net-over-600k-on-polymarket-ceasefire-market/",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "0x6855\u2026655a",
+     "wallet": "0x68558d37cafd9e6612ab32863f55ccdd798f655a",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US x Iran ceasefire by April 7?",
+      "slug": "us-x-iran-ceasefire-by-april-7",
+      "condition": "0x4c5701bcde0b8fb7d7f48c8e9d20245a6caa58c61a77f981fad98f2bfa0b1bc7",
+      "outcome": "Yes",
+      "profit": 200512,
+      "stake": 17987,
+      "avg_price": 0.039,
+      "in_scope": true,
+      "first": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$4,301 bet",
+        "long shot @ 0.043",
+        "3 fills (accumulation)"
+       ],
+       "at": 1775570809,
+       "usd": 4301,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 10,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$5,017 bet",
+        "long shot @ 0.043",
+        "6 fills (accumulation)"
+       ],
+       "at": 1775571227,
+       "usd": 5017,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1775601600,
+      "lead_h": 8.6,
+      "miss": null
+     },
+     "others_flagged": 15
+    },
+    {
+     "name": "0x8039\u20267421",
+     "wallet": "0x8039ad26298d7847799899808554474b7fa57421",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US x Iran ceasefire by April 7?",
+      "slug": "us-x-iran-ceasefire-by-april-7",
+      "condition": "0x4c5701bcde0b8fb7d7f48c8e9d20245a6caa58c61a77f981fad98f2bfa0b1bc7",
+      "outcome": "Yes",
+      "profit": 159140,
+      "stake": 13899,
+      "avg_price": 0.067,
+      "in_scope": true,
+      "first": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$10,000 bet",
+        "long shot @ 0.059"
+       ],
+       "at": 1775556105,
+       "usd": 10000,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 10,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$10,600 bet",
+        "long shot @ 0.057",
+        "3 fills (accumulation)"
+       ],
+       "at": 1775579639,
+       "usd": 10600,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1775601600,
+      "lead_h": 12.6,
+      "miss": null
+     },
+     "others_flagged": 15
+    },
+    {
+     "name": "0x7555\u2026ecc5",
+     "wallet": "0x755519c3a4a69469f488197fbd39b12f70b3ecc5",
+     "caught": true,
+     "winning_bets": 1,
+     "flagged_bets": 1,
+     "bet": {
+      "question": "US x Iran ceasefire by April 7?",
+      "slug": "us-x-iran-ceasefire-by-april-7",
+      "condition": "0x4c5701bcde0b8fb7d7f48c8e9d20245a6caa58c61a77f981fad98f2bfa0b1bc7",
+      "outcome": "Yes",
+      "profit": 125453,
+      "stake": 4020,
+      "avg_price": 0.029,
+      "in_scope": true,
+      "first": {
+       "score": 8,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$1,537 bet",
+        "long shot @ 0.032"
+       ],
+       "at": 1775509667,
+       "usd": 1537,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "best": {
+       "score": 9,
+       "why": [
+        "wallet 0h old",
+        "0 other market(s) traded before",
+        "$3,070 bet",
+        "long shot @ 0.029",
+        "3 fills (accumulation)"
+       ],
+       "at": 1775509667,
+       "usd": 3070,
+       "age_h": 0.0,
+       "markets": 0
+      },
+      "moved_at": 1775601600,
+      "lead_h": 25.5,
+      "miss": null
+     },
+     "others_flagged": 15
+    }
+   ]
+  },
+  {
+   "id": "iran-2025",
+   "event": "June 2025 strikes on Iran",
+   "date": "2025-06",
+   "status": "flagged by Bubblemaps",
+   "source": "https://ambcrypto.com/bubblemaps-trace-polymarket-accounts-linked-to-iran-strike-bets/",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "Skoobidoobnj",
+     "wallet": "0xfe6eee00d36717359578ddb4d6e091d56bc9074e",
+     "caught": true,
+     "winning_bets": 3,
+     "flagged_bets": 3,
+     "bet": {
+      "question": "Israel military action against Iran by Friday?",
+      "slug": "israel-military-action-against-iran-by-friday-477",
+      "condition": "0x7f39808829da93cfd189807f13f6d86a0e604835e6f9482d8094fac46b3abaac",
+      "outcome": "Yes",
+      "profit": 8205,
+      "stake": 2363,
+      "avg_price": 0.224,
+      "in_scope": true,
+      "first": {
+       "score": 7,
+       "why": [
+        "wallet 10h old",
+        "0 other market(s) traded before",
+        "$1,340 bet",
+        "underdog @ 0.164"
+       ],
+       "at": 1749768149,
+       "usd": 1340,
+       "age_h": 9.7,
+       "markets": 0
+      },
+      "best": {
+       "score": 7,
+       "why": [
+        "wallet 10h old",
+        "0 other market(s) traded before",
+        "$1,340 bet",
+        "underdog @ 0.164"
+       ],
+       "at": 1749768149,
+       "usd": 1340,
+       "age_h": 9.7,
+       "markets": 0
+      },
+      "moved_at": 1749773400,
+      "lead_h": 1.5,
+      "miss": null
+     },
+     "others_flagged": 20
+    }
+   ]
+  },
+  {
+   "id": "magamyman",
+   "event": "US strikes on Iran",
+   "date": "2026-02",
+   "status": "reported as suspicious",
+   "source": "https://casinobeats.com/2026/03/02/polymarkets-iran-markets-trigger-insider-trading-accusations/",
+   "tuned": null,
+   "wallets": [
+    {
+     "name": "Magamyman",
+     "wallet": "0x4dfd481c16d9995b809780fd8a9808e8689f6e4a",
+     "caught": false,
+     "winning_bets": 18,
+     "flagged_bets": 0,
+     "bet": {
+      "question": "US strikes Iran by February 28, 2026?",
+      "slug": "us-strikes-iran-by-february-28-2026-227-967-547-688-589-491-592-418-452-924-384-915-464-672-196-157-993-596-269-535-381-391-471-256-988-997-296-225-762-973-292-827-345-182-558-215-794-879-189-761",
+      "condition": "0x3488f31e6449f9803f99a8b5dd232c7ad883637f1c86e6953305a2ef19c77f20",
+      "outcome": "Yes",
+      "profit": 232776,
+      "stake": 181962,
+      "avg_price": 0.211,
+      "in_scope": true,
+      "first": null,
+      "best": {
+       "score": 4,
+       "why": [
+        "$16,809 bet",
+        "underdog @ 0.144",
+        "3 fills (accumulation)"
+       ],
+       "at": 1771250043,
+       "usd": 16809,
+       "age_h": 11955.0,
+       "markets": 73
+      },
+      "moved_at": 1772259600,
+      "lead_h": null,
+      "miss": "best score 4: $16,809 bet; underdog @ 0.144; 3 fills (accumulation)"
+     },
+     "others_flagged": 93
+    }
+   ]
+  }
+ ],
+ "left_out": [
+  "Axiom / ZachXBT (Feb 2026): reported wallets could not be matched to an address",
+  "Israeli indictment, ricosuave666 (Jun 2025): the profile now holding that name has no trades",
+  "Fourth and fifth US-Iran ceasefire wallets (Apr 2026): not enough detail to match"
+ ]
+}

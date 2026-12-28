@@ -1,5 +1,6 @@
 import types, unittest
 from unittest import mock
+import backtest
 import polywatch as p
 
 CFG = types.SimpleNamespace(min_usd=1000, max_price=0.25, min_fill=50, max_pages=10, threshold=6, workers=1)
@@ -60,6 +61,54 @@ class Positions(unittest.TestCase):
              mock.patch.object(p, "wallet_profile", return_value={"age_h": 1, "markets": 0}):
             hits = p.scan_market({"condition": "c", "question": "q"}, 0, 999, CFG)
         self.assertAlmostEqual(hits[0]["usd"], 1200)
+
+
+class PriceTracking(unittest.TestCase):
+    PTS = [(0, .05), (3600, .06), (90000, .08), (100000, .5), (200000, 1.0)]
+
+    def test_moves_are_timed_from_the_last_buy_and_settlement_carries_forward(self):
+        h = flag(first_trade=90000, last_trade=96000, resolution={"won": True})
+        tr = p.track_prices(h, self.PTS, 10 ** 7)
+        self.assertEqual((tr["before_24h"], tr["h1"], tr["h24"], tr["d7"]), (.06, .08, .5, 1.0))
+        self.assertEqual((tr["peak"], tr["peak_at"], tr["settled"]), (1.0, 200000, True))
+
+    def test_open_market_horizons_stay_empty_until_reached(self):
+        tr = p.track_prices(flag(first_trade=90000, last_trade=96000), self.PTS, 200000)
+        self.assertEqual((tr["h24"], tr["d7"], tr["settled"]), (.5, None, False))
+
+    def test_history_is_read_in_chunks_and_latest_price_is_not_settlement(self):
+        rows = lambda t: iter([{"timestamp": t, "price": .1, "resolution_seconds": 0}])
+        with mock.patch.object(p, "paged", side_effect=[rows(1), rows(2), rows(3)]) as g:
+            self.assertEqual(len(p.price_history("t", 0, 40 * 86400)), 3)
+        for c in g.call_args_list:
+            self.assertLessEqual(c[0][1]["end"] - c[0][1]["start"], 15 * 86400)
+
+    def test_recorded_values_survive_expired_history(self):
+        old = {"before_24h": .1, "before_1h": .1, "h1": .2, "h24": .3, "d7": None, "peak": .4, "peak_at": 5, "last_trade": 100}
+        blank = {"before_24h": None, "before_1h": None, "h1": None, "h24": None, "d7": .9, "peak": .2, "peak_at": 9}
+        new = p.keep_recorded(old, dict(blank), flag(last_trade=100))
+        self.assertEqual((new["before_24h"], new["h24"], new["d7"], new["peak"]), (.1, .3, .9, .4))
+        self.assertIsNone(p.keep_recorded(old, dict(blank), flag(last_trade=200))["h24"])  # bought again: stale
+
+    def test_summary_counts_events_not_flags(self):
+        hs = {i: flag(event="e", avg_price=.1, track={"h1": .2, "h24": None, "d7": None}) for i in range(5)}
+        m = p.move_summary(hs, draws=50)
+        self.assertEqual((m["h1"]["n"], m["h1"]["events"], m["h1"]["mean"], m["h24"]), (5, 1, .1, None))
+
+
+class Backtest(unittest.TestCase):
+    FRESH = staticmethod(lambda t: {"age_h": 1, "markets": 0})
+
+    def test_first_flag_uses_only_fills_so_far(self):
+        first, best = backtest.replay([fill(100, 600), fill(200, 600), fill(300, 9000)], self.FRESH, CFG)
+        self.assertEqual((first["at"], first["usd"], best["at"]), (200, 1200, 300))
+
+    def test_old_fills_drop_out_of_the_window(self):
+        first, _ = backtest.replay([fill(0, 600), fill(73 * 3600, 600)], self.FRESH, CFG)
+        self.assertIsNone(first)
+
+    def test_spike_that_fades_is_not_a_crossing(self):
+        self.assertEqual(backtest.crossing([(0, .1), (600, .9), (1200, .1), (9000, .8)], 0), 9000)
 
 
 class Profile(unittest.TestCase):

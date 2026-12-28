@@ -15,7 +15,7 @@ Commands
 
 A hit is a pattern worth a human look, not proof of insider trading.
 """
-import argparse, gzip, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
+import argparse, gzip, json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -26,6 +26,7 @@ UA = "polywatch/0.1"
 HERE = os.path.dirname(os.path.abspath(__file__))
 HISTORY = os.path.join(HERE, "history.json")
 RUNS = os.path.join(HERE, "runs.json")
+BACKTEST = os.path.join(HERE, "backtest.json")
 SITE_DATA = os.path.join(HERE, "site", "data.js")
 
 CATEGORIES = [  # first match wins; prefix match (no trailing \b) so "elect" hits "election"
@@ -96,7 +97,10 @@ def get(url, params=None, tries=5):
             if e.code in (429, 500, 502, 503, 504):
                 time.sleep(float(e.headers.get("Retry-After") or 2 ** i))
                 continue
-            body = e.read().decode(errors="replace")[:300]
+            body = e.read()
+            if e.headers.get("Content-Encoding") == "gzip":
+                body = gzip.decompress(body)
+            body = body.decode(errors="replace")[:300]
             raise RuntimeError(f"HTTP {e.code} {url}: {body}") from None
         except (urllib.error.URLError, TimeoutError):
             time.sleep(2 ** i)
@@ -271,12 +275,12 @@ def scan_market(m, since, until, cfg):
         print(f"  ! {m['question'][:60]}: too many trades, oldest part of window not read", file=sys.stderr)
         cfg._truncated = getattr(cfg, "_truncated", 0) + 1
     hits = []
-    for (wallet, outcome), b in buys.items():
-        if b["usd"] < cfg.min_usd:
-            continue
+    big = [(k, b) for k, b in buys.items() if b["usd"] >= cfg.min_usd]
+    with ThreadPoolExecutor(max_workers=getattr(cfg, "profile_workers", 1)) as pool:
+        profs = list(pool.map(lambda kb: wallet_profile(kb[0][0], kb[1]["first"], m["condition"]), big))
+    for ((wallet, outcome), b), prof in zip(big, profs):
         b["avg_price"] = b["usd"] / b["shares"]
         b["liq"] = m.get("liquidity")
-        prof = wallet_profile(wallet, b["first"], m["condition"])
         sc, why = score(b, prof, cfg)
         if sc >= cfg.threshold:
             hits.append({"score": sc, "why": why, "wallet": wallet, "name": b["name"], "outcome": outcome,
@@ -298,7 +302,7 @@ def print_hit(h):
 def notify(h):
     if sys.platform == "darwin":
         msg = f"{h['score']}: ${h['usd']:,.0f} {h['outcome']} @ {h['avg_price']} — {h['market']['question'][:80]}"
-# text goes in as an argument, never through a shell or into the script source
+        # text goes in as an argument, never through a shell or into the script source
         subprocess.run(["osascript", "-e", "on run argv", "-e",
                         'display notification (item 1 of argv) with title "polywatch"', "-e", "end run", msg],
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, check=False)
@@ -519,12 +523,145 @@ def resolve(history):
     return n
 
 
+# ---------------------------------------------------------------- price tracking
+HORIZONS = (("h1", 3600), ("h24", 86400), ("d7", 7 * 86400))
+TRACK_LEAD = 25 * 3600   # history fetched before the first buy, to spot bets placed after a jump
+BUCKET = 600
+
+
+def price_at(points, t):
+    """Last known price at or before t. The feed ends with the settled price (0 or 1), which
+    carries forward, so horizons that fall after settlement use the outcome itself."""
+    p = None
+    for pt, px in points:
+        if pt > t:
+            break
+        p = px
+    return p
+
+
+def track_prices(h, points, now):
+    """Price moves around a flag. `points` = [(ts, price)] ascending for the flagged outcome.
+    Moves are measured from the average price paid, starting at the LAST flagged buy, so the
+    wallet's own buying isn't counted as a gain."""
+    if not points:
+        return None
+    end = points[-1][0]
+    settled = bool(h.get("resolution"))  # the feed itself doesn't mark settlement
+    tr = {"before_24h": price_at(points, h["first_trade"] - 86400), "before_1h": price_at(points, h["first_trade"] - 3600)}
+    for name, dt in HORIZONS:
+        t = h["last_trade"] + dt
+        # not reached yet, or the feed stops short of it without a settlement
+        tr[name] = price_at(points, t) if t <= now and (settled or t <= end + 2 * BUCKET) else None
+    after = [(t, p) for t, p in points if t >= h["last_trade"]]
+    if after:
+        peak_t, peak = max(after, key=lambda x: (x[1], -x[0]))
+        tr["peak"], tr["peak_at"] = peak, peak_t
+    tr["last"], tr["last_at"], tr["settled"] = points[-1][1], end, settled
+    # up to 60 evenly spaced prices (thousandths) for the dashboard's small chart
+    start = max(points[0][0], h["first_trade"] - 86400)
+    step = max(BUCKET, (end - start) // 59)
+    tr["spark"] = {"start": start, "step": step, "p": " ".join(
+        str(round(1000 * (price_at(points, start + i * step) or 0))) for i in range((end - start) // step + 1))}
+    return tr
+
+
+def keep_recorded(old, new, h):
+    """Polymarket drops fine-grained prices after a while, so values already recorded are kept when a
+    later fetch no longer covers them. Moves are only kept if the wallet hasn't bought again since."""
+    new["last_trade"] = h["last_trade"]
+    if not old:
+        return new
+    same = old.get("last_trade") == h["last_trade"]
+    for k in ("before_24h", "before_1h") + (tuple(n for n, _ in HORIZONS) if same else ()):
+        if new.get(k) is None:
+            new[k] = old.get(k)
+    if same and old.get("peak") is not None and old["peak"] >= new.get("peak", -1):
+        new["peak"], new["peak_at"] = old["peak"], old["peak_at"]
+    return new
+
+
+def price_history(token, start, end):
+    """Ascending (timestamp, price) points, read in 15-day chunks (the API's maximum span).
+    After a market settles the last point is the payout, 0 or 1, and later chunks are empty."""
+    pts, span = {}, 15 * 86400 - BUCKET
+    while start < end:
+        stop = min(end, start + span)
+        rows = list(paged("/prices-history", {"token_id": token, "start": int(start), "end": int(stop),
+                                              "bucket_seconds": BUCKET}))
+        if pts and not rows:
+            break
+        pts.update((r["timestamp"], float(r["price"])) for r in rows)
+        start = stop
+    return sorted(pts.items())
+
+
+def outcome_token(slug, outcome):
+    """CLOB token id of one outcome of a market, open or closed."""
+    for closed in (None, "true"):
+        r = get(GAMMA + "/markets", {"slug": slug, "closed": closed})
+        if r:
+            outs, toks = json.loads(r[0].get("outcomes") or "[]"), json.loads(r[0].get("clobTokenIds") or "[]")
+            return next((t for o, t in zip(outs, toks) if o.lower() == (outcome or "").lower()), None)
+    return None
+
+
+def update_tracks(history, cfg, now):
+    """Refresh price tracks, skipping flags whose market has settled and is fully recorded."""
+    def one(h):
+        tr = h.get("track")
+        if tr and tr.get("settled") and h["last_trade"] + HORIZONS[-1][1] <= now and tr.get("d7") is not None:
+            return 0
+        try:
+            if not h.get("token"):
+                h["token"] = outcome_token(h["slug"], h["outcome"])
+            if not h["token"]:
+                return 0
+            new = track_prices(h, price_history(h["token"], h["first_trade"] - TRACK_LEAD, now), now)
+            if new:
+                h["track"] = keep_recorded(tr, new, h)
+                return 1
+        except Exception as e:
+            print(f"  ! prices {h['question'][:50]}: {e}", file=sys.stderr)
+        return 0
+    with ThreadPoolExecutor(max_workers=cfg.workers) as pool:
+        return sum(pool.map(one, [h for h in history.values() if h.get("slug")]))
+
+
+def move_summary(history, draws=2000):
+    """Average price move after a flag, with a 95% range from resampling whole events: flags on
+    one event share its outcome, so treating them as independent would overstate certainty."""
+    out = {}
+    for name, _ in HORIZONS:
+        groups = defaultdict(list)
+        for h in history.values():
+            v = (h.get("track") or {}).get(name)
+            if v is not None:
+                groups[h.get("event") or h["condition"]].append(v - h["avg_price"])
+        gs = list(groups.values())
+        n = sum(map(len, gs))
+        if not n:
+            out[name] = None
+            continue
+        rng, means = random.Random(1), []
+        for _ in range(draws):
+            pick = [x for g in rng.choices(gs, k=len(gs)) for x in g]
+            means.append(sum(pick) / len(pick))
+        means.sort()
+        allx = [x for g in gs for x in g]
+        out[name] = {"n": n, "events": len(gs), "mean": round(sum(allx) / n, 4),
+                     "lo": round(means[int(draws * .025)], 4), "hi": round(means[int(draws * .975)], 4),
+                     "up5": sum(x >= 0.05 for x in allx), "down5": sum(x <= -0.05 for x in allx)}
+    return out
+
+
 def build_site(history, runs):
     os.makedirs(os.path.dirname(SITE_DATA), exist_ok=True)
     for h in history.values():
         h["category"] = category(h["question"])
     data = {"generated_at": int(time.time()), "runs": runs[-120:],
             "flags": sorted(history.values(), key=lambda h: -h["first_trade"]),
+            "moves": move_summary(history), "backtest": load(BACKTEST, None),
             "config": {"score_threshold": 6}}
     tmp = SITE_DATA + ".tmp"
     with open(tmp, "w") as f:
@@ -547,9 +684,10 @@ def cmd_run(cfg):
     new = merge_hits(history, hits, int(t0))
     grown = refresh_positions(history, cfg, int(t0))
     resolved = resolve(history)
+    tracked = update_tracks(history, cfg, int(t0))
     st = getattr(cfg, "_stats", {})
     runs.append({"at": int(t0), "duration_s": round(time.time() - t0), "markets": st.get("markets", 0),
-                 "errors": st.get("errors", 0), "hits": len(hits), "new": new, "grown": grown, "resolved": resolved,
+                 "errors": st.get("errors", 0), "hits": len(hits), "new": new, "grown": grown, "resolved": resolved, "tracked": tracked,
                  "closed_markets": getattr(cfg, "_closed", 0), "truncated": getattr(cfg, "_truncated", 0),
                  "window_h": cfg.hours})
     save(HISTORY, history)
@@ -567,6 +705,7 @@ def cmd_build(cfg):
     history = load(HISTORY, {})
     if cfg.resolve:
         print(f"resolved {resolve(history)}", file=sys.stderr)
+        print(f"tracked {update_tracks(history, cfg, int(time.time()))}", file=sys.stderr)
         save(HISTORY, history)
     build_site(history, load(RUNS, []))
     print(f"wrote {SITE_DATA} ({len(history)} flags)", file=sys.stderr)
@@ -597,7 +736,8 @@ def main():
             p.add_argument("--interval", type=int, default=300)
             p.add_argument("--notify", action="store_true", help="macOS notification per new hit")
     p = sub.add_parser("build", help="rebuild site/data.js from history")
-    p.add_argument("--resolve", action="store_true", help="also check resolutions")
+    p.add_argument("--resolve", action="store_true", help="also check resolutions and prices")
+    p.add_argument("--workers", type=int, default=6)
     p = sub.add_parser("case")
     p.add_argument("wallet")
     p.add_argument("--condition")

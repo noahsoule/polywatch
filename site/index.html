@@ -117,6 +117,11 @@ tr.detail td { background: var(--surface-2); color: var(--ink-2); font-size: 12p
 .txs { margin-top: 6px; word-break: break-all; }
 .more { display: block; width: 100%; font: inherit; color: var(--link); background: none; border: 0; padding: 12px; cursor: pointer; }
 
+.split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; align-items: center; }
+@media (max-width: 860px) { .split { grid-template-columns: 1fr; gap: 8px; } }
+#bt { min-width: 620px; }
+table.plain th, table.plain td { padding: 6px 10px 6px 0; cursor: default; }
+
 .method { margin-top: 24px; padding: 20px; color: var(--ink-2); font-size: 13px; }
 .method h2 { color: var(--ink); font-size: 15px; margin: 0 0 8px; }
 .method h3 { color: var(--ink); font-size: 13px; margin: 16px 0 6px; }
@@ -183,6 +188,12 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     </div>
   </section>
 
+  <section class="card panel" style="margin-bottom:16px">
+    <h2>Price move after a flagged bet</h2>
+    <p class="desc">Average change from the price paid, in cents per share, timed from the wallet's last flagged buy. All flags, not affected by the filters above.</p>
+    <div class="split"><div id="moves"></div><p class="desc" id="movesnote"></p></div>
+  </section>
+
   <section class="card tablecard">
     <div class="tablehead"><h2 style="font-size:14px;margin:0">Flagged positions</h2><span class="cat" id="count"></span></div>
     <div class="scroll"><table id="tbl">
@@ -195,11 +206,21 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         <th data-k="avg_price" class="num">Price</th>
         <th data-k="age_h" class="num">Wallet age</th>
         <th data-k="first_trade" class="num" aria-sort="descending">When</th>
+        <th data-k="m24" class="num">24h move</th>
         <th data-k="res">Result</th>
       </tr></thead>
       <tbody></tbody>
     </table></div>
     <button class="more" id="more" type="button" hidden>Show more</button>
+  </section>
+
+  <section class="card panel" style="margin-top:16px">
+    <h2>Known cases: would these rules have caught them?</h2>
+    <p class="desc" id="btdesc"></p>
+    <div class="scroll"><table id="bt" class="plain">
+      <thead><tr><th>Case</th><th>Account</th><th class="num">Profit</th><th class="num">Price paid</th><th>Result</th><th class="num">Others flagged</th></tr></thead><tbody></tbody>
+    </table></div>
+    <p class="desc" id="btnote" style="margin-top:10px"></p>
   </section>
 
   <section class="card method" id="method">
@@ -220,7 +241,11 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         <tr><td>Stake of 25% or more of the market's listed liquidity</td><td class="num">1</td></tr>
       </tbody>
     </table>
-    <p>Positions scoring 6 or more are listed. When a market resolves, the flag records whether the bet won and its profit or loss.</p>
+    <p>Positions scoring 6 or more are listed. When a market resolves, the flag records whether the bet won and its profit or loss. Profit and loss assumes the bet was held until the market settled: earlier sales are not counted, so a wallet that sold early may have made much less than shown.</p>
+    <h3>Price tracking</h3>
+    <p>For every flag the scanner records the price a day and an hour before the first buy, and 1 hour, 24 hours and 7 days after the last one. If the market has settled by then, the payout (0 or 1) is used. If flagged wallets knew something, prices should rise after they buy on average. The 95% ranges treat all flags on one event as a single observation. The buying price includes the spread, which pulls the average down slightly.</p>
+    <h3>Known cases</h3>
+    <p>The backtest replays each wallet's real trades in order, using only what was known at the time. It assumes the market was being scanned; a scan runs every few hours, so a real alert could come later than shown. Profit is the wallet's gain on that market.</p>
     <h3>Data</h3>
     <p>Polymarket Gamma API (markets) and Data API v2 (trades and wallet activity). All public and read-only. The first scoring rules were tuned on the November 2026 "Jensen Huang rejoins NVIDIA" market.</p>
   </section>
@@ -334,7 +359,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     box.appendChild(kpi("Win rate (resolved)", res.length ? Math.round(100 * won.length / res.length) + "%" : "—",
       res.length ? won.length + " of " + res.length + " · odds implied " + Math.round(implied * 100) + "%" : "no resolved flags yet"));
     box.appendChild(kpi("P&L on resolved flags", res.length ? (pnl >= 0 ? "+" : "") + money(pnl, true) : "—",
-      res.length ? "sum over " + res.length + " resolved" : "", res.length ? (pnl >= 0 ? "pos" : "neg") : ""));
+      res.length ? "if held to the end, " + res.length + " resolved" : "", res.length ? (pnl >= 0 ? "pos" : "neg") : ""));
     box.appendChild(kpi("Markets watched", last ? last.markets.toLocaleString() : "—", last ? "last scan " + fmtTime(last.at) : ""));
   }
 
@@ -469,11 +494,101 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     }
   }
 
+  // ---------- price moves
+  function move(f, k) { return f.track && f.track[k] != null ? f.track[k] - f.avg_price : null; }
+  function cents(v) { if (v == null) return "—"; var c = Math.round(v * 1000) / 10; return (c > 0 ? "+" : c < 0 ? "−" : "") + Math.abs(c).toFixed(1) + "¢"; }
+  var MOVES = [["h1", "1 hour"], ["h24", "24 hours"], ["d7", "7 days"]];
+  function renderMoves() {
+    var host = document.getElementById("moves"), M = D.moves || {}; host.textContent = "";
+    var rows = MOVES.filter(function (m) { return M[m[0]]; });
+    if (!rows.length) { host.appendChild(el("div", { class: "empty", text: "No price history yet." })); return; }
+    var lim = Math.max.apply(null, rows.map(function (m) { var r = M[m[0]]; return Math.max(Math.abs(r.lo), Math.abs(r.hi)); }));
+    lim = Math.max(0.02, Math.ceil(lim * 50) / 50);
+    var W = Math.max(host.clientWidth, 260), rowH = 38, L = 62, R = 56, H = rows.length * rowH + 20;
+    var x = function (v) { return L + (W - L - R) * (v + lim) / (2 * lim); };
+    var svg = s("svg", { viewBox: "0 0 " + W + " " + H, height: H, role: "img", "aria-label": "Average price move after a flag, with 95% ranges" });
+    [-lim, 0, lim].forEach(function (v) {
+      svg.appendChild(s("line", { x1: x(v), x2: x(v), y1: 0, y2: H - 18, stroke: v ? css("--grid") : css("--axis"), "stroke-width": 1 }));
+      var t = s("text", { x: x(v), y: H - 4, "text-anchor": "middle" }); t.textContent = v ? cents(v).replace(".0", "") : "0"; svg.appendChild(t);
+    });
+    rows.forEach(function (m, i) {
+      var r = M[m[0]], y = i * rowH + rowH / 2;
+      var lt = s("text", { x: 0, y: y + 4 }); lt.textContent = m[1]; lt.style.fill = css("--ink-2"); lt.style.fontSize = "12px"; svg.appendChild(lt);
+      svg.appendChild(s("line", { x1: x(r.lo), x2: x(r.hi), y1: y, y2: y, stroke: css("--bar"), "stroke-width": 2, "stroke-linecap": "round" }));
+      svg.appendChild(s("circle", { cx: x(r.mean), cy: y, r: 5, fill: css("--bar"), stroke: css("--surface"), "stroke-width": 2 }));
+      var vt = s("text", { x: W, y: y + 4, "text-anchor": "end" }); vt.textContent = cents(r.mean); vt.style.fill = css("--ink"); vt.style.fontSize = "12px"; svg.appendChild(vt);
+      var hit = s("rect", { x: 0, y: y - rowH / 2, width: W, height: rowH, fill: "transparent", tabindex: 0 });
+      var show = function (e) { showTip(e, "After " + m[1], [
+        { label: "Average", value: cents(r.mean) }, { label: "95% range", value: cents(r.lo) + " to " + cents(r.hi) },
+        { label: "Up 5¢ or more", value: String(r.up5) }, { label: "Down 5¢ or more", value: String(r.down5) },
+        { label: "Flags / events", value: r.n + " / " + r.events }]); };
+      hit.addEventListener("pointermove", show);
+      hit.addEventListener("pointerleave", hideTip);
+      hit.addEventListener("focus", function () { var b = hit.getBoundingClientRect(); show({ clientX: b.left + L, clientY: b.top }); });
+      hit.addEventListener("blur", hideTip);
+      svg.appendChild(hit);
+    });
+    host.appendChild(svg);
+    var d = M.h24 || M.h1;
+    var verdict = d.lo > 0 ? "The average is above zero by more than chance would explain."
+      : d.hi < 0 ? "The average is below zero: flagged bets have tended to lose value."
+      : "The range includes zero, so there is no sign yet that flagged wallets know more than the market.";
+    document.getElementById("movesnote").textContent = "After " + (M.h24 ? "24 hours" : "1 hour") + ", " + d.up5 + " of " + d.n + " flags were up 5¢ or more and " + d.down5 + " were down 5¢ or more. " + verdict + " Lines show 95% ranges.";
+  }
+  function sparkline(f) {
+    var k = f.track && f.track.spark; if (!k) return null;
+    var v = k.p.split(" ").map(Number); if (v.length < 2) return null;
+    var W = 320, H = 64, T = 6, B = 6, end = k.start + k.step * (v.length - 1), max = Math.max.apply(null, v.concat([f.avg_price * 1000])) || 1;
+    var x = function (t) { return Math.max(0, Math.min(W, W * (t - k.start) / (end - k.start))); }, y = function (p) { return T + (H - T - B) * (1 - p / max); };
+    var svg = s("svg", { viewBox: "0 0 " + W + " " + H, width: W, height: H, role: "img", "aria-label": "Price of " + f.outcome + " around the flagged bet" });
+    svg.style.width = "min(100%, " + W + "px)";
+    var x0 = x(f.first_trade), x1 = x(f.last_trade);
+    svg.appendChild(s("rect", { x: x0, y: 0, width: Math.max(2, x1 - x0), height: H, fill: css("--axis"), "fill-opacity": ".35" }));
+    svg.appendChild(s("line", { x1: 0, x2: W, y1: y(f.avg_price * 1000), y2: y(f.avg_price * 1000), stroke: css("--muted"), "stroke-width": 1, "stroke-dasharray": "3 3" }));
+    svg.appendChild(s("path", { d: v.map(function (p, i) { return (i ? "L" : "M") + (W * i / (v.length - 1)).toFixed(1) + "," + y(p).toFixed(1); }).join(""), fill: "none", stroke: css("--bar"), "stroke-width": 2, "stroke-linejoin": "round" }));
+    var hit = s("rect", { x: 0, y: 0, width: W, height: H, fill: "transparent" });
+    hit.addEventListener("pointermove", function (e) {
+      var b = svg.getBoundingClientRect(), i = Math.max(0, Math.min(v.length - 1, Math.round((e.clientX - b.left) / b.width * (v.length - 1))));
+      showTip(e, fmtTime(k.start + i * k.step), [{ label: "Price", value: (v[i] / 1000).toFixed(3) }, { label: "Wallet paid", value: f.avg_price.toFixed(3) }]);
+    });
+    hit.addEventListener("pointerleave", hideTip);
+    svg.appendChild(hit);
+    var t = f.track, parts = MOVES.map(function (m) { return move(f, m[0]) == null ? null : cents(move(f, m[0])) + " after " + m[1]; }).filter(Boolean);
+    return el("div", { style: "margin:8px 0" }, [svg, el("div", { class: "cat", text:
+      "Price of " + f.outcome + ", " + fmtTime(k.start) + " to " + fmtTime(end) + ". Shaded: when the wallet bought. Dashed: average price paid. " +
+      (t.before_24h != null ? "A day before the first buy: " + t.before_24h.toFixed(3) + ". " : "") + (parts.length ? "Move: " + parts.join(", ") + "." : "") })]);
+  }
+
+  // ---------- backtest
+  function renderBacktest() {
+    var B = D.backtest, tb = document.querySelector("#bt tbody"); if (!B) { document.getElementById("bt").closest(".card").hidden = true; return; }
+    var ws = []; B.cases.forEach(function (c) { c.wallets.forEach(function (w) { ws.push({ c: c, w: w }); }); });
+    var test = ws.filter(function (r) { return !r.c.tuned; }), hit = test.filter(function (r) { return r.w.caught; }).length;
+    document.getElementById("btdesc").textContent = "Replaying publicly reported suspicious bets through today's rules: " + hit + " of " + test.length +
+      " accounts flagged, not counting the NVIDIA case the rules were built on. Unless a conviction is noted, reports and charges are allegations.";
+    tb.textContent = ""; var prev = null;
+    ws.forEach(function (r) {
+      var b = r.w.bet, lead = b && b.lead_h, res = r.w.caught
+        ? [el("span", { class: "pill", text: "✓ Flagged, score " + b.first.score }), el("div", { class: "cat", text: (lead < 1 ? "under 1h" : Math.round(lead) + "h") + " before the price passed 50%" })]
+        : [el("span", { class: "pill", text: "✕ Missed" }), el("div", { class: "cat", text: b ? b.miss || "market outside the filter" : "no matching bet" })];
+      tb.appendChild(el("tr", {}, [
+        el("td", {}, r.c.event === prev ? [] : [el("a", { href: r.c.source, target: "_blank", rel: "noopener noreferrer", text: r.c.event }), el("div", { class: "cat", text: r.c.tuned ? "rules were built on this case" : r.c.status })]),
+        el("td", { text: r.w.name }),
+        el("td", { class: "num", text: b ? money(b.profit, true) : "—" }),
+        el("td", { class: "num", text: b ? b.avg_price.toFixed(2) : "—" }),
+        el("td", {}, res),
+        el("td", { class: "num", text: r.w.others_flagged == null ? "—" : String(r.w.others_flagged) })]));
+      prev = r.c.event;
+    });
+    document.getElementById("btnote").textContent = "This shows how often known cases are caught, not how often a flag is right: cases become public because the bet won, and most were first spotted by looking for new wallets, as these rules do. \"Others flagged\" counts different wallets the same rules flag in that market in the 3 days before. Left out: " + B.left_out.join("; ") + ".";
+  }
+
   // ---------- table
   var Q = function (f) { return f.question; };
   function sortVal(f, k) {
     if (k === "res") return f.resolution ? (f.resolution.won ? 2 : 0) : 1;
     if (k === "name") return (f.name || f.wallet).toLowerCase();
+    if (k === "m24") { var mv = move(f, "h24"); return mv == null ? -9 : mv; }
     var v = f[k]; return typeof v === "string" ? v.toLowerCase() : v;
   }
   function resultCell(f) {
@@ -488,7 +603,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     });
     document.getElementById("count").textContent = rows.length + " position" + (rows.length === 1 ? "" : "s");
     var tb = document.querySelector("#tbl tbody"); tb.textContent = "";
-    if (!rows.length) { tb.appendChild(el("tr", {}, [el("td", { colspan: 9, class: "empty", text: "No flags match these filters." })])); }
+    if (!rows.length) { tb.appendChild(el("tr", {}, [el("td", { colspan: 10, class: "empty", text: "No flags match these filters." })])); }
     rows.slice(0, state.limit).forEach(function (f) {
       var sc = el("span", { class: "score", style: "background:" + bandColor(band(f.score)) + (band(f.score) === 6 && !isDark() ? ";color:#0b0b0b" : ""), text: String(f.score) });
       var mk = el("td", { class: "q" }, [
@@ -508,6 +623,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         el("td", { class: "num", text: f.avg_price.toFixed(3) }),
         el("td", { class: "num", text: age(f.age_h) }),
         el("td", { class: "num", text: fmtTime(f.first_trade) }),
+        el("td", { class: "num", text: cents(move(f, "h24")) }),
         el("td", {}, [resultCell(f)])
       ]);
       var toggle = function () { state.open[f.key] = !state.open[f.key]; renderTable(filtered()); };
@@ -521,9 +637,9 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         })));
         var info = el("div", {}, [
           el("div", { text: f.shares.toLocaleString("en-US", { maximumFractionDigits: 0 }) + " shares over " + f.fills + " fill(s), " + fmtTime(f.first_trade) + " to " + fmtTime(f.last_trade) + ". Wallet had traded " + f.prior_markets + " other market(s) before." }),
-          why, txs
+          why, sparkline(f), txs
         ]);
-        tb.appendChild(el("tr", { class: "detail" }, [el("td", {}), el("td", { colspan: 8 }, [info])]));
+        tb.appendChild(el("tr", { class: "detail" }, [el("td", {}), el("td", { colspan: 9 }, [info])]));
       }
     });
     var more = document.getElementById("more");
@@ -570,8 +686,9 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
 
   function render() {
     var F = filtered();
-    renderKpis(F); renderDaily(F); renderCats(F); renderOutcomes(F); renderTable(F);
+    renderMoves(); renderKpis(F); renderDaily(F); renderCats(F); renderOutcomes(F); renderTable(F);
   }
+  renderBacktest();
   render();
 })();
 </script>
