@@ -115,7 +115,9 @@ tr.detail td { background: var(--surface-2); color: var(--ink-2); font-size: 12p
 .pill { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; white-space: nowrap; }
 .why { margin: 0; padding-left: 16px; }
 .txs { margin-top: 6px; word-break: break-all; }
-.more { display: block; width: 100%; font: inherit; color: var(--link); background: none; border: 0; padding: 12px; cursor: pointer; }
+.more[hidden] { display: none; }
+.more:not([hidden]) { display: block; }
+.more { width: 100%; font: inherit; color: var(--link); background: none; border: 0; padding: 12px; cursor: pointer; }
 
 .split { display: grid; grid-template-columns: 1.6fr 1fr; gap: 24px; align-items: center; }
 @media (max-width: 860px) { .split { grid-template-columns: 1fr; gap: 8px; } }
@@ -241,7 +243,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         <tr><td>Stake of 25% or more of the market's listed liquidity</td><td class="num">1</td></tr>
       </tbody>
     </table>
-    <p>Positions scoring 6 or more are listed. When a market resolves, the flag records whether the bet won and its profit or loss. Profit and loss assumes the bet was held until the market settled: earlier sales are not counted, so a wallet that sold early may have made much less than shown.</p>
+    <p>Positions scoring 6 or more are listed. When a market resolves, the flag records whether the bet was right and its profit or loss. Shares the wallet sold before then count at the price it got, and the rest at the payout, so a correct bet can lose money and a wrong one can make it. Hedges on the opposite outcome are not counted, which mostly affects a few very active traders.</p>
     <h3>Price tracking</h3>
     <p>For every flag the scanner records the price a day and an hour before the first buy, and 1 hour, 24 hours and 7 days after the last one. If the market has settled by then, the payout (0 or 1) is used. If flagged wallets knew something, prices should rise after they buy on average. The 95% ranges treat all flags on one event as a single observation. The buying price includes the spread, which pulls the average down slightly.</p>
     <h3>Known cases</h3>
@@ -356,10 +358,10 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     var last = D.runs.length ? D.runs[D.runs.length - 1] : null;
     box.appendChild(kpi("Flags", F.length.toLocaleString(), hi + " scored 8+"));
     box.appendChild(kpi("Stake flagged", money(stake, true), F.length ? "avg " + money(stake / F.length, true) : ""));
-    box.appendChild(kpi("Win rate (resolved)", res.length ? Math.round(100 * won.length / res.length) + "%" : "—",
+    box.appendChild(kpi("Bets that were right", res.length ? Math.round(100 * won.length / res.length) + "%" : "—",
       res.length ? won.length + " of " + res.length + " · odds implied " + Math.round(implied * 100) + "%" : "no resolved flags yet"));
     box.appendChild(kpi("P&L on resolved flags", res.length ? (pnl >= 0 ? "+" : "") + money(pnl, true) : "—",
-      res.length ? "if held to the end, " + res.length + " resolved" : "", res.length ? (pnl >= 0 ? "pos" : "neg") : ""));
+      res.length ? res.length + " resolved, early sales counted" : "", res.length ? (pnl >= 0 ? "pos" : "neg") : ""));
     box.appendChild(kpi("Markets watched", last ? last.markets.toLocaleString() : "—", last ? "last scan " + fmtTime(last.at) : ""));
   }
 
@@ -474,8 +476,8 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     var won = F.filter(function (f) { return f.resolution && f.resolution.won; }).length;
     var lost = F.filter(function (f) { return f.resolution && !f.resolution.won; }).length;
     var pend = F.length - won - lost;
-    var parts = [["Won", won, "--good", "✓"], ["Lost", lost, "--critical", "✕"], ["Pending", pend, "--pending", "…"]];
-    var bar = el("div", { class: "outcomes", role: "img", "aria-label": won + " won, " + lost + " lost, " + pend + " pending" });
+    var parts = [["Right", won, "--good", "✓"], ["Wrong", lost, "--critical", "✕"], ["Pending", pend, "--pending", "…"]];
+    var bar = el("div", { class: "outcomes", role: "img", "aria-label": won + " right, " + lost + " wrong, " + pend + " pending" });
     parts.forEach(function (p) { if (p[1]) bar.appendChild(el("div", { style: "flex:" + p[1] + ";background:" + css(p[2]) })); });
     if (!F.length) bar.appendChild(el("div", { style: "flex:1;background:" + css("--grid") }));
     host.appendChild(bar);
@@ -488,7 +490,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     if (res.length) {
       var exp = res.reduce(function (a, f) { return a + f.avg_price; }, 0);
       host.appendChild(el("p", { class: "desc", style: "margin-top:12px", text:
-        "At the prices paid, about " + exp.toFixed(1) + " of these " + res.length + " bets were expected to win; " + won + " did." }));
+        "At the prices paid, about " + exp.toFixed(1) + " of these " + res.length + " bets were expected to be right; " + won + " were." }));
     } else {
       host.appendChild(el("p", { class: "desc", style: "margin-top:12px", text: "Results appear here as flagged markets resolve." }));
     }
@@ -591,10 +593,16 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
     if (k === "m24") { var mv = move(f, "h24"); return mv == null ? -9 : mv; }
     var v = f[k]; return typeof v === "string" ? v.toLowerCase() : v;
   }
+  function soldNote(f) {
+    var x = f.exit; if (!x || !x.sold) return null;
+    var pct = x.sold >= 0.995 ? "all" : x.sold < 0.01 ? "under 1%" : Math.round(x.sold * 100) + "%";
+    var held = f.resolution ? " Held to the end, the bet would have made " + money(f.resolution.pnl_if_held) + "." : "";
+    return el("div", { text: "Sold " + pct + " of it" + (f.resolution ? "" : " so far") + " at " + x.price.toFixed(3) + " on average." + held });
+  }
   function resultCell(f) {
     if (!f.resolution) return el("span", { class: "pill", style: "color:var(--muted)", text: "… Pending" });
     var r = f.resolution;
-    return el("span", { class: "pill " + (r.won ? "pos" : "neg"), text: (r.won ? "✓ Won " : "✕ Lost ") + (r.pnl >= 0 ? "+" : "") + money(r.pnl, true) });
+    return el("span", { class: "pill " + (r.pnl >= 0 ? "pos" : "neg"), text: (r.won ? "✓ Right " : "✕ Wrong ") + (r.pnl >= 0 ? "+" : "") + money(r.pnl, true) });
   }
   function renderTable(F) {
     var rows = F.slice().sort(function (a, b) {
@@ -637,6 +645,7 @@ footer { margin-top: 24px; color: var(--muted); font-size: 12px; }
         })));
         var info = el("div", {}, [
           el("div", { text: f.shares.toLocaleString("en-US", { maximumFractionDigits: 0 }) + " shares over " + f.fills + " fill(s), " + fmtTime(f.first_trade) + " to " + fmtTime(f.last_trade) + ". Wallet had traded " + f.prior_markets + " other market(s) before." }),
+          soldNote(f),
           why, sparkline(f), txs
         ]);
         tb.appendChild(el("tr", { class: "detail" }, [el("td", {}), el("td", { colspan: 9 }, [info])]));

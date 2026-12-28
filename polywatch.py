@@ -453,11 +453,48 @@ def merge_hits(history, hits, now):
     return n
 
 
+def is_flagged_buy(t, h, cfg):
+    """True for the trades that make up a flag: cheap buys of its outcome since first_trade."""
+    price = float(t["price"])
+    return (t.get("side", "BUY") == "BUY" and t.get("outcome") == h["outcome"] and t["timestamp"] >= h["first_trade"]
+            and price <= cfg.max_price and float(t["size"]) * price >= cfg.min_fill)
+
+
+def exits(h, trades, cfg):
+    """Share of the flagged position already sold, and the average price it got.
+    Trades are walked in time order; a sale comes proportionally out of the flagged shares and any
+    other shares of the same outcome held at that moment. Hedging with the opposite outcome (and
+    merging the pair) is not counted as a sale."""
+    held = other = bought = sold = got = 0.0
+    # within one second buys go first: a wallet can't sell what it hasn't bought
+    for t in sorted(trades, key=lambda t: (t["timestamp"], t.get("side", "BUY") != "BUY")):
+        if t.get("outcome") != h["outcome"]:
+            continue
+        size = float(t["size"])
+        if t.get("side", "BUY") == "BUY":
+            if is_flagged_buy(t, h, cfg):
+                held, bought = held + size, bought + size
+            else:
+                other += size
+        elif held + other > 0:
+            part = min(1.0, size / (held + other))
+            sold, got = sold + held * part, got + held * part * float(t["price"])
+            held, other = held * (1 - part), other * (1 - part)
+    return {"sold": round(sold / bought, 4) if bought else 0.0, "price": round(got / sold, 4) if sold else None}
+
+
+def settle(h):
+    """Result of a resolved flag: shares sold count at their sale price, the rest at the payout."""
+    r, x = h["resolution"], h.get("exit") or {"sold": 0.0, "price": None}
+    held_value = h["shares"] if r["won"] else 0.0
+    proceeds = h["shares"] * x["sold"] * (x["price"] or 0.0) + held_value * (1 - x["sold"])
+    r.update(payout=round(proceeds, 2), pnl=round(proceeds - h["usd"], 2), pnl_if_held=round(held_value - h["usd"], 2))
+
+
 def apply_fills(h, fills, cfg, now):
     """Rebuild a flag's totals from all its fills since first_trade. True if the position grew.
     The score is the highest the position has reached."""
-    fills = [t for t in fills if t.get("outcome") == h["outcome"] and t["timestamp"] >= h["first_trade"]
-             and float(t["price"]) <= cfg.max_price]
+    fills = [t for t in fills if is_flagged_buy(t, h, cfg)]
     usd = sum(float(t["size"]) * float(t["price"]) for t in fills)
     if usd <= h["usd"] * 1.001:
         return False
@@ -473,19 +510,22 @@ def apply_fills(h, fills, cfg, now):
 
 
 def refresh_positions(history, cfg, now):
-    """Add up later buys on open flags, however small and however many runs they span."""
+    """Add up later buys on open flags, however small and however many runs they span, and record
+    what has been sold. Resolved flags are read once more only if their sales were never recorded."""
     def one(h):
         try:
-            fills = list(paged("/trades", {"user": h["wallet"], "condition": h["condition"], "side": "BUY",
-                                           "taker_only": "false", "start": h["first_trade"], "limit": 1000,
-                                           "filter_type": "CASH", "filter_amount": cfg.min_fill},
-                               stop=lambda r: r["timestamp"] < h["first_trade"]))
-            return apply_fills(h, fills, cfg, now)
+            trades = list(paged("/trades", {"user": h["wallet"], "condition": h["condition"],
+                                            "taker_only": "false", "limit": 1000}))
+            grew = False if h.get("resolution") else apply_fills(h, trades, cfg, now)
+            h["exit"] = exits(h, trades, cfg)
+            if h.get("resolution"):
+                settle(h)
+            return grew
         except Exception as e:
             print(f"  ! refresh {h['question'][:50]}: {e}", file=sys.stderr)
             return False
     with ThreadPoolExecutor(max_workers=cfg.workers) as pool:
-        return sum(pool.map(one, [h for h in history.values() if not h.get("resolution")]))
+        return sum(pool.map(one, [h for h in history.values() if not h.get("resolution") or "exit" not in h]))
 
 
 def resolve(history):
@@ -516,9 +556,8 @@ def resolve(history):
             continue  # closed but not cleanly settled
         winner = outs[prices.index(max(prices))]
         won = (h["outcome"] or "").lower() == winner.lower()
-        payout = h["shares"] if won else 0.0
-        h["resolution"] = {"winner": winner, "won": won, "payout": round(payout, 2),
-                           "pnl": round(payout - h["usd"], 2), "resolved_at": int(time.time())}
+        h["resolution"] = {"winner": winner, "won": won, "resolved_at": int(time.time())}
+        settle(h)
         n += 1
     return n
 
@@ -704,6 +743,8 @@ def cmd_run(cfg):
 def cmd_build(cfg):
     history = load(HISTORY, {})
     if cfg.resolve:
+        cfg.min_fill, cfg.max_price, cfg.min_usd, cfg.threshold = 50, 0.25, 1000, 6
+        refresh_positions(history, cfg, int(time.time()))
         print(f"resolved {resolve(history)}", file=sys.stderr)
         print(f"tracked {update_tracks(history, cfg, int(time.time()))}", file=sys.stderr)
         save(HISTORY, history)

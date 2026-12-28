@@ -15,3 +15,6 @@ Runs 4×/day (00:17, 06:17, 12:17, 18:17 UTC) via `.github/workflows/daily.yml`.
 
 Each flag also records how the price moved afterwards (1h, 24h, 7 days, peak). Polymarket drops 10-minute
 prices after roughly two months, so recorded values are kept in `history.json`.
+
+Profit counts shares sold before the market settled at their sale price and the rest at the payout.
+Hedges on the opposite outcome are not counted.

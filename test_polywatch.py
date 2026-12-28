@@ -63,6 +63,40 @@ class Positions(unittest.TestCase):
         self.assertAlmostEqual(hits[0]["usd"], 1200)
 
 
+class Profits(unittest.TestCase):
+    H = dict(first_trade=100, shares=30000, usd=3000)
+
+    def sell(self, ts, size, price, outcome="Yes"):
+        return {"timestamp": ts, "size": size, "price": price, "outcome": outcome, "side": "SELL"}
+
+    def result(self, won, *trades):
+        h = flag(resolution={"won": won}, **self.H)
+        h["exit"] = p.exits(h, trades, CFG)
+        p.settle(h)
+        return h["resolution"]["pnl"], h["resolution"]["pnl_if_held"]
+
+    def test_held_to_the_end(self):
+        self.assertEqual(self.result(True, fill(100, 3000)), (27000, 27000))
+        self.assertEqual(self.result(False, fill(100, 3000)), (-3000, -3000))
+
+    def test_sold_early(self):
+        self.assertEqual(self.result(True, fill(100, 3000), self.sell(200, 30000, .15)), (1500, 27000))
+        self.assertEqual(self.result(False, fill(100, 3000), self.sell(200, 15000, .2)), (0, -3000))
+
+    def test_sales_only_touch_shares_held_at_the_time(self):
+        early = {**fill(10, 3000), "side": "BUY"}  # bought and sold before the flagged buy
+        self.assertEqual(self.result(True, early, self.sell(20, 30000, .5), fill(100, 3000)), (27000, 27000))
+
+    def test_sale_is_split_with_other_shares(self):
+        pricey = fill(110, 15000, price=.5)  # 30,000 more shares above the price limit
+        x = p.exits(flag(**self.H), [fill(100, 3000), pricey, self.sell(200, 30000, .6)], CFG)
+        self.assertEqual(x, {"sold": .5, "price": .6})
+
+    def test_other_outcome_and_overselling(self):
+        self.assertEqual(self.result(False, fill(100, 3000), self.sell(200, 9000, .9, "No")), (-3000, -3000))
+        self.assertEqual(self.result(False, fill(100, 3000), self.sell(200, 90000, .1)), (0, -3000))
+
+
 class PriceTracking(unittest.TestCase):
     PTS = [(0, .05), (3600, .06), (90000, .08), (100000, .5), (200000, 1.0)]
 
