@@ -8098,20 +8098,21 @@
   "score": 6,
   "why": [
    "0 other market(s) traded before",
-   "$2,212 bet",
+   "$2,267 bet",
    "long shot @ 0.006",
-   "23 fills (accumulation)"
+   "24 fills (accumulation)"
   ],
   "wallet": "0xcf6c3c46120c7fbbd7279612c5d6a9c548ab3f7b",
   "name": "JosiahCrab",
   "outcome": "Yes",
-  "usd": 2212.08,
-  "shares": 397072.99,
-  "avg_price": 0.0056,
-  "fills": 23,
+  "usd": 2267.5,
+  "shares": 410927.99,
+  "avg_price": 0.0055,
+  "fills": 24,
   "first_trade": 1797862625,
-  "last_trade": 1798393289,
+  "last_trade": 1798422068,
   "txs": [
+   "0x8b28c19f04fb83222ef3ed702263758638e83136e12e09c29d01093bae25e554",
    "0xc3ec9d610267d759f74ded33cbea40aa57649a1afe06678113537c459068826f",
    "0xb662b4375392e45ff94a6923823fe62dfe4dd2753eac45831c9dbb6511990694",
    "0xae6ff4b03bcae54e3b43359e4a20248efa8ee3bbe157dc27c7023ec02b21236d",
@@ -8120,8 +8121,7 @@
    "0xf6c5f21c751ef249d7355e9e3ee6c960b6c59c8c5cdf6665376b166a5000c5e7",
    "0x4dfc94977f187600965953b9c2f98ac6bb437da83fa580cb501583135b671931",
    "0xa1beb48a9247221059ce66d84ee7ddb960e3d358c0bc7ae10983606d42f66e36",
-   "0xe3ff016c06cc5e3471fa7aed626bf4b4fa72daad8980487ea26bbb87f2803bb2",
-   "0xa7559d4bfbc47632a38a10c883e4c5046617020a5b326badf6e8fafabc91c60f"
+   "0xe3ff016c06cc5e3471fa7aed626bf4b4fa72daad8980487ea26bbb87f2803bb2"
   ],
   "age_h": 2183.5,
   "prior_markets": 0,
@@ -8132,7 +8132,7 @@
   "category": "Geopolitics",
   "liquidity": 204685.836449131,
   "flagged_at": 1798034598,
-  "updated_at": 1798410418,
+  "updated_at": 1798440890,
   "resolution": null
  },
  "0xeecd4c937361970f4b09eb6a23df867b1069785d|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
@@ -8322,20 +8322,21 @@
   "why": [
    "wallet 0h old",
    "0 other market(s) traded before",
-   "$1,503 bet",
+   "$1,781 bet",
    "long shot @ 0.080",
-   "8 fills (accumulation)"
+   "9 fills (accumulation)"
   ],
   "wallet": "0xaa86ba0a39da6fecbf2f60c1fe42a9ad7b9f50eb",
   "name": "spongykoala5708",
   "outcome": "Yes",
-  "usd": 1502.62,
-  "shares": 18782.7,
+  "usd": 1781.19,
+  "shares": 22264.85,
   "avg_price": 0.08,
-  "fills": 8,
+  "fills": 9,
   "first_trade": 1798065316,
-  "last_trade": 1798399756,
+  "last_trade": 1798423588,
   "txs": [
+   "0xdaf429bcc012f8bb962230cdd5abe75f7ef4220c4398212fe5efdb70f9071acc",
    "0xd53f3bd187ff0488223b2e6be66976eef4c907f9e0941864772080ba5dd23aa6",
    "0x489821775a42c9be37f98b06654dfd06b535d6ad52b8ada92ce539a09cbd7cc0",
    "0xbd4b32abdf952ce913cd6e8b56c84e92397cd9b039e8c0ae1e7fce3fac21d285",
@@ -8354,7 +8355,7 @@
   "category": "Elections & politics",
   "liquidity": 900509.39492432,
   "flagged_at": 1798138523,
-  "updated_at": 1798410418,
+  "updated_at": 1798440890,
   "resolution": null
  },
  "0xf45c7e03482858fd17397707fca3ae3ba855d865|0x21ad31a46bfaa51650766eff6dc69c866959e32d965ffb116020e37694b6317d|Yes": {
@@ -8956,6 +8957,108 @@
   "liquidity": 117817.515734408,
   "flagged_at": 1798410418,
   "updated_at": 1798410418,
+  "resolution": null
+ },
+ "0xf3898055ee5d4dfb3ffddcf11110e67dab6e17cf|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes": {
+  "key": "0xf3898055ee5d4dfb3ffddcf11110e67dab6e17cf|0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139|Yes",
+  "score": 8,
+  "why": [
+   "wallet 105h old",
+   "1 other market(s) traded before",
+   "$1,492 bet",
+   "long shot @ 0.095"
+  ],
+  "wallet": "0xf3898055ee5d4dfb3ffddcf11110e67dab6e17cf",
+  "name": "",
+  "outcome": "Yes",
+  "usd": 1492.18,
+  "shares": 15732.16,
+  "avg_price": 0.0948,
+  "fills": 2,
+  "first_trade": 1798269173,
+  "last_trade": 1798435475,
+  "txs": [
+   "0x8067c15d1af87e6c6c999e8977aa541a73ba663990cd947aee642b77ab032e5a",
+   "0x3c48baaadaed6c4414b2b9d80471f07609de050b80f3fe8e9b4f30de6c194f7b"
+  ],
+  "age_h": 105.1,
+  "prior_markets": 1,
+  "condition": "0x80ebf0a88a44bf737d4047b3accd7108285c69b84257e5c684bdc4c715c81139",
+  "question": "Will the U.S. invade Cuba in 2026?",
+  "slug": "will-the-us-invade-cuba-in-2026",
+  "event": "will-the-us-invade-cuba-in-2026",
+  "category": "Geopolitics",
+  "liquidity": 209614.299631423,
+  "flagged_at": 1798440890,
+  "updated_at": 1798440890,
+  "resolution": null
+ },
+ "0xfec2cba4c5c44cad17eeeac79ee28b0bf2831d19|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes": {
+  "key": "0xfec2cba4c5c44cad17eeeac79ee28b0bf2831d19|0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0|Yes",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "0 other market(s) traded before",
+   "$1,127 bet",
+   "underdog @ 0.113"
+  ],
+  "wallet": "0xfec2cba4c5c44cad17eeeac79ee28b0bf2831d19",
+  "name": "wobblypuma6966",
+  "outcome": "Yes",
+  "usd": 1127.0,
+  "shares": 9951.0,
+  "avg_price": 0.1133,
+  "fills": 2,
+  "first_trade": 1798437490,
+  "last_trade": 1798437490,
+  "txs": [
+   "0x7f262ec619d56b2a1b27bbd42063cab82d7e300418333a66146f511467ca3b9e",
+   "0xbaf90ddbf1ae6df757e7d945f42fc74e48536d18883b90abe731c0e04584be1d"
+  ],
+  "age_h": 0.0,
+  "prior_markets": 0,
+  "condition": "0x3de0f3d7d7efb40cde68e814d40a0b232832083653c8e78260eb999baa967de0",
+  "question": "US strike on Cuba by December 31?",
+  "slug": "us-strike-on-cuba-by-december-31",
+  "event": "us-strike-on-cuba-by",
+  "category": "Geopolitics",
+  "liquidity": 291771.331517126,
+  "flagged_at": 1798440890,
+  "updated_at": 1798440890,
+  "resolution": null
+ },
+ "0xc2a97e08e258bfc283661c4c925f9fd7dc1ee414|0x53e78cfec087a9bc8d1336c16a2da9db577cacedb5569c36e776711b264351a6|Yes": {
+  "key": "0xc2a97e08e258bfc283661c4c925f9fd7dc1ee414|0x53e78cfec087a9bc8d1336c16a2da9db577cacedb5569c36e776711b264351a6|Yes",
+  "score": 7,
+  "why": [
+   "wallet 0h old",
+   "2 other markets traded before",
+   "$1,005 bet",
+   "long shot @ 0.001"
+  ],
+  "wallet": "0xc2a97e08e258bfc283661c4c925f9fd7dc1ee414",
+  "name": "justice4satoshi",
+  "outcome": "Yes",
+  "usd": 1005.08,
+  "shares": 1005078.01,
+  "avg_price": 0.001,
+  "fills": 2,
+  "first_trade": 1798417222,
+  "last_trade": 1798417223,
+  "txs": [
+   "0xbe19c8cc8af745a177dbdc072c27023db594cc738c9a9da52a310d15587d9d41",
+   "0x61144da7325d953c5226fa33acd5c05bcf9a1914619ec6c10f36e70a0352a4a1"
+  ],
+  "age_h": 0.1,
+  "prior_markets": 2,
+  "condition": "0x53e78cfec087a9bc8d1336c16a2da9db577cacedb5569c36e776711b264351a6",
+  "question": "Will Karim Bouamrane win the 2027 French presidential election?",
+  "slug": "will-karim-bouamrane-win-the-2027-french-presidential-election",
+  "event": "next-french-presidential-election",
+  "category": "Elections & politics",
+  "liquidity": 137723.1848,
+  "flagged_at": 1798440890,
+  "updated_at": 1798440890,
   "resolution": null
  }
 }
